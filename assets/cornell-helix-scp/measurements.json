@@ -1,0 +1,54 @@
+{
+  "cases": [
+    {
+      "robots": 10,
+      "method": "SCP",
+      "intervals": 200,
+      "status": "success",
+      "accepted_for_plot": true,
+      "planning_seconds": 3.1115913330577314,
+      "api_wall_seconds": 3.111599166993983,
+      "min_distance": 0.5056497477058352,
+      "sci_planning_seconds": 0.005683791008777916,
+      "sci_input_sha256": "b8275a22ed88578332e41a1b9e67b0e184c1d32ebbc9d0908995afe946fe097b",
+      "artifacts": {
+        "input.npz": "b8275a22ed88578332e41a1b9e67b0e184c1d32ebbc9d0908995afe946fe097b",
+        "config.yaml": "2f2b36fca84ace2296d2fc86b5a72ba015d162f164305b31899985ad6b6266e3",
+        "metrics.json": "350a4eaedd5e81ba5c399111273d170413aee074074f2c995ec55be81d6b4daf",
+        "trajectory.npz": "0c833e3c806b77d06c50a3bddeaa6d2da59586fb227a4407f383428ba918c6f1"
+      },
+      "attempt": "raw/N10",
+      "scp_iterations": 2,
+      "state_validation_tolerance": 0.0001,
+      "separation_allowance": 0.01
+    },
+    {
+      "robots": 20,
+      "method": "SCP",
+      "intervals": 200,
+      "status": "success",
+      "accepted_for_plot": true,
+      "planning_seconds": 81.74480329197831,
+      "api_wall_seconds": 81.7448153749574,
+      "min_distance": 0.49897069916356457,
+      "sci_planning_seconds": 0.002430124906823039,
+      "sci_input_sha256": "ad2007d28fdd68092f15c808f6b1b2e14cb7560a0c2cbb3fb85149f980a7af4d",
+      "artifacts": {
+        "input.npz": "ad2007d28fdd68092f15c808f6b1b2e14cb7560a0c2cbb3fb85149f980a7af4d",
+        "config.yaml": "5b77d35e350227dd90b4b0064452e794cd9dad4ce606debb98afa8d68d25710c",
+        "metrics.json": "be7432f0140dca984f5df0b732bddf559d85dcdfc90467cdbd60f1bf35a9b03e",
+        "trajectory.npz": "a218abf8cb3d6a0af1019e2b752555e36cb37f9a5cfc48348ee673ead0aa63a4"
+      },
+      "attempt": "raw/N20",
+      "scp_iterations": 2,
+      "state_validation_tolerance": 0.0001,
+      "separation_allowance": 0.01
+    }
+  ],
+  "timing_scope": "metrics.timing.solve_time: joint SCP construction, QP iterations, trajectory reconstruction and full-horizon validation; excludes imports, endpoint loading, serialization and process startup.",
+  "protocol": "One fresh-process run per size on the exact archived SCI endpoints, zero endpoint velocities, fixed K, no warm-up or retries. Preserve unsuccessful runs; only accepted_for_plot=true can be used as successful timing data.",
+  "previous_studies": [
+    "previous-1",
+    "previous-2"
+  ]
+}

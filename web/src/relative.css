@@ -1,0 +1,15 @@
+.reveal .relative-canvas{position:absolute;inset:0;width:var(--slide-width);height:var(--slide-height);max-width:none;max-height:none;margin:0}
+.relative-bridge{position:absolute;inset:0;pointer-events:none}
+.relative-bridge .contact-scene::after{display:none}
+.relative-bridge .contact-canvas{visibility:hidden}
+.relative-annotations{position:absolute;inset:0;pointer-events:none}
+.relative-label{position:absolute;white-space:nowrap;line-height:1.4;font-weight:300}
+.relative-size-label{font-size:var(--relative-label-size)}
+.relative-size-math{font-size:var(--relative-math-size)}
+.relative-size-caption{font-size:var(--relative-caption-size);font-family:var(--mono-font),monospace;font-weight:400}
+.relative-label.tone-curve{color:var(--relative-curve-color)}
+.relative-label.tone-ball{color:var(--relative-ball-color)}
+.relative-label.tone-contact{color:var(--relative-contact-color)}
+.relative-label.tone-plane{color:var(--relative-plane-color)}
+.relative-label.tone-muted{color:var(--muted)}
+.relative-proposition{width:var(--relative-callout-width)}

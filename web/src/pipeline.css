@@ -1,0 +1,34 @@
+/* Source figure's wide, shallow composition within the 1600 × 900 master. */
+.pipeline-diagram{position:absolute;left:var(--slide-margin);right:var(--slide-margin);top:calc((var(--slide-height) - var(--slide-pipeline-height))/2);height:var(--slide-pipeline-height);transition:top .32s ease}
+.pipeline-slide:has(.tracking-example.visible) .pipeline-diagram{top:var(--slide-pipeline-top)}
+.pipeline-zone{position:absolute;top:0;bottom:0;border-radius:var(--slide-pipeline-corner-radius);background:color-mix(in srgb,var(--zone-color) var(--pipeline-panel-tint),var(--background));box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--zone-color) var(--pipeline-panel-edge-tint),var(--background))}
+.zone-offline{left:0;width:calc(100% * 320 / 1472);--zone-color:var(--robot-1)}
+.zone-online{left:calc(100% * var(--pipeline-online-start) / 1472);right:0;--zone-color:var(--robot-0)}
+.pipeline-phase{position:absolute;top:var(--slide-pipeline-panel-padding);color:var(--foreground);font:300 var(--slide-pipeline-phase-size)/1.1 var(--sans-font),sans-serif}
+.phase-offline{left:calc(100% * 24 / 1472)}
+.phase-online,.signal-reference{left:calc(100% * (var(--pipeline-online-start) + 24) / 1472)}
+.pipeline-block{position:absolute;top:148px;width:calc(100% * 270 / 1472);height:64px;display:flex;justify-content:center;align-items:center;border:1.2px solid var(--robot-0);border-radius:var(--slide-pipeline-corner-radius);background:var(--background);font:300 var(--slide-diagram-title-size)/1.15 var(--sans-font),sans-serif;white-space:nowrap}
+.block-planning{left:calc(100% * 24 / 1472);border-color:var(--robot-1)}
+.block-tracking{left:calc(100% * var(--pipeline-tracking-left) / 1472)}
+.block-execution{left:calc(100% * 1160 / 1472)}
+.block-estimator{left:calc(100% * 832 / 1472);top:42px}
+.pipeline-description{position:absolute;top:var(--slide-pipeline-caption-top);transform:translateX(-50%);white-space:nowrap;font:400 var(--slide-annotation-size)/1.4 var(--mono-font),monospace;color:var(--muted)}
+.description-planning{left:calc(100% * 159 / 1472)}
+.description-tracking{left:calc(100% * (var(--pipeline-tracking-left) + 135) / 1472)}
+.description-execution{left:calc(100% * 1295 / 1472)}
+.pipeline-signal{position:absolute;top:var(--slide-pipeline-signal-top);transform:translateY(-100%);text-align:center;white-space:nowrap;font:400 var(--slide-annotation-size)/1.4 var(--mono-font),monospace;color:var(--muted)}
+/* Align the signal label with the Online heading, directly on the panel fill. */
+.signal-reference{text-align:left}
+.signal-control{left:calc(100% * (var(--pipeline-tracking-left) + 270) / 1472);width:calc(100% * (890 - var(--pipeline-tracking-left)) / 1472)}
+.pipeline-wires{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;color:color-mix(in srgb,var(--muted) 65%,var(--background))}
+.wire{stroke:currentColor;stroke-width:1.2;fill:none}
+#pipeline-arrow path{fill:currentColor;stroke:none}
+.pipeline-online,.pipeline-feedback{position:absolute;inset:0}
+.pipeline-references{display:flex;flex-direction:column;gap:4px;flex:1;max-width:calc(100% - 72px)}
+.pipeline-reference{white-space:normal;max-width:none;font-family:var(--sans-font),sans-serif;line-height:1.4}
+.pipeline-reference a{color:inherit;text-decoration:none}
+.pipeline-reference a:hover{text-decoration:underline}
+/* Both references show from the start; the counter shares the top line's baseline. */
+.pipeline-slide .slide-footer{align-items:first baseline}
+.reveal .slides .pipeline-slide .fragment{transition:opacity .18s ease,visibility .18s ease}
+@media(prefers-reduced-motion:reduce){.pipeline-diagram,.reveal .slides .pipeline-slide .fragment{transition:none}}

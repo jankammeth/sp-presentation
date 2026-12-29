@@ -1,0 +1,394 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="478.08pt" height="219.84pt" viewBox="0 0 478.08 219.84" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.7, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 219.84 
+L 478.08 219.84 
+L 478.08 0 
+L 0 0 
+z
+" style="fill: #f7f6f2"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 63.36 153.6 
+L 463.68 153.6 
+L 463.68 20.16 
+L 63.36 20.16 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="macf5f70b54" d="M 0 0 
+L 0 -5.04 
+" style="stroke: #555a60; stroke-width: 0.612"/>
+      </defs>
+      <g>
+       <use xlink:href="#macf5f70b54" x="63.36" y="153.6" style="fill: #555a60; stroke: #555a60; stroke-width: 0.612"/>
+      </g>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m586eb6a528" d="M 0 0 
+L 0 5.04 
+" style="stroke: #555a60; stroke-width: 0.612"/>
+      </defs>
+      <g>
+       <use xlink:href="#m586eb6a528" x="63.36" y="20.16" style="fill: #555a60; stroke: #555a60; stroke-width: 0.612"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <!-- $\mathdefault{0}$ -->
+      <g style="fill: #5e6168" transform="translate(59.848213 169.322625) scale(0.144 -0.144)">
+       <defs>
+        <path id="CMSS17-30" d="M 2758 2044 
+C 2758 2405 2752 3077 2490 3596 
+C 2227 4096 1805 4229 1504 4229 
+C 1069 4229 698 3975 506 3570 
+C 301 3146 243 2709 243 2044 
+C 243 1589 262 1031 493 543 
+C 755 5 1197 -128 1498 -128 
+C 1894 -128 2278 81 2496 518 
+C 2720 974 2758 1474 2758 2044 
+z
+M 1498 261 
+C 1011 261 864 811 819 995 
+C 742 1310 730 1614 730 2114 
+C 730 2506 730 2948 851 3297 
+C 998 3701 1254 3840 1498 3840 
+C 1971 3840 2125 3372 2176 3208 
+C 2272 2873 2272 2481 2272 2114 
+C 2272 1526 2272 261 1498 261 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#CMSS17-30" transform="scale(0.996264)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#macf5f70b54" x="196.8" y="153.6" style="fill: #555a60; stroke: #555a60; stroke-width: 0.612"/>
+      </g>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m586eb6a528" x="196.8" y="20.16" style="fill: #555a60; stroke: #555a60; stroke-width: 0.612"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <!-- $\mathdefault{5}$ -->
+      <g style="fill: #5e6168" transform="translate(193.288213 169.322625) scale(0.144 -0.144)">
+       <defs>
+        <path id="CMSS17-35" d="M 934 3752 
+L 2502 3752 
+L 2502 4160 
+L 467 4160 
+L 467 1781 
+L 896 1781 
+C 1011 2046 1248 2240 1555 2240 
+C 1843 2240 2163 1989 2163 1266 
+C 2163 493 1709 267 1376 267 
+C 966 267 589 512 422 851 
+L 218 499 
+C 512 49 992 -128 1376 -128 
+C 2118 -128 2701 497 2701 1253 
+C 2701 2030 2182 2629 1562 2629 
+C 1338 2629 1120 2553 934 2399 
+L 934 3752 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#CMSS17-35" transform="scale(0.996264)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#macf5f70b54" x="330.24" y="153.6" style="fill: #555a60; stroke: #555a60; stroke-width: 0.612"/>
+      </g>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m586eb6a528" x="330.24" y="20.16" style="fill: #555a60; stroke: #555a60; stroke-width: 0.612"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <!-- $\mathdefault{10}$ -->
+      <g style="fill: #5e6168" transform="translate(323.216427 169.322625) scale(0.144 -0.144)">
+       <defs>
+        <path id="CMSS17-31" d="M 1818 4288 
+L 1696 4288 
+C 1350 3940 947 3890 538 3890 
+L 538 3520 
+C 723 3520 1024 3520 1325 3667 
+L 1325 369 
+L 570 369 
+L 570 0 
+L 2573 0 
+L 2573 369 
+L 1818 369 
+L 1818 4288 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#CMSS17-31" transform="scale(0.996264)"/>
+       <use xlink:href="#CMSS17-30" transform="translate(46.843624 0) scale(0.996264)"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#macf5f70b54" x="463.68" y="153.6" style="fill: #555a60; stroke: #555a60; stroke-width: 0.612"/>
+      </g>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m586eb6a528" x="463.68" y="20.16" style="fill: #555a60; stroke: #555a60; stroke-width: 0.612"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <!-- $\mathdefault{15}$ -->
+      <g style="fill: #5e6168" transform="translate(456.656427 169.322625) scale(0.144 -0.144)">
+       <use xlink:href="#CMSS17-31" transform="scale(0.996264)"/>
+       <use xlink:href="#CMSS17-35" transform="translate(46.843624 0) scale(0.996264)"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_5">
+     <!-- $t\;[\mathrm{s}]$ -->
+     <g style="fill: #5e6168" transform="translate(251.666866 198.871791) scale(0.144 -0.144)">
+      <defs>
+       <path id="ComputerModernSans-MathitalicRegular10pt-74" d="M 1408 3424 
+C 1389 3321 1350 3136 1325 3021 
+L 1274 2809 
+L 998 2809 
+L 717 2809 
+L 685 2636 
+C 659 2541 646 2451 640 2445 
+L 640 2432 
+L 909 2432 
+C 1165 2432 1178 2432 1178 2419 
+C 1165 2387 806 673 794 608 
+C 774 506 768 359 781 282 
+C 794 147 832 64 902 -6 
+C 992 -96 1075 -115 1312 -96 
+C 1587 -96 1843 -20 2112 108 
+L 2170 135 
+L 2170 174 
+C 2163 199 2163 277 2157 354 
+C 2150 430 2150 502 2144 508 
+C 2144 521 2144 521 2099 489 
+C 1952 398 1798 341 1632 315 
+C 1459 296 1382 315 1331 392 
+C 1280 462 1267 597 1286 732 
+C 1293 777 1632 2394 1645 2419 
+C 1645 2432 1670 2432 2099 2432 
+L 2547 2432 
+C 2547 2438 2566 2521 2586 2617 
+C 2605 2713 2624 2796 2624 2802 
+C 2624 2809 2464 2809 2176 2809 
+L 1722 2809 
+L 1811 3203 
+C 1856 3419 1894 3603 1894 3610 
+C 1894 3616 1843 3616 1670 3616 
+L 1446 3616 
+L 1408 3424 
+z
+" transform="scale(0.015625)"/>
+       <path id="CMSS17-5b" d="M 1613 -1600 
+L 1613 -1212 
+L 1062 -1212 
+L 1062 4352 
+L 1613 4352 
+L 1613 4741 
+L 595 4741 
+L 595 -1600 
+L 1613 -1600 
+z
+" transform="scale(0.015625)"/>
+       <path id="CMSS17-73" d="M 2061 2627 
+C 1683 2807 1389 2807 1197 2807 
+C 742 2807 198 2648 198 2003 
+C 198 1359 902 1218 1094 1179 
+C 1389 1122 1715 1058 1715 740 
+C 1715 337 1254 337 1171 337 
+C 915 337 563 407 243 638 
+L 166 210 
+C 531 0 883 -64 1178 -64 
+C 1965 -64 2163 416 2163 781 
+C 2163 1094 1984 1305 1862 1401 
+C 1651 1568 1574 1587 1050 1696 
+C 960 1709 646 1779 646 2066 
+C 646 2432 1050 2432 1139 2432 
+C 1555 2432 1811 2303 1984 2208 
+L 2061 2627 
+z
+" transform="scale(0.015625)"/>
+       <path id="CMSS17-5d" d="M 1146 4741 
+L 128 4741 
+L 128 4352 
+L 678 4352 
+L 678 -1212 
+L 128 -1212 
+L 128 -1600 
+L 1146 -1600 
+L 1146 4741 
+z
+" transform="scale(0.015625)"/>
+      </defs>
+      <use xlink:href="#ComputerModernSans-MathitalicRegular10pt-74" transform="scale(0.996264)"/>
+      <use xlink:href="#CMSS17-5b" transform="translate(70.848013 0) scale(0.996264)"/>
+      <use xlink:href="#CMSS17-73" transform="translate(98.033452 0) scale(0.996264)"/>
+      <use xlink:href="#CMSS17-5d" transform="translate(133.946994 0) scale(0.996264)"/>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_9">
+      <defs>
+       <path id="mee15652590" d="M 0 0 
+L 5.04 0 
+" style="stroke: #555a60; stroke-width: 0.612"/>
+      </defs>
+      <g>
+       <use xlink:href="#mee15652590" x="63.36" y="153.6" style="fill: #555a60; stroke: #555a60; stroke-width: 0.612"/>
+      </g>
+     </g>
+     <g id="line2d_10">
+      <defs>
+       <path id="m3d18f1ef11" d="M 0 0 
+L -5.04 0 
+" style="stroke: #555a60; stroke-width: 0.612"/>
+      </defs>
+      <g>
+       <use xlink:href="#m3d18f1ef11" x="463.68" y="153.6" style="fill: #555a60; stroke: #555a60; stroke-width: 0.612"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <!-- 0 -->
+      <g style="fill: #5e6168" transform="translate(50.576427 158.581312) scale(0.144 -0.144)">
+       <use xlink:href="#CMSS17-30" transform="scale(0.996264)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#mee15652590" x="63.36" y="86.88" style="fill: #555a60; stroke: #555a60; stroke-width: 0.612"/>
+      </g>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m3d18f1ef11" x="463.68" y="86.88" style="fill: #555a60; stroke: #555a60; stroke-width: 0.612"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <!-- 0.1 -->
+      <g style="fill: #5e6168" transform="translate(39.650876 91.861312) scale(0.144 -0.144)">
+       <defs>
+        <path id="CMSS17-2e" d="M 1088 510 
+L 576 510 
+L 576 0 
+L 1088 0 
+L 1088 510 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#CMSS17-30" transform="scale(0.996264)"/>
+       <use xlink:href="#CMSS17-2e" transform="translate(46.843624 0) scale(0.996264)"/>
+       <use xlink:href="#CMSS17-31" transform="translate(72.867828 0) scale(0.996264)"/>
+      </g>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#mee15652590" x="63.36" y="20.16" style="fill: #555a60; stroke: #555a60; stroke-width: 0.612"/>
+      </g>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m3d18f1ef11" x="463.68" y="20.16" style="fill: #555a60; stroke: #555a60; stroke-width: 0.612"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <!-- 0.2 -->
+      <g style="fill: #5e6168" transform="translate(39.650876 25.141312) scale(0.144 -0.144)">
+       <defs>
+        <path id="CMSS17-32" d="M 1651 1357 
+C 1830 1541 2099 1764 2285 1987 
+C 2464 2204 2701 2511 2701 2957 
+C 2701 3657 2227 4288 1421 4288 
+C 787 4288 422 3893 250 3274 
+L 499 2929 
+C 640 3510 838 3880 1338 3880 
+C 1888 3880 2195 3433 2195 2942 
+C 2195 2355 1747 1901 1408 1563 
+C 1030 1187 659 804 301 408 
+L 301 0 
+L 2701 0 
+L 2701 433 
+L 1613 433 
+C 1536 433 1459 433 1382 433 
+L 742 433 
+L 742 439 
+L 1651 1357 
+z
+" transform="scale(0.015625)"/>
+       </defs>
+       <use xlink:href="#CMSS17-30" transform="scale(0.996264)"/>
+       <use xlink:href="#CMSS17-2e" transform="translate(46.843624 0) scale(0.996264)"/>
+       <use xlink:href="#CMSS17-32" transform="translate(72.867828 0) scale(0.996264)"/>
+      </g>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 63.36 153.6 
+L 63.36 20.16 
+" style="fill: none; stroke: #555a60; stroke-width: 0.612; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 463.68 153.6 
+L 463.68 20.16 
+" style="fill: none; stroke: #555a60; stroke-width: 0.612; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 63.36 153.6 
+L 463.68 153.6 
+" style="fill: none; stroke: #555a60; stroke-width: 0.612; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 63.36 20.16 
+L 463.68 20.16 
+" style="fill: none; stroke: #555a60; stroke-width: 0.612; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+  </g>
+ </g>
+</svg>

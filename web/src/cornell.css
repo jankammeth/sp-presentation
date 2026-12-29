@@ -1,0 +1,9 @@
+.cornell-problem{position:absolute;left:var(--cornell-problem-left);top:var(--cornell-problem-top);width:var(--cornell-problem-width);font-size:var(--cornell-equation-size);color:var(--foreground)}
+.cornell-problem-heading{margin-bottom:var(--cornell-heading-gap);font:400 var(--slide-annotation-size)/1.35 var(--mono-font),monospace;color:var(--muted)}
+.reveal .cornell-phase-canvas{position:absolute;inset:0;width:var(--slide-width);height:var(--slide-height);max-width:none;max-height:none;margin:0}
+.cornell-phase-labels{position:absolute;inset:0;pointer-events:none}
+.cornell-phase-label{position:absolute;white-space:nowrap;font-weight:300;line-height:1.4}
+.cornell-phase-callout{position:absolute;left:0;pointer-events:none;transition-property:transform;transition-timing-function:cubic-bezier(.4,0,.2,1)}
+.reveal .cornell-fleet-canvas{position:absolute;inset:0;width:var(--slide-width);height:var(--slide-height);max-width:none;max-height:none;margin:0}
+
+[data-cornell-obstacle-label] .latex-math{display:block}

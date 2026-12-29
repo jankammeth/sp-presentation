@@ -1,0 +1,33 @@
+.reveal .fleet-diagram,.fleet-layer{position:absolute;inset:0;width:var(--slide-width);height:var(--slide-height);max-width:none;max-height:none;margin:0;pointer-events:none}
+.reveal .slides .fleet-slide .fragment{transition-duration:var(--fleet-reveal-seconds)}
+.fleet-keyframe-name,.fleet-time,.fleet-number,.fleet-horizon,.fleet-horizon-caption{position:absolute;transform:translateX(-50%);text-align:center}
+.fleet-initial{left:var(--fleet-initial-x)}
+.fleet-final{left:var(--fleet-final-x)}
+.fleet-keyframe-name{top:var(--fleet-keyframe-label-top);width:var(--fleet-keyframe-label-width);font:400 var(--slide-annotation-size)/1.35 var(--mono-font),monospace;color:var(--muted)}
+.fleet-number{top:var(--fleet-number-top);width:var(--fleet-number-width);display:flex;align-items:center;justify-content:center;gap:var(--fleet-label-gap);font-size:var(--slide-equation-size);color:var(--robot-0)}
+.fleet-number>span{font:300 var(--slide-annotation-size)/1.35 var(--sans-font),sans-serif}
+.fleet-paths path{fill:none;stroke:var(--grid);stroke-width:var(--fleet-path-width);opacity:var(--fleet-path-opacity);stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:1}
+.fleet-single-path path{stroke:var(--robot-0);stroke-width:var(--fleet-path-highlight-width);opacity:var(--fleet-path-highlight-opacity)}
+.fleet-paths .visible path{stroke-dashoffset:0;transition:stroke-dashoffset var(--fleet-path-reveal-seconds) ease-in-out}
+/* One click draws x_i, then introduces x as soon as that stroke finishes. */
+.reveal .slides .fleet-slide .fleet-other-paths.visible,.reveal .slides .fleet-slide .fleet-bundle-notation.visible{transition-delay:var(--fleet-path-reveal-seconds)}
+.fleet-paths .fleet-other-paths.visible path{transition-delay:var(--fleet-path-reveal-seconds)}
+.fleet-axis path{fill:none;stroke:var(--muted);stroke-width:var(--fleet-axis-width);opacity:var(--fleet-axis-opacity)}
+.fleet-time{top:var(--fleet-time-label-top);font-size:var(--slide-equation-size);color:var(--muted)}
+.fleet-horizon,.fleet-horizon-caption{left:calc((var(--fleet-initial-x) + var(--fleet-final-x))/2);color:var(--muted)}
+.fleet-horizon{top:var(--fleet-horizon-top);font-size:var(--slide-equation-size)}
+.fleet-horizon-caption{top:var(--fleet-horizon-caption-top);font:300 var(--slide-annotation-size)/1.35 var(--sans-font),sans-serif}
+.fleet-trajectory-leader{fill:none;stroke:var(--robot-0);stroke-width:var(--fleet-leader-width);stroke-linecap:round;opacity:var(--fleet-leader-opacity)}
+.fleet-slide .fleet-callout{padding:var(--fleet-callout-padding-y) var(--fleet-callout-padding-x);border:0;border-radius:0;box-shadow:none;background:var(--result-callout-background);text-align:left}
+.fleet-callout-line{display:flex;align-items:center;gap:var(--fleet-label-gap);white-space:nowrap}
+.fleet-callout-line>span{font:300 var(--slide-annotation-size)/1.35 var(--sans-font),sans-serif}
+.fleet-robot-notation,.fleet-bundle-notation{position:absolute;font-size:var(--slide-equation-size)}
+.fleet-robot-notation{left:var(--fleet-robot-label-left);top:var(--fleet-robot-label-top);width:var(--fleet-robot-label-width);height:var(--fleet-robot-label-height);color:var(--foreground)}
+.fleet-bundle-notation{left:var(--fleet-fleet-label-left);top:var(--fleet-fleet-label-top);width:var(--fleet-fleet-label-width);color:var(--foreground)}
+.fleet-slide .fleet-bundle-notation{background:color-mix(in srgb,var(--foreground) calc(var(--fleet-bundle-tint)*100%),var(--background))}
+.fleet-endpoints{position:absolute;left:var(--fleet-endpoint-left);top:var(--fleet-endpoint-top);width:var(--fleet-endpoint-width);display:flex;flex-direction:column;align-items:flex-start;gap:var(--fleet-endpoint-heading-gap);color:var(--robot-1)}
+.fleet-slide .fleet-endpoints{background:color-mix(in srgb,var(--robot-1) calc(var(--fleet-endpoint-tint)*100%),var(--background))}
+.fleet-endpoint-label{font:400 var(--slide-annotation-size)/1.35 var(--mono-font),monospace}
+.fleet-endpoint-equations{display:flex;flex-direction:column;gap:var(--fleet-endpoint-gap)}
+.fleet-endpoint{font-size:var(--fleet-endpoint-equation-size);white-space:nowrap;color:var(--foreground)}
+@media(prefers-reduced-motion:reduce){.fleet-slide{--fleet-reveal-seconds:0s;--fleet-path-reveal-seconds:0s}.fleet-slide .fragment,.fleet-paths .visible path{transition:none}}

@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "min_pair_distance": 0.49005121636285937,
+  "closest_pair": [
+    469,
+    812
+  ],
+  "closest_time": 86.91970551868378,
+  "required_distance": 0.5,
+  "numerical_allowance": 0.01,
+  "endpoint_error": 1.7053025658242404e-13,
+  "continuity_error": 1.853808960852743e-08,
+  "altitude_lower_bound": 1.9999999,
+  "max_acceleration": 0.1588213592756214,
+  "polynomial_pair_checks": 10167,
+  "pair_segment_count": 59440500,
+  "verification_seconds": 1.0912438340019435,
+  "method": "All pair-segments covered by independent Bernstein-box sweeps and interval subdivision; surviving minima checked by NumPy polynomial roots. Floating-point checks, not interval arithmetic."
+}

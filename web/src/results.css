@@ -1,0 +1,12 @@
+.results-scene{left:var(--slide-margin);top:calc(var(--slide-content-top) + var(--slide-collision-scene-top-offset))}
+.results-plot{position:absolute;left:var(--results-plot-left);top:var(--results-plot-top);width:var(--results-width);height:var(--results-height);margin:0}
+.results-plot>.scaling-plots{display:block;width:100%;height:100%;overflow:visible}
+.reveal .slides .results-slide .k-reveal.fragment{transition-duration:var(--results-k-reveal)}
+/* One click draws the N=20 callout: ring, then leader upward, then label. */
+.fleet-callout-cue{position:absolute;width:0;height:0;pointer-events:none}
+.fleet-callout-ring,.fleet-callout-leader{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .15s ease}
+.fleet-callout-label{opacity:0;font-size:var(--slide-callout-label-size);transition:opacity .15s ease}
+.results-slide:has(.fleet-callout-cue.visible) .fleet-callout-ring{stroke-dashoffset:0;transition:stroke-dashoffset var(--results-callout-ring) ease-out}
+.results-slide:has(.fleet-callout-cue.visible) .fleet-callout-leader{stroke-dashoffset:0;transition:stroke-dashoffset var(--results-callout-leader) ease-out var(--results-callout-ring)}
+.results-slide:has(.fleet-callout-cue.visible) .fleet-callout-label{opacity:1;transition:opacity var(--results-callout-label) ease calc(var(--results-callout-ring) + var(--results-callout-leader))}
+@media(prefers-reduced-motion:reduce){.fleet-callout-ring,.fleet-callout-leader,.fleet-callout-label,.k-reveal{transition:none!important}}

@@ -1,0 +1,57 @@
+/* Stable equations: objective, moving encounter, then collision condition. */
+.objective-layout{position:absolute;left:var(--slide-margin);right:var(--slide-margin);top:var(--slide-content-top);display:grid;grid-template-columns:var(--slide-visual-width) minmax(0,1fr);gap:var(--slide-column-gap)}
+.objective-context{padding-top:24px;--notation-color:var(--contact)}
+.objective-context .trajectory-horizon{margin-top:36px}
+.objective-explanation{margin-top:82px}
+.objective-explanation p{margin:20px 0 0;font:300 var(--slide-body-size)/1.45 var(--sans-font),sans-serif}
+.objective-explanation .objective-detail{margin-top:20px;color:var(--muted);font-size:var(--slide-annotation-size)}
+.objective-problem{position:relative;z-index:1;min-width:0;font-size:var(--slide-equation-size)}
+.problem-header{position:absolute;top:var(--slide-problem-header-top);left:0;right:0;display:flex;align-items:center;justify-content:space-between;gap:16px;color:var(--muted);font:400 var(--slide-annotation-size)/1.35 var(--mono-font),monospace}
+.reveal .problem-title{position:absolute;top:calc(var(--slide-problem-header-top) + var(--slide-annotation-size)*1.35 + var(--slide-problem-title-gap));left:0;margin:0;color:var(--foreground);font:300 var(--slide-diagram-title-size)/1.35 var(--header-font),sans-serif}
+.problem-grid{opacity:0;visibility:hidden;transition:opacity .2s ease,visibility .2s ease}
+.objective-problem:not([data-problem-mode="continuous"]) .problem-grid{opacity:1;visibility:visible}
+.problem-variant{position:absolute;top:var(--slide-problem-math-top);left:0;right:0;opacity:0;visibility:hidden;transition:opacity .2s ease,visibility .2s ease}
+.problem-variant[data-active="true"]{opacity:1;visibility:visible}
+.discrete-constraint{margin-top:var(--slide-problem-constraint-gap);padding-left:var(--problem-indent,100px)}
+.constraint-swap{display:grid;align-items:start}
+.constraint-swap>[data-collision-variant]{grid-area:1/1;opacity:0;visibility:hidden;transition:opacity .2s ease,visibility .2s ease}
+.constraint-swap>[data-active="true"]{opacity:1;visibility:visible}
+.objective-problem .equation-composition{padding:78px 0 0}
+.objective-cue{position:absolute;inset:0 auto auto 0;width:0;height:0;pointer-events:none}
+.objective-cue:not(.visible)~.problem-math .objective-ink{visibility:hidden;opacity:0}
+
+.objective-ink{transition:opacity .18s ease,visibility .18s ease}
+.objective-problem .endpoint-explanation{margin-top:38px;padding-left:var(--problem-indent,100px)}
+.objective-supplement{position:relative;display:flow-root}
+.encounter-cue,.collision-cue{position:absolute;width:0;height:0;pointer-events:none}
+.objective-slide:has(.encounter-cue.visible) .objective-context{opacity:0;visibility:hidden}
+.objective-slide:has(.encounter-cue.visible) .objective-context .fragment{visibility:hidden}
+.collision-condition{position:absolute;left:var(--problem-indent,100px);right:0;top:var(--slide-problem-constraint-gap)}
+.objective-problem .collision-composition{padding:0 0 var(--slide-problem-detail-gap)}
+.collision-scene{left:0;top:var(--slide-collision-scene-top-offset)}
+.reveal .slides .objective-slide .fragment{transition:opacity .18s ease,visibility .18s ease}
+@media(prefers-reduced-motion:reduce){.objective-ink,.problem-variant,.problem-grid,.constraint-swap>[data-collision-variant],.reveal .slides .objective-slide .fragment{transition:none}}
+
+/* Explain the problem in the center, then make room for the encounter. */
+.objective-slide .objective-problem{transform:translate(calc((var(--problem-width,var(--slide-visual-width)) + var(--slide-column-gap)) / -2),var(--slide-problem-intro-offset));transition:transform var(--problem-shift-duration) ease}
+.objective-slide:not(:has(.encounter-cue.visible)) .objective-problem{transition:none}
+.objective-slide .collision-scene{opacity:0;visibility:hidden;transition:opacity var(--problem-shift-duration) ease,visibility var(--problem-shift-duration) ease}
+.objective-slide:has(.encounter-cue.visible) .objective-problem{transform:translate(0,0)}
+.objective-slide:has(.encounter-cue.visible) .collision-scene{opacity:1;visibility:visible}
+.objective-problem .intro-composition{padding:0}
+.objective-problem .intro-box-constraints{margin-top:var(--slide-problem-constraint-gap);padding-left:var(--problem-indent,100px)}
+.objective-problem .tone-model{--callout-color:var(--callout-model-color)}
+.objective-problem .tone-objective{--callout-color:var(--callout-objective-color)}
+.objective-problem .tone-endpoints{--callout-color:var(--callout-endpoint-color)}
+.objective-problem .tone-constraint{--callout-color:var(--callout-constraint-color)}
+.objective-problem .equation-callout{color:var(--callout-color);font:400 var(--slide-callout-label-size)/1.35 var(--mono-font),monospace}
+.objective-problem .equation-composition .problem-math{position:relative;z-index:1;pointer-events:none}
+.objective-problem .callout-wash{stroke:none}
+.intro-callout-line .callout-line{stroke-width:var(--callout-stroke-width)}
+.objective-problem .equation-callout .callout-math{display:block;margin-top:6px;text-align:left}
+.objective-problem .equation-callout .callout-math .latex-math{height:1.35em;width:auto}
+.objective-problem .collision-callout{white-space:normal}
+.objective-problem .callout-qualifier{display:block}
+.objective-slide:has(.encounter-cue.visible) .intro-callout,
+.objective-slide:has(.encounter-cue.visible) .intro-callout-line{opacity:0!important;visibility:hidden!important}
+@media(prefers-reduced-motion:reduce){.objective-slide .objective-problem,.objective-slide .collision-scene{transition:none}}

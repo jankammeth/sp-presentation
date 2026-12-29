@@ -1,0 +1,3329 @@
+{
+  "BACKGROUND": "#F7F6F2",
+  "PAGE": "#F7F6F2",
+  "FOREGROUND": "#303334",
+  "MUTED": "#5E6168",
+  "RULE": "#DEDCD5",
+  "GRID": "#7C8B83",
+  "ROBOT_COLORS": [
+    "#4D719E",
+    "#A02D3C",
+    "#9A945B",
+    "#68767C",
+    "#9A7180"
+  ],
+  "CONTACT": "#386875",
+  "DANGER": "#B65F48",
+  "SAFE": "#537C63",
+  "CHASSIS": [
+    "#3B4648",
+    "#465354",
+    "#526162",
+    "#4B5859",
+    "#5C6867",
+    "#707B77"
+  ],
+  "SHELL": [
+    "#39484B",
+    "#64726F",
+    "#83918A",
+    "#5D7475",
+    "#82958F",
+    "#D4D8CA"
+  ],
+  "FONT": "Helvetica Neue",
+  "SERIF_FONT": "Helvetica Neue",
+  "SANS_FONT": "Helvetica Neue",
+  "MONO_FONT": "IBM Plex Mono",
+  "HEADER_FONT": "Hiragino Sans",
+  "FONT_FILE": "/System/Library/Fonts/HelveticaNeue.ttc",
+  "FONT_WEIGHT": 300,
+  "MONO_FILE": "web/fonts/ibm-plex-mono.woff2",
+  "MATH_FONT": "LaTeX Computer Modern Sans (sansmathfonts)",
+  "PRESENTER": {
+    "window_width": 1280,
+    "window_height": 800,
+    "gap": 24,
+    "text_size": 15,
+    "label_size": 12,
+    "timer_size": 26,
+    "preview_share": 0.4,
+    "preview_min": 0.22,
+    "preview_max": 0.68,
+    "splitter_width": 22,
+    "splitter_step": 0.03,
+    "stack_width": 760,
+    "notes_size": 22,
+    "notes_size_min": 14,
+    "notes_size_max": 40,
+    "notes_size_step": 2,
+    "notes_line_height": 1.65,
+    "notes_padding": 26,
+    "bullets_height": 220,
+    "bullets_min_height": 170,
+    "bullets_max_height": 600,
+    "bullets_resize_size": 16,
+    "bullets_resize_step": 24,
+    "bullets_size": 18,
+    "bullets_size_min": 14,
+    "bullets_size_max": 40,
+    "bullets_padding": 16,
+    "pane_gap": 16,
+    "preview_min_height": 160,
+    "surface": "#FFFFFF",
+    "surround": "#EFEEE8",
+    "accent_wash": "#E8EDF3",
+    "radius": 14,
+    "control_radius": 7,
+    "control_padding": 8,
+    "preview_fps": 12,
+    "talk_seconds": 900,
+    "grid_width": 1200,
+    "grid_height_vh": 88,
+    "grid_tile_width": 245,
+    "grid_gap": 18,
+    "grid_label_size": 13,
+    "grid_canvas_width": 640
+  },
+  "PLOT": {
+    "stroke": "#555A60",
+    "width": 0.85,
+    "tick_length": 7,
+    "tick_label_gap": 8,
+    "background": "#FFFFFF",
+    "grid": false
+  },
+  "FLEET_COUPLING": {
+    "frame": [
+      80,
+      120,
+      1000,
+      570
+    ],
+    "center": [
+      0,
+      0,
+      1.7
+    ],
+    "lift": 1.65,
+    "azimuth": -0.62,
+    "elevation": 0.55,
+    "scale": 175,
+    "drone_size": 0.55,
+    "path_width": 2.1,
+    "ghost_opacity": 0.16,
+    "other_path_opacity": 0.38,
+    "grid_span": 2.3,
+    "grid_step": 0.5,
+    "grid_opacity": 0.16,
+    "grid_width": 0.65,
+    "marker_radius": 3.4,
+    "contact_color": "#A02D3C",
+    "contact_width": 2.5,
+    "contact_dash": [
+      6,
+      5
+    ],
+    "past_edge_color": "#7C8B83",
+    "edge_width": 2.4,
+    "active_edge_width": 3.8,
+    "nodes": [
+      [
+        1210,
+        190
+      ],
+      [
+        1190,
+        340
+      ],
+      [
+        1430,
+        420
+      ],
+      [
+        1440,
+        255
+      ],
+      [
+        1210,
+        450
+      ]
+    ],
+    "node_radius": 36,
+    "node_scale": 78,
+    "node_label_offsets": [
+      [
+        -54,
+        0
+      ],
+      [
+        -54,
+        0
+      ],
+      [
+        74,
+        0
+      ],
+      [
+        64,
+        0
+      ],
+      [
+        -54,
+        0
+      ]
+    ],
+    "label_size": 25,
+    "small_size": 22,
+    "header": [
+      1120,
+      120
+    ],
+    "timeline": [
+      80,
+      750,
+      1000,
+      75
+    ],
+    "distance_max": 3.1,
+    "timeline_samples": 450,
+    "timeline_label_gap": 25,
+    "timeline_tick_gap": 23,
+    "timeline_tick_size": 20,
+    "timeline_reference_offset": [
+      12,
+      -14
+    ],
+    "timeline_width": 1.8,
+    "robot_label_offset": [
+      14,
+      -23
+    ],
+    "active_label_distance": 42,
+    "durations": [
+      0,
+      3.6,
+      1.2,
+      7.5,
+      3.2
+    ],
+    "playback_speed": 1.5,
+    "first_travel_share": 0.82,
+    "second_travel_share": 0.6,
+    "tour_travel_share": 0.44
+  },
+  "MATCHING_SYSTEM": {
+    "callout": [
+      1120,
+      550,
+      384,
+      275
+    ],
+    "panels": [
+      [
+        1120,
+        550,
+        384,
+        120
+      ],
+      [
+        1120,
+        705,
+        384,
+        120
+      ]
+    ],
+    "panel_edge_width": 1,
+    "hero_size": 31,
+    "label_size": 22,
+    "variable_color": "#A02D3C",
+    "optimization_label": [
+      1144,
+      577
+    ],
+    "optimization_math": [
+      1312,
+      630.5
+    ],
+    "root_label": [
+      1144,
+      732
+    ],
+    "root_math": [
+      1312,
+      785.5
+    ],
+    "reduction_arrow": [
+      1312,
+      678,
+      1312,
+      697
+    ],
+    "reduction_width": 1.2,
+    "arrow_head": 8
+  },
+  "FINALE": {
+    "label_size": 30,
+    "small_size": 22,
+    "tick_size": 20,
+    "large_size": 46,
+    "scp_color": "#4D719E",
+    "sci_color": "#A02D3C",
+    "line_width": 2.5,
+    "marker_radius": 3.4,
+    "outer_opacity": 0.08,
+    "inner_opacity": 0.17,
+    "initial_plot": [
+      1040,
+      240,
+      450,
+      360
+    ],
+    "fleet_plot": [
+      170,
+      240,
+      530,
+      360
+    ],
+    "accuracy_plot": [
+      960,
+      240,
+      530,
+      360
+    ],
+    "plot_label_gap": 65,
+    "plot_note_y": 714,
+    "plot_detail_y": 754,
+    "legend_gap": 35,
+    "legend_inset": 24,
+    "callout_y": 145,
+    "spatial_frame": [
+      96,
+      120,
+      1408,
+      570
+    ],
+    "spatial_plot": [
+      170,
+      750,
+      1240,
+      75
+    ],
+    "spatial_center": [
+      0,
+      0,
+      1.7
+    ],
+    "spatial_lift": 1.65,
+    "spatial_azimuth": -0.62,
+    "spatial_elevation": 0.55,
+    "spatial_scale": 175,
+    "drone_size": 0.55,
+    "grid_span": 2.3,
+    "grid_step": 0.5,
+    "grid_opacity": 0.16,
+    "grid_width": 0.65,
+    "ghost_path_opacity": 0.22,
+    "path_width": 2.1,
+    "contact_color": "#A02D3C",
+    "contact_width": 2,
+    "contact_dash": [
+      6,
+      5
+    ],
+    "distance_max": 3.1,
+    "plot_samples": 450,
+    "spatial_playback_speed": 1.5,
+    "durations": {
+      "evidence": [
+        0,
+        0.6,
+        1.0,
+        0.6,
+        1.6,
+        0.6
+      ],
+      "spatial": [
+        0,
+        3.4,
+        5.5,
+        3.5,
+        1.2,
+        0,
+        0.8,
+        0.8
+      ]
+    }
+  },
+  "PRIORITY_PLANNING": {
+    "frame": [
+      90,
+      155,
+      760,
+      570
+    ],
+    "scale": 78,
+    "colors": [
+      "#4D719E",
+      "#A02D3C",
+      "#9A945B",
+      "#68767C",
+      "#9A7180",
+      "#608B7B"
+    ],
+    "path_width": 3.0,
+    "fixed_width": 2.0,
+    "fixed_opacity": 0.55,
+    "reference_opacity": 0.35,
+    "reference_dash": [
+      7,
+      7
+    ],
+    "grid_opacity": 0.14,
+    "contact_color": "#465653",
+    "contact_width": 2.0,
+    "contact_radius": 4.0,
+    "endpoint_radius": 4.5,
+    "drone_size": 0.65,
+    "safety_opacity": 0.28,
+    "free_seconds": 0.42,
+    "contact_seconds": 0.6,
+    "solve_delay": 0.075,
+    "solve_seconds": 0.3,
+    "path_reveal_seconds": 0.27,
+    "flight_seconds": 8.0,
+    "small_size": 23,
+    "plot": [
+      1000,
+      300,
+      480,
+      280
+    ],
+    "outer_band_opacity": 0.1,
+    "band_note_inset": [
+      22,
+      20
+    ],
+    "limits": [
+      0.1,
+      100000
+    ],
+    "ticks": [
+      0.1,
+      10,
+      1000,
+      100000
+    ]
+  },
+  "BUILDING_OBSTACLES": {
+    "frame": [
+      90,
+      80,
+      1420,
+      695
+    ],
+    "origin": [
+      800,
+      615
+    ],
+    "scale": 100,
+    "drone_size": 0.6,
+    "path_width": 2.4,
+    "path_color": "#A02D3C",
+    "path_opacity": 0.62,
+    "ghost_opacity": 0.18,
+    "cover_color": "#7C8B83",
+    "cover_width": 1.3,
+    "cover_reveal_opacity": 0.6,
+    "cover_flight_opacity": 0.28,
+    "safety_opacity": 0.28,
+    "safety_width": 1.0,
+    "shadow_color": "#92988F",
+    "shadow_opacity": 0.08,
+    "small_size": 24,
+    "cue_seconds": [
+      0,
+      1.0,
+      4.0
+    ],
+    "camera_progress_span": 0.5,
+    "architecture_colors": {
+      "#4d719e": "#4D719E",
+      "#526162": "#526162",
+      "#607b82": "#607B82",
+      "#707b77": "#707B77",
+      "#728d94": "#728D94",
+      "#7b8d8a": "#7B8D8A",
+      "#7d969b": "#7D969B",
+      "#7e999f": "#7E999F",
+      "#849da1": "#849DA1",
+      "#879782": "#879782",
+      "#8c8099": "#8C8099",
+      "#8d9c99": "#8D9C99",
+      "#8fa9af": "#8FA9AF",
+      "#97b0b4": "#97B0B4",
+      "#9a945b": "#9A945B",
+      "#9eac93": "#9EAC93",
+      "#a2b7b7": "#A2B7B7",
+      "#a2b8bb": "#A2B8BB",
+      "#a5aca0": "#A5ACA0",
+      "#aab7b3": "#AAB7B3",
+      "#aebbb9": "#AEBBB9",
+      "#b3bfa5": "#B3BFA5",
+      "#b7795a": "#B7795A",
+      "#b7c1bd": "#B7C1BD",
+      "#b8c2bc": "#B8C2BC",
+      "#b9c0b2": "#B9C0B2",
+      "#bbbfb3": "#BBBFB3",
+      "#bdbeb2": "#BDBEB2",
+      "#c3d0cd": "#C3D0CD",
+      "#c5c9bf": "#C5C9BF",
+      "#c8cbc0": "#C8CBC0",
+      "#ccd0c1": "#CCD0C1",
+      "#d0d2c6": "#D0D2C6",
+      "#d1d8d2": "#D1D8D2",
+      "#d5dbd2": "#D5DBD2",
+      "#dbe0d5": "#DBE0D5",
+      "#deded1": "#DEDED1",
+      "#e1e1d7": "#E1E1D7",
+      "#e7e8de": "#E7E8DE",
+      "#ebe9df": "#EBE9DF",
+      "#f0efea": "#F0EFEA"
+    }
+  },
+  "CORNELL_OBSTACLES": {
+    "playback_speed": 0.6,
+    "green": "#34784E",
+    "green_remaining": "#91A394",
+    "green_trace_width": 4.0,
+    "green_remaining_width": 1.8,
+    "scene_transform": [
+      0.65,
+      12,
+      111
+    ],
+    "camera_start": 0.47,
+    "camera_elevation": 0.66,
+    "campus_colors": {
+      "wall": [
+        "#AEBBB9",
+        "#D1D8D2"
+      ],
+      "glass": [
+        "#849DA1",
+        "#A2B8BB"
+      ],
+      "roof": "#BDC6C1",
+      "trim": "#E7E8DE",
+      "paving": "#E5E5DC"
+    },
+    "scene_clip": [
+      65,
+      -95,
+      1470,
+      1150
+    ],
+    "scene_label": [
+      92,
+      115
+    ],
+    "time_label": [
+      945,
+      115
+    ],
+    "label_size": 23,
+    "plot_frames": [
+      [
+        1040,
+        220,
+        440,
+        190
+      ],
+      [
+        1040,
+        530,
+        440,
+        190
+      ]
+    ],
+    "trace_color": "#A02D3C",
+    "trace_width": 3.0,
+    "remaining_color": "#969C98",
+    "remaining_width": 1.2,
+    "cover_shadow": [
+      49,
+      76,
+      108
+    ],
+    "cover_highlight": [
+      199,
+      220,
+      234
+    ],
+    "cover_light": [
+      -0.45,
+      -0.65,
+      0.61
+    ],
+    "cover_ambient": 0.12,
+    "cover_specular": 0.32,
+    "cover_shininess": 30,
+    "cover_reveal_opacity": 0.39,
+    "cover_flight_opacity": 0.22,
+    "cover_raster_scale": 2.5,
+    "scene_pixel_ratio": 2.5
+  },
+  "BOX_BOUNDS": {
+    "scene_frame": [
+      80,
+      100,
+      840,
+      680
+    ],
+    "scene_scale": 158,
+    "scene_center": [
+      0,
+      0,
+      0
+    ],
+    "scene_azimuth": 0,
+    "scene_elevation": -1.5707963267948966,
+    "blue": "#4D719E",
+    "gray": "#969C98",
+    "corridor_fill": "#E3EAF0",
+    "drone_size": 0.5,
+    "path_width": 3.0,
+    "other_path_width": 1.8,
+    "ghost_opacity": 0.25,
+    "grid_opacity": 0.16,
+    "safety_opacity": 0.28,
+    "plot_frames": [
+      [
+        1040,
+        160,
+        440,
+        140
+      ],
+      [
+        1040,
+        370,
+        440,
+        140
+      ],
+      [
+        1040,
+        580,
+        440,
+        140
+      ]
+    ],
+    "plot_padding": 0.14,
+    "bound_dash": [
+      7,
+      5
+    ],
+    "bound_width": 1.3,
+    "active_color": "#A02D3C",
+    "active_opacity": 0.18,
+    "bound_region_fill": "#E9E8E2",
+    "trace_width": 2.5,
+    "dot_radius": 4.5,
+    "plot_label_gap": 47,
+    "plot_heading_gap": 20,
+    "bound_label_gap": 15,
+    "time_tick_gap": 23,
+    "math_size": 31,
+    "bound_size": 32,
+    "label_size": 27,
+    "small_size": 22,
+    "tick_size": 21,
+    "problem_heading": [
+      1000,
+      100
+    ],
+    "problem_center": [
+      1210,
+      335
+    ],
+    "constraint_left": 1084,
+    "separation_y": 495,
+    "bound_rows": [
+      608,
+      656,
+      704
+    ],
+    "bound_callout": [
+      1060,
+      578,
+      260,
+      156
+    ],
+    "bound_callout_fill": "#F2E7E8",
+    "bound_caption": [
+      1060,
+      770
+    ],
+    "plot_time_y": 774,
+    "transition_seconds": 0.375,
+    "cue_seconds": [
+      0,
+      5.925
+    ]
+  },
+  "CONTACT_SCALING": {
+    "large_plots": [
+      [
+        170,
+        230,
+        520,
+        400
+      ],
+      [
+        910,
+        230,
+        520,
+        400
+      ]
+    ],
+    "small_plots": [
+      [
+        125,
+        200,
+        305,
+        180
+      ],
+      [
+        555,
+        200,
+        305,
+        180
+      ],
+      [
+        125,
+        550,
+        305,
+        180
+      ],
+      [
+        555,
+        550,
+        305,
+        180
+      ]
+    ],
+    "contact_plot": [
+      1050,
+      200,
+      430,
+      530
+    ],
+    "time_limits": [
+      0.1,
+      1000000
+    ],
+    "compact_time_exponents": [
+      -4,
+      -2,
+      0,
+      2
+    ],
+    "sci_color": "#A02D3C",
+    "scp_color": "#4D719E",
+    "band_opacity": 0.2,
+    "outer_band_opacity": 0.1,
+    "line_width": 2.2,
+    "marker_radius": 3.4,
+    "marker_width": 1.0,
+    "label_size": 20,
+    "compact_label_size": 18,
+    "tick_size": 20,
+    "header_size": 26,
+    "compact_header_size": 22,
+    "header_gap": 45,
+    "compact_header_gap": 38,
+    "axis_gap": 58,
+    "tick_gap": 16,
+    "x_tick_gap": 24,
+    "y_label_gap": 80,
+    "compact_y_label_gap": 72,
+    "legend_inset": [
+      22,
+      26
+    ],
+    "legend_spacing": 126,
+    "legend_swatch": 34,
+    "legend_key_gap": 12,
+    "transition_split": 0.32,
+    "reference_dash": [
+      9,
+      6
+    ],
+    "limit_marker_size": 6,
+    "speedup": {
+      "color": "#5E6168",
+      "line_width": 1.4,
+      "head_length": 9,
+      "head_width": 7,
+      "endpoint_gap": 8,
+      "label_gap": 10,
+      "label_padding": 4,
+      "label_background_opacity": 0.85,
+      "label_time_ms": {
+        "2": 650,
+        "3": 2200,
+        "5": 5000
+      }
+    },
+    "attainment": {
+      "time_limits_s": [
+        0.0001,
+        300
+      ],
+      "fraction_max": 1.08,
+      "time_exponents": [
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1
+      ],
+      "compact_time_exponents": [
+        -4,
+        -2,
+        0
+      ],
+      "percent_ticks": [
+        0,
+        20,
+        40,
+        60,
+        80,
+        100
+      ],
+      "compact_percent_ticks": [
+        0,
+        50,
+        100
+      ],
+      "dashes": [
+        [],
+        [
+          9,
+          6
+        ],
+        [
+          2,
+          5
+        ]
+      ],
+      "legend_inset": [
+        22,
+        18
+      ],
+      "compact_legend_inset": [
+        155,
+        54
+      ],
+      "legend_row_gap": 30,
+      "compact_legend_row_gap": 26,
+      "target_swatch": 34,
+      "target_key_gap": 12
+    }
+  },
+  "LARGE_FLEET_REPLAY": {
+    "width": 1244,
+    "height": 1556,
+    "fps": 30,
+    "azimuth": -0.62,
+    "elevation": 0.55,
+    "horizontal_padding": 56,
+    "vertical_padding": 100,
+    "point_opacity": 0.65,
+    "point_edge_weight": 0.25,
+    "crf": 17,
+    "poster_time": 100
+  },
+  "HELIX_SCALING": {
+    "time_frame": [
+      190,
+      230,
+      610,
+      210
+    ],
+    "count_frame": [
+      190,
+      495,
+      610,
+      220
+    ],
+    "x_limits": [
+      350,
+      1250000
+    ],
+    "x_ticks": [
+      1000,
+      10000,
+      100000,
+      1000000
+    ],
+    "time_limits": [
+      0.03,
+      1000
+    ],
+    "count_limits": [
+      50,
+      1000000
+    ],
+    "time_ticks": [
+      -1,
+      1,
+      3
+    ],
+    "count_ticks": [
+      2,
+      4,
+      6
+    ],
+    "tick_size": 20,
+    "label_size": 22,
+    "tick_gap": 16,
+    "x_tick_y": 745,
+    "x_label_y": 787,
+    "line_width": 2.2,
+    "marker_radius": 4,
+    "marker_width": 1.2,
+    "time_color": "#4D719E",
+    "contacts_color": "#A02D3C",
+    "interacting_color": "#68767C",
+    "legend_inset": 22,
+    "legend_gap": 32,
+    "swatch_width": 34,
+    "key_gap": 12,
+    "callout_top": 108,
+    "callout_line_gap": 29,
+    "callout_leader_bottom": 186,
+    "callout_size": 21,
+    "callout_million_shift": -24,
+    "caption_x": 190,
+    "caption_y": 837,
+    "caption_size": 18
+  },
+  "CORNELL_SCALING": {
+    "time_frame": [
+      190,
+      300,
+      610,
+      300
+    ],
+    "x_limits": [
+      10,
+      2000000
+    ],
+    "x_ticks": [
+      10,
+      100,
+      1000,
+      10000,
+      100000,
+      1000000
+    ],
+    "time_limits": [
+      0.0005,
+      2000
+    ],
+    "time_ticks": [
+      -3,
+      -2,
+      -1,
+      0,
+      1,
+      2,
+      3
+    ],
+    "y_label_x": 96,
+    "x_tick_y": 630,
+    "x_label_y": 672,
+    "callout_top": 195,
+    "callout_leader_bottom": 256,
+    "legend_inset": 18,
+    "legend_gap": 24,
+    "legend_top_gap": 24,
+    "speedup_reveal_seconds": 0.6,
+    "speedup": {
+      "color": "#5E6168",
+      "line_width": 1.4,
+      "head_length": 9,
+      "head_width": 7,
+      "endpoint_gap": 8,
+      "label_gap": 14,
+      "label_size": 20
+    }
+  },
+  "SCI_CHAPTER": {
+    "label_size": 30,
+    "math_size": 31,
+    "small_size": 22,
+    "tick_size": 20,
+    "path_width": 2.8,
+    "reference_width": 1.7,
+    "contact_radius": 5,
+    "path_opacity": 0.85,
+    "ghost_opacity": 0.2,
+    "dash": [
+      7,
+      6
+    ],
+    "reference_color": "#303334",
+    "reaction_color": "#A02D3C",
+    "wash": "#E8EDF0",
+    "shared_wash": "#F2E7E8",
+    "disc_fill": "#EDEEE9",
+    "panel_left": 1020,
+    "panel_width": 470,
+    "arc_frame": [
+      96,
+      170,
+      760,
+      560
+    ],
+    "arc_center": [
+      450,
+      440
+    ],
+    "arc_scale": 96,
+    "arc_inset": 14,
+    "arc_curve_color": "#537C63",
+    "arc_curve_width": 3,
+    "arc_center_radius": 3,
+    "arc_zoom_radius_gap": 22,
+    "arc_zoom_cap_gap": 8,
+    "arc_zoom_angle_pad": 0.07,
+    "arc_zoom_width": 1.2,
+    "arc_zoom_opacity": 0.6,
+    "arc_zoom_target_fraction": 0.5,
+    "arc_zoom_bend": 110,
+    "arc_plot": [
+      960,
+      386,
+      530,
+      275
+    ],
+    "arc_time_tick_offset": 23,
+    "arc_time_label_offset": 58,
+    "arc_time_window": [
+      4.55,
+      6.35
+    ],
+    "arc_time_ticks": [
+      4.6,
+      5.4,
+      6.2
+    ],
+    "arc_error_limits": [
+      -1.25,
+      0.25
+    ],
+    "arc_error_ticks": [
+      0.001,
+      0.0001,
+      1e-05,
+      1e-06,
+      1e-07
+    ],
+    "arc_plot_label_gap": 26,
+    "arc_tick_gap": 15,
+    "arc_tolerance_label_inset": [
+      16,
+      20
+    ],
+    "arc_tolerance_width": 1.5,
+    "controls_left": 960,
+    "controls_top": 239,
+    "control_width": 170,
+    "control_height": 62,
+    "control_gap": 10,
+    "control_math_size": 26,
+    "control_fill": "#EAD2D5",
+    "control_text": "#000000",
+    "control_transition": "0.22s",
+    "timeline": [
+      175,
+      275,
+      680,
+      145
+    ],
+    "timeline_end": [
+      175,
+      640,
+      680,
+      64
+    ],
+    "timeline_drone_size": 31,
+    "timeline_contact_width": 2.5,
+    "block_left": 1020,
+    "block_top": 290,
+    "block_width": 440,
+    "block_height": 100,
+    "block_gap": 34,
+    "reconstruction_frame": [
+      96,
+      135,
+      800,
+      385
+    ],
+    "flight_frame": [
+      96,
+      120,
+      800,
+      440
+    ],
+    "flight_scale": 54,
+    "flight_azimuth": 0,
+    "flight_elevation": -1.5707963267948966,
+    "flight_center": [
+      0,
+      0.95,
+      0
+    ],
+    "flight_drone_size": 0.72,
+    "plot": [
+      96,
+      650,
+      800,
+      135
+    ],
+    "distance_max": 3.2,
+    "plot_label_gap": 25,
+    "plot_tick_gap": 23,
+    "plot_reference_offset": [
+      12,
+      16
+    ],
+    "plot_samples": 480,
+    "system_left": 1050,
+    "system_top": 340,
+    "system_width": 400,
+    "system_row": 76,
+    "durations": {
+      "arc": [
+        1.5,
+        1.5,
+        1.5
+      ],
+      "coupling": [
+        0,
+        1.1,
+        1,
+        0.8,
+        1.2,
+        1.6,
+        1.1,
+        1.5
+      ],
+      "insertion": [
+        0,
+        6,
+        1,
+        0.8,
+        1.5,
+        1,
+        0.8,
+        1.5,
+        1,
+        0.8,
+        1.5,
+        1.2,
+        6
+      ]
+    }
+  },
+  "CONTACT_INSERTION": {
+    "cue_phases": [
+      [
+        3.0666666666666664
+      ],
+      [
+        0.8
+      ],
+      [
+        1.8
+      ],
+      [
+        0.7
+      ],
+      [
+        0.8,
+        2.0,
+        0.7
+      ],
+      [
+        0.8,
+        2.4,
+        4.133333333333333
+      ]
+    ],
+    "scan_dwell_share": 0.1,
+    "solve_reveal_fraction": 0.75,
+    "system_growth_share": 0.5,
+    "math_size": 38,
+    "large_math_size": 48,
+    "empty_math": [
+      1220,
+      436
+    ],
+    "system_top": 400,
+    "row_height": 72,
+    "row_x": 1220,
+    "system_left": 1105,
+    "system_right": 1335,
+    "system_lhs_x": 1008,
+    "system_zero_x": 1395,
+    "bracket_tick": 14,
+    "line_width": 2,
+    "pending_width": 196,
+    "pending_height": 58,
+    "pending_dash": [
+      7,
+      6
+    ],
+    "reaction_color": "#A02D3C",
+    "new_row_wash": "#F2E7E8",
+    "loop_check": [
+      1220,
+      230
+    ],
+    "loop_insert": [
+      1220,
+      330
+    ],
+    "loop_label_gap": 28,
+    "loop_system_gap": 12,
+    "loop_solve_gap": 76,
+    "loop_label_inset": 80,
+    "loop_return_x": 1488,
+    "loop_return_radius": 22,
+    "loop_width": 1.2,
+    "name": [
+      1220,
+      145
+    ],
+    "arrow_head": 7
+  },
+  "TITLE_SLIDE": {
+    "eth_left": 62,
+    "eth_top": 38,
+    "eth_width": 300,
+    "eth_height": 111,
+    "idsc_left": 372,
+    "idsc_top": 61,
+    "idsc_width": 57,
+    "idsc_height": 71,
+    "qr_left": 84,
+    "qr_top": 180,
+    "qr_size": 108,
+    "resource_gap": 104,
+    "resource_label_gap": 12,
+    "resource_label_size": 20,
+    "resource_line_height": 1.5,
+    "resource_source_size": 17,
+    "text_left": 96,
+    "semester_top": 467,
+    "semester_size": 19,
+    "semester_spacing": 0.76,
+    "heading_left": 92,
+    "heading_top": 525,
+    "heading_size": 52,
+    "heading_line_height": 1.12,
+    "heading_spacing": -1.6,
+    "authors_top": 675,
+    "name_size": 24,
+    "name_line_height": 1.5,
+    "frame_left": 882,
+    "frame_top": 61,
+    "frame_width": 622,
+    "frame_height": 778,
+    "playback": {
+      "leg_seconds": 10,
+      "endpoint_hold_seconds": 0.6
+    },
+    "scene": {
+      "physical_time": 78,
+      "center": [
+        0,
+        0,
+        125
+      ],
+      "scale": 2.6582,
+      "frame_offset": [
+        0,
+        -62.2
+      ],
+      "trail_stride": 3,
+      "trail_seconds": 14,
+      "trail_samples": 26,
+      "trail_opacity": 0.45,
+      "trail_width": 1.3,
+      "trail_fade_power": 1.4,
+      "depth_offset": 75,
+      "depth_range": 150,
+      "opacity_min": 0.78,
+      "opacity_range": 0.22,
+      "size_min": 7.2,
+      "size_range": 1.8,
+      "sprite_size": 64,
+      "sprite_scale": 72,
+      "sprite_tint": 0.76,
+      "grid_padding": 0.4,
+      "grid_step": 10,
+      "grid_fill_opacity": 0.012,
+      "grid_opacity": 0.14,
+      "grid_width": 0.8,
+      "grid_outline_opacity": 0.22,
+      "grid_outline_width": 0.9
+    }
+  },
+  "CLOSING_SLIDE": {
+    "heading_size": 64,
+    "heading_gap": 80,
+    "heading_offset": 10,
+    "people_left": 82,
+    "person_width": 192,
+    "people_gap": 0,
+    "portrait_width": 156.4,
+    "portrait_height": 204,
+    "portrait_radius": 6,
+    "name_gap": 16,
+    "name_size": 22,
+    "name_line_height": 1.5,
+    "qr_left": 124,
+    "qr_top": 180,
+    "resource_gap": 84
+  },
+  "PIPELINE": {
+    "panel_tint": "12%",
+    "panel_edge_tint": "24%",
+    "online_start": 352,
+    "tracking_left": 527
+  },
+  "TRACKING": {
+    "planning_color": "#A02D3C",
+    "execution_color": "#4D719E",
+    "duration_seconds": 1.3333333333333333,
+    "execution_width": 7.0,
+    "execution_opacity": 0.33,
+    "error_width": 1.2,
+    "error_colors": [
+      "#345C85",
+      "#7094B8"
+    ],
+    "series_dashes": [
+      [],
+      [
+        7,
+        4
+      ]
+    ],
+    "rmse_color": "#000000",
+    "rmse_width": 0.8,
+    "rmse_label_delay_seconds": 0.12,
+    "legend": {
+      "height": 28,
+      "frame_gap": 12,
+      "item_gap": 24,
+      "key_gap": 8,
+      "swatch_width": 26
+    },
+    "spatial_x_reflection": 12.0,
+    "spatial_xlim": [
+      -3.0,
+      15.0
+    ],
+    "spatial_ylim": [
+      19.9,
+      25.9
+    ]
+  },
+  "STYLE_STUDY": {
+    "selection": {
+      "font": "helvetica",
+      "weight": "light",
+      "mono": "captions",
+      "scale": "fine",
+      "equation_size": "body",
+      "reference": "readable",
+      "space": "editorial",
+      "layout": "columns",
+      "panel": "wash",
+      "plot": "tikz",
+      "paper": "ivory",
+      "color": "rss_red"
+    },
+    "planning_colors": {
+      "orange": {
+        "label": "Website orange \u00b7 #B7795A",
+        "value": "#B7795A"
+      },
+      "rss_red": {
+        "label": "RSS paper red \u00b7 #A02D3C",
+        "value": "#A02D3C"
+      },
+      "iros_red": {
+        "label": "IROS rose-red \u00b7 #EF6677",
+        "value": "#EF6677"
+      },
+      "sicon_red": {
+        "label": "SICON / MP red \u00b7 #A84228",
+        "value": "#A84228"
+      }
+    },
+    "plot_refinements": [
+      {
+        "id": "saved",
+        "label": "Earlier frame",
+        "plot": "frame",
+        "color": "orange",
+        "description": "Helvetica Neue Light, mono captions, 20 / 28 px text and 96 px margins."
+      },
+      {
+        "id": "tikz-orange",
+        "label": "TikZ \u00b7 orange",
+        "plot": "tikz",
+        "color": "orange",
+        "description": "White plot area, thin black frame, inward ticks on all four sides."
+      },
+      {
+        "id": "tikz-rss",
+        "label": "TikZ \u00b7 paper red",
+        "plot": "tikz",
+        "color": "rss_red",
+        "description": "The same plot treatment with the RSS paper\u2019s dark red, #A02D3C."
+      },
+      {
+        "id": "tikz-iros",
+        "label": "TikZ \u00b7 IROS red",
+        "plot": "tikz",
+        "color": "iros_red",
+        "description": "The rose-red from the IROS figures, #EF6677, for comparison."
+      }
+    ],
+    "tikz_axis": {
+      "stroke": "#555A60",
+      "width": 0.85,
+      "tick_length": 7,
+      "tick_label_gap": 8,
+      "background": "#FFFFFF"
+    },
+    "fonts": {
+      "hiragino": {
+        "label": "Hiragino Sans",
+        "text": "Study Hiragino",
+        "local": true
+      },
+      "helvetica": {
+        "label": "Helvetica Neue",
+        "text": "Study Helvetica",
+        "local": true
+      },
+      "avenir": {
+        "label": "Avenir Next",
+        "text": "Study Avenir",
+        "local": true
+      },
+      "cm": {
+        "label": "Computer Modern Sans",
+        "text": "Study CM",
+        "local": false
+      },
+      "instrument": {
+        "label": "Instrument Sans",
+        "text": "Study Instrument",
+        "local": false
+      }
+    },
+    "weights": {
+      "light": {
+        "label": "Light",
+        "value": 300
+      },
+      "regular": {
+        "label": "Regular",
+        "value": 400
+      }
+    },
+    "scales": {
+      "fine": {
+        "label": "Delicate \u00b7 20 / 28",
+        "detail": 20,
+        "body": 28
+      },
+      "quiet": {
+        "label": "Quiet \u00b7 22 / 30",
+        "detail": 22,
+        "body": 30
+      },
+      "balanced": {
+        "label": "Clear \u00b7 24 / 32",
+        "detail": 24,
+        "body": 32
+      }
+    },
+    "equation_sizes": {
+      "body": {
+        "label": "28 px \u00b7 body text",
+        "value": 28
+      },
+      "compact": {
+        "label": "40 px",
+        "value": 40
+      },
+      "balanced": {
+        "label": "44 px",
+        "value": 44
+      },
+      "large": {
+        "label": "48 px",
+        "value": 48
+      }
+    },
+    "references": {
+      "tiny": {
+        "label": "10 px",
+        "value": 10
+      },
+      "quiet": {
+        "label": "12 px",
+        "value": 12
+      },
+      "readable": {
+        "label": "14 px",
+        "value": 14
+      },
+      "large": {
+        "label": "18 px",
+        "value": 18
+      }
+    },
+    "monos": {
+      "captions": {
+        "label": "Mono captions",
+        "family": "Study Plex Mono"
+      },
+      "technical": {
+        "label": "Mono captions + labels",
+        "family": "Study Plex Mono"
+      },
+      "cm": {
+        "label": "CM Typewriter captions",
+        "family": "Study CM Mono"
+      },
+      "none": {
+        "label": "Sans only",
+        "family": null
+      }
+    },
+    "spaces": {
+      "gallery": {
+        "label": "Gallery \u00b7 128 px margins",
+        "margin": 128,
+        "gap": 64,
+        "diagram_top": 100,
+        "plots_top": 462,
+        "plot_height": 290
+      },
+      "editorial": {
+        "label": "Editorial \u00b7 96 px margins",
+        "margin": 96,
+        "gap": 80,
+        "diagram_top": 88,
+        "plots_top": 444,
+        "plot_height": 300
+      },
+      "compact": {
+        "label": "Open \u00b7 64 px margins",
+        "margin": 64,
+        "gap": 48,
+        "diagram_top": 64,
+        "plots_top": 434,
+        "plot_height": 300
+      }
+    },
+    "layouts": {
+      "columns": {
+        "label": "Paired columns"
+      },
+      "editorial": {
+        "label": "Editorial asymmetry"
+      },
+      "rows": {
+        "label": "Horizontal bands"
+      }
+    },
+    "panels": {
+      "wash": {
+        "label": "Soft color fields"
+      },
+      "rules": {
+        "label": "Hairline rules"
+      },
+      "outline": {
+        "label": "Outlined groups"
+      }
+    },
+    "papers": {
+      "warm": {
+        "label": "Warm canvas",
+        "background": "#EEEDE7",
+        "ink": "#25282B"
+      },
+      "ivory": {
+        "label": "Ivory",
+        "background": "#F7F6F2",
+        "ink": "#303334"
+      },
+      "white": {
+        "label": "Warm white",
+        "background": "#FCFBF8",
+        "ink": "#2B2D2F"
+      }
+    },
+    "plots": {
+      "tikz": {
+        "label": "TikZ / PGFPlots",
+        "description": "Black box; inward ticks; no grid"
+      },
+      "open": {
+        "label": "Open axes",
+        "description": "Left / bottom hairlines; no grid"
+      },
+      "frame": {
+        "label": "Fine frame",
+        "description": "A quiet frame with light guides"
+      },
+      "frameless": {
+        "label": "Floating",
+        "description": "No frame; horizontal guides only"
+      },
+      "ticks": {
+        "label": "Ticks only",
+        "description": "Short ticks; no frame or grid"
+      }
+    },
+    "presets": [
+      {
+        "id": "quiet",
+        "label": "01 \u00b7 Quiet precision",
+        "description": "Hiragino light, mono details, generous margins and a softly tinted diagram.",
+        "font": "hiragino",
+        "weight": "light",
+        "scale": "quiet",
+        "equation_size": "balanced",
+        "reference": "quiet",
+        "mono": "captions",
+        "space": "gallery",
+        "layout": "columns",
+        "panel": "wash",
+        "paper": "ivory",
+        "plot": "open"
+      },
+      {
+        "id": "editorial",
+        "label": "02 \u00b7 Editorial air",
+        "description": "Helvetica Neue Light, asymmetric equations, hairline rules and almost invisible scaffolding.",
+        "font": "helvetica",
+        "weight": "light",
+        "scale": "balanced",
+        "equation_size": "large",
+        "reference": "tiny",
+        "mono": "technical",
+        "space": "editorial",
+        "layout": "editorial",
+        "panel": "rules",
+        "paper": "white",
+        "plot": "ticks"
+      },
+      {
+        "id": "warm",
+        "label": "03 \u00b7 Warm geometry",
+        "description": "Avenir Next, quiet mono captions, horizontal rhythm and floating plots.",
+        "font": "avenir",
+        "weight": "regular",
+        "scale": "quiet",
+        "equation_size": "balanced",
+        "reference": "quiet",
+        "mono": "captions",
+        "space": "editorial",
+        "layout": "rows",
+        "panel": "outline",
+        "paper": "warm",
+        "plot": "frameless"
+      },
+      {
+        "id": "typeset",
+        "label": "04 \u00b7 Typeset clarity",
+        "description": "Computer Modern text and maths, typewriter details and a fine technical frame.",
+        "font": "cm",
+        "weight": "regular",
+        "scale": "balanced",
+        "equation_size": "balanced",
+        "reference": "readable",
+        "mono": "cm",
+        "space": "compact",
+        "layout": "columns",
+        "panel": "wash",
+        "paper": "ivory",
+        "plot": "frame"
+      }
+    ]
+  },
+  "SLIDE": {
+    "width": 1600,
+    "height": 900,
+    "margin": 96,
+    "content_top": 160,
+    "dense_content_top": 112,
+    "pipeline_height": 270,
+    "pipeline_top": 88,
+    "tracking_example_top": 444,
+    "pipeline_panel_padding": 20,
+    "pipeline_caption_top": 226,
+    "pipeline_signal_top": 172,
+    "pipeline_corner_radius": 0,
+    "pipeline_phase_size": 28,
+    "column_gap": 80,
+    "visual_width": 664,
+    "equation_size": 28,
+    "problem_header_top": 24,
+    "problem_math_top": 166,
+    "problem_constraint_gap": 48,
+    "problem_detail_gap": 12,
+    "problem_intro_offset": 0,
+    "problem_title_gap": 12,
+    "callout_label_size": 20,
+    "annotation_size": 20,
+    "footer_size": 14,
+    "status_size": 20,
+    "diagram_title_size": 28,
+    "diagram_label_size": 20,
+    "notation_size": 28,
+    "body_size": 28,
+    "plot_label_size": 20,
+    "tracking_plot_height": 305.3333333333,
+    "tracking_plot_width": 664,
+    "tracking_plot_left": 88,
+    "tracking_label_inset": 24,
+    "tracking_plot_right": 20,
+    "tracking_plot_bottom": 92,
+    "tracking_plot_inset": 12,
+    "collision_scene_height": 600,
+    "collision_scene_top_offset": -10
+  },
+  "STILL_VIEW": {
+    "horizontal_span": 3.4,
+    "inset": 18
+  },
+  "ROADMAP": {
+    "world_width": 4800,
+    "world_top": -400,
+    "world_height": 1300,
+    "label_size": 32,
+    "detail_size": 20,
+    "endpoint_size": 40,
+    "label_gap": 14,
+    "line_height": 1.25,
+    "line_width": 2.4,
+    "node_radius": 7,
+    "arrow_size": 11,
+    "connector_color": "#939590",
+    "iros_color": "#4D719E",
+    "prototype_color": "#A02D3C",
+    "paper_color": "#FFFFFF",
+    "paper_shadow": "0 18px 38px rgba(36,38,34,0.20), 0 3px 9px rgba(36,38,34,0.08)",
+    "photo_shadow": "0 12px 30px rgba(36,38,34,0.12)",
+    "move_seconds": 1.6,
+    "reveal_start": 0.45,
+    "cameras": [
+      [
+        0,
+        0
+      ],
+      [
+        650,
+        0
+      ],
+      [
+        1800,
+        -330
+      ],
+      [
+        2800,
+        0
+      ],
+      [
+        3100,
+        0
+      ]
+    ],
+    "focus": {
+      "x": 130,
+      "y": 260,
+      "width": 980,
+      "height": 234,
+      "label_y": 528,
+      "anchor_x": 620,
+      "anchor_y": 660
+    },
+    "bachelor": {
+      "x": 1220,
+      "y": 70,
+      "width": 340,
+      "height": 481,
+      "label_y": 590,
+      "anchor_x": 1390,
+      "anchor_y": 660
+    },
+    "iros": {
+      "x": 2030,
+      "y": -295,
+      "width": 360,
+      "height": 466,
+      "label_y": 222,
+      "anchor_x": 2210,
+      "anchor_y": 310
+    },
+    "venice": {
+      "x": 2550,
+      "y": -195,
+      "width": 650,
+      "height": 383,
+      "label_y": 220,
+      "anchor_x": 2875,
+      "anchor_y": 310
+    },
+    "prototype": {
+      "x": 3160,
+      "y": 225,
+      "width": 700,
+      "height": 246,
+      "label_y": 528,
+      "anchor_x": 3510,
+      "anchor_y": 660
+    },
+    "semester": {
+      "x": 4240,
+      "y": 596,
+      "width": 420,
+      "label_y": 596,
+      "anchor_x": 4200,
+      "anchor_y": 660
+    }
+  },
+  "FLEET_INTRO": {
+    "initial_x": 300,
+    "final_x": 970,
+    "diagram_y": 420,
+    "project_x": [
+      65,
+      20
+    ],
+    "project_y": [
+      52,
+      -39,
+      -110
+    ],
+    "keyframe_label_top": 190,
+    "keyframe_label_width": 360,
+    "keyframe_radius_x": 145,
+    "keyframe_radius_y": 195,
+    "keyframe_tint": 0.065,
+    "final_keyframe_tint": 0.035,
+    "number_top": 260,
+    "number_width": 170,
+    "robot_label_left": 470,
+    "robot_label_top": 265,
+    "robot_label_width": 225,
+    "robot_label_height": 60,
+    "label_time_fraction": 0.35,
+    "fleet_label_left": 445,
+    "fleet_label_top": 560,
+    "fleet_label_width": 380,
+    "callout_padding_x": 18,
+    "callout_padding_y": 14,
+    "bundle_tint": 0.07,
+    "label_gap": 12,
+    "axis_y": 680,
+    "axis_width": 1.1,
+    "axis_tick": 5,
+    "axis_opacity": 0.45,
+    "axis_label_gap": 70,
+    "time_label_top": 702,
+    "horizon_top": 665,
+    "horizon_caption_top": 713,
+    "endpoint_left": 1160,
+    "endpoint_top": 340,
+    "endpoint_width": 340,
+    "endpoint_gap": 8,
+    "endpoint_heading_gap": 14,
+    "endpoint_equation_size": 27,
+    "endpoint_tint": 0.1,
+    "reveal_seconds": 0.4,
+    "path_reveal_seconds": 1.5,
+    "leader_width": 2.2,
+    "leader_opacity": 0.85,
+    "pixel_ratio": 1.5,
+    "drone_scale": 60,
+    "highlight_robot": 2,
+    "path_width": 1.6,
+    "path_opacity": 0.45,
+    "path_highlight_width": 2.8,
+    "path_highlight_opacity": 0.9,
+    "bounds_samples": 60,
+    "trail_fraction": 0.13333333333333333,
+    "trail_width": 0.9,
+    "robot_half_size": 1.5,
+    "robot_opacity": 0.85,
+    "arm_opacity": 0.35,
+    "grid_opacity": 0.16,
+    "grid_width": 0.75,
+    "outline_opacity": 0.23,
+    "outline_width": 1.05
+  },
+  "CORNELL_SETUP": {
+    "problem_left": 940,
+    "problem_top": 212,
+    "problem_width": 564,
+    "heading_gap": 38,
+    "equation_size": 28,
+    "keyframes": {
+      "initial_x": 215,
+      "final_x": 650,
+      "diagram_y": 420,
+      "project_x": [
+        43,
+        13
+      ],
+      "project_y": [
+        44,
+        -33,
+        -93
+      ],
+      "keyframe_label_top": 212,
+      "keyframe_label_width": 240,
+      "keyframe_radius_x": 100,
+      "keyframe_radius_y": 170,
+      "number_top": 270,
+      "number_width": 170,
+      "robot_label_left": 330,
+      "robot_label_top": 280,
+      "robot_label_width": 225,
+      "robot_label_height": 60,
+      "fleet_label_left": 250,
+      "fleet_label_top": 605,
+      "fleet_label_width": 380,
+      "axis_y": 720,
+      "time_label_top": 742,
+      "horizon_top": 705,
+      "horizon_caption_top": 753,
+      "drone_scale": 54
+    }
+  },
+  "CORNELL_RELATIVE": {
+    "frame_left": 48,
+    "frame_top": 38,
+    "frame_width": 1504,
+    "frame_height": 808,
+    "origin_x": 778,
+    "origin_y": 414,
+    "approach_seconds": 1.8,
+    "contact_camera_fraction": 0.19,
+    "camera_return_seconds": 0.8,
+    "departure_seconds": 1.3,
+    "finish_hold_seconds": 0.25,
+    "reset_fade_seconds": 0.45,
+    "reset_blank_seconds": 0.12,
+    "handoff_hold_seconds": 0.2,
+    "envelope_width": 1.6,
+    "envelope_opacity": 0.52,
+    "envelope_fill_opacity": 0.035,
+    "envelope_meridian_opacity": 0.16
+  },
+  "COLLISION_VIEW": {
+    "horizontal_span": 4.0,
+    "playback_speed": 1.5
+  },
+  "PROBLEM_INTRO": {
+    "shift_seconds": 0.55
+  },
+  "CALLOUT": {
+    "stroke_width": 1.25,
+    "term_padding": 6,
+    "term_tint": 0.07,
+    "label_gap": 28,
+    "objective_color": "#4D719E",
+    "model_color": "#4D719E",
+    "endpoint_color": "#4D719E",
+    "constraint_color": "#A02D3C"
+  },
+  "FLEET_SCALING": {
+    "plot_left": 840,
+    "plot_top": 102,
+    "width": 664,
+    "height": 651,
+    "panel_height": 336,
+    "k_plot_top": 315,
+    "frame_left": 94,
+    "frame_top": 48,
+    "frame_width": 550,
+    "frame_height": 215,
+    "x_min": 1.3,
+    "x_max": 20.7,
+    "y_min": 0.001,
+    "y_max": 1000,
+    "x_ticks": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "scp_color": "#4D719E",
+    "line_width": 2.2,
+    "marker_radius": 3.4,
+    "marker_fill": "#4D719E",
+    "marker_width": 1.0,
+    "outer_opacity": 0.1,
+    "scp_inner_opacity": 0.2,
+    "x_tick_label_y": 287,
+    "x_label_y": 327,
+    "y_tick_label_gap": 16,
+    "band_note_inset_x": 22,
+    "band_note_bottom": 14,
+    "legend_inset_x": 22,
+    "legend_inset_y": 26,
+    "callout_top_gap": 26,
+    "callout_color": "#A02D3C",
+    "callout_width": 1.25,
+    "callout_ring_radius": 8,
+    "callout_leader_gap": 8,
+    "callout_baseline_shift": 0.35,
+    "callout_ring_seconds": 0.3,
+    "callout_leader_seconds": 0.3,
+    "callout_label_seconds": 0.2
+  },
+  "DISCRETIZATION_SCALING": {
+    "x_min": 5,
+    "x_max": 205,
+    "x_ticks": [
+      10,
+      50,
+      100,
+      150,
+      200
+    ],
+    "cutoff_fraction": 0.1,
+    "cutoff_color": "#A02D3C",
+    "cutoff_tint": 0.055,
+    "cutoff_width": 1.4,
+    "cutoff_dash": [
+      5,
+      5
+    ],
+    "cutoff_label_dx": 12,
+    "cutoff_label_top": 19,
+    "cutoff_label_line_gap": 22,
+    "reveal_seconds": 0.3
+  },
+  "SCENE_FRAME": {
+    "stroke": "#7C8B83",
+    "opacity": 0.28,
+    "width": 1.2,
+    "label_inset": 20,
+    "label_size": 20
+  },
+  "CONTACT_REPLAY": {
+    "intro_seconds": 1.6,
+    "playback_speed": 1.5,
+    "spawn_start": 0.52,
+    "spawn_end": 0.9,
+    "samples_fade_end": 0.55,
+    "path_handoff_start": 0.1,
+    "path_handoff_end": 0.45,
+    "plot_left": 840,
+    "plot_top": 180,
+    "width": 664,
+    "height": 560,
+    "frame_left": 94,
+    "frame_top": 66,
+    "frame_width": 550,
+    "frame_height": 360,
+    "y_min": 0,
+    "y_max": 3,
+    "x_tick_label_y": 456,
+    "x_label_y": 496,
+    "y_tick_label_gap": 16,
+    "curve_color": "#386875",
+    "curve_width": 2.4,
+    "cursor_radius": 4,
+    "guide_color": "#85888B",
+    "guide_width": 1.4,
+    "guide_dash": [
+      6,
+      6
+    ],
+    "threshold_width": 1.1,
+    "threshold_dash": [
+      5,
+      5
+    ],
+    "exclusion_fill": "#85888B",
+    "exclusion_opacity": 0.1,
+    "highlight_color": "#A02D3C",
+    "highlight_width": 1.8,
+    "contact_radius": 7,
+    "contact_label_dx": 90,
+    "contact_label_dy": 40,
+    "contact_label_gap": 10,
+    "contact_label_size": 20,
+    "contact_label_padding_x": 10,
+    "contact_label_padding_y": 6,
+    "contact_label_background_opacity": 0.1,
+    "active_set_label_size": 20,
+    "active_set_math_size": 28,
+    "active_set_leader_gap": 10,
+    "active_set_leader_end": 28,
+    "active_set_label_dy": 49,
+    "active_set_math_dy": 85,
+    "trace_samples": 360
+  },
+  "CONTACT_CASES": {
+    "row_tops": [
+      118,
+      492
+    ],
+    "scene_left": 96,
+    "scene_width": 390,
+    "scene_offset": 38,
+    "scene_height": 250,
+    "plot_left": 580,
+    "plot_width": 420,
+    "plot_height": 208,
+    "plot_offset": 50,
+    "plot_samples": 500,
+    "distance_ranges": [
+      [
+        0.85,
+        2.15
+      ],
+      [
+        0.992,
+        1.08
+      ]
+    ],
+    "distance_ticks": [
+      2,
+      1.05
+    ],
+    "plot_label_size": 26,
+    "tick_gap": 18,
+    "time_label_gap": 54,
+    "heading_size": 28,
+    "heading_color": "#A02D3C",
+    "curve_color": "#386875",
+    "curve_width": 2.6,
+    "active_width": 5,
+    "contact_radius": 5,
+    "azimuth": -0.62,
+    "elevation": 0.55,
+    "scene_scale": 135,
+    "drone_size": 0.72,
+    "lift": 0.6,
+    "grid_span": 1.4,
+    "grid_step": 0.5,
+    "grid_opacity": 0.12,
+    "path_width": 2,
+    "path_opacity": 0.5,
+    "envelope_opacity": 0.32,
+    "panel_left": 1090,
+    "panel_width": 414,
+    "panel_top": 205,
+    "condition_tops": [
+      272,
+      420,
+      568
+    ],
+    "condition_size": 26,
+    "condition_heading_size": 22,
+    "condition_line_gap": 35,
+    "condition_body_gap": 42,
+    "proposition_center_y": 460
+  },
+  "RESULT_CALLOUT": {
+    "background": "#EAEFF2",
+    "accent": "#4D719E",
+    "padding": 28,
+    "kind_size": 20,
+    "statement_size": 28,
+    "assumption_size": 20,
+    "line_height": 1.4,
+    "kind_gap": 18,
+    "assumption_gap": 20
+  },
+  "RELATIVE_VIEW": {
+    "introduce_seconds": 2.2,
+    "setup_seconds": 2.0,
+    "flight_seconds": 2.5,
+    "contact_dwell_seconds": 0.8,
+    "plane_seconds": 2.8,
+    "rotate_seconds": 2.0,
+    "frame_left": 96,
+    "frame_top": 150,
+    "frame_width": 944,
+    "frame_height": 600,
+    "origin_x": 568,
+    "origin_y": 450,
+    "scale": 208,
+    "azimuth": -0.62,
+    "elevation": 0.55,
+    "plane_azimuth": -0.72,
+    "plane_elevation": 0.25,
+    "grid_span": 2.3,
+    "grid_front": 2.8,
+    "grid_step": 0.5,
+    "grid_opacity": 0.1,
+    "grid_width": 0.9,
+    "grid_fill_opacity": 0.025,
+    "grid_source_opacity": 0.16,
+    "grid_source_width": 1.0,
+    "grid_outline_opacity": 0.23,
+    "grid_outline_width": 1.4,
+    "grid_minor_ratio": 0.35,
+    "focus_start": 0.65,
+    "ground_depth": 0.6,
+    "actor_size": 0.85,
+    "actor_path_opacity": 0.28,
+    "actor_path_width": 2.0,
+    "actor_envelope_opacity": 0.26,
+    "curve_color": "#537C63",
+    "curve_width": 3.0,
+    "vector_width": 1.6,
+    "vector_dash": [
+      6,
+      6
+    ],
+    "arrow_size": 9,
+    "tip_radius": 5,
+    "endpoint_radius": 4,
+    "origin_radius": 2.5,
+    "ball_color": "#747474",
+    "ball_fill_opacity": 0.075,
+    "ball_edge_opacity": 0.12,
+    "ball_width": 1.1,
+    "ball_surface_opacity": 0.97,
+    "ball_texture_size": 512,
+    "ball_light": [
+      -0.45,
+      -0.6,
+      0.75
+    ],
+    "ball_shadow": [
+      146,
+      149,
+      148
+    ],
+    "ball_highlight": [
+      246,
+      246,
+      243
+    ],
+    "ball_ambient": 0.12,
+    "ball_specular": 0.08,
+    "ball_shininess": 28,
+    "ball_equator_opacity": 0.2,
+    "ball_back_ratio": 0.0,
+    "ball_back_dash": [
+      5,
+      7
+    ],
+    "curve_hidden_opacity": 0.3,
+    "curve_hidden_dash": [
+      5,
+      6
+    ],
+    "section_opacity": 0.5,
+    "plane_color": "#4D719E",
+    "plane_fill_opacity": 0.17,
+    "plane_edge_opacity": 0.3,
+    "plane_width": 1.1,
+    "endpoint_vector_width": 1.2,
+    "endpoint_vector_opacity": 0.62,
+    "endpoint_vector_inside_opacity": 0.23,
+    "plane_x_min": -1.75,
+    "plane_x_max": 1.55,
+    "plane_y_min": -1.05,
+    "plane_y_max": 1.02,
+    "contact_color": "#A02D3C",
+    "contact_radius": 6,
+    "contact_label_gap": 22,
+    "label_size": 24,
+    "math_size": 28,
+    "caption_size": 20,
+    "text_x": 1090,
+    "callout_y": 450,
+    "callout_width": 414,
+    "label_gap": 22,
+    "caption_equation_gap": 48,
+    "arrow_angle": 0.4,
+    "radius_angle": -2.3,
+    "radius_color": "#5E6168",
+    "radius_opacity": 0.75,
+    "radius_width": 1.1,
+    "radius_dash": [
+      5,
+      6
+    ],
+    "radius_label_gap": 16,
+    "start_label_dx": -8,
+    "end_label_dy": 8,
+    "plane_label_dx": 8
+  },
+  "BARYCENTRIC": {
+    "durations": [
+      0,
+      2.4,
+      1.8,
+      4.4,
+      0.9
+    ],
+    "reconstruction_pass_seconds": [
+      2.3,
+      2.1
+    ],
+    "flight_fraction": 0.87,
+    "equation_reveal_fraction": 0.12,
+    "frame": [
+      96,
+      150,
+      664,
+      600
+    ],
+    "frame_caption_dx": 24,
+    "frame_caption_dy": 28,
+    "origin": [
+      428,
+      435
+    ],
+    "scale": 195,
+    "common_color": "#B89B32",
+    "ghost_color": "#888888",
+    "trajectory_color": "#4D719E",
+    "relative_color": "#537C63",
+    "scene_azimuth": -0.62,
+    "scene_elevation": 0.55,
+    "glyph_scale": 62,
+    "glyph_azimuth": 0,
+    "glyph_elevation": -1.5707963267948966,
+    "path_width": 2.2,
+    "ghost_width": 1.4,
+    "ghost_opacity": 0.32,
+    "path_opacity": 0.88,
+    "path_inactive_opacity": 0.3,
+    "barycenter_width": 2.7,
+    "barycenter_radius": 5,
+    "barycenter_dash": [
+      1,
+      7
+    ],
+    "relative_dash": [
+      1,
+      6
+    ],
+    "keyframe_opacity": 0.3,
+    "keyframe_width": 1.2,
+    "endpoint_radius": 3,
+    "endpoint_opacity": 0.5,
+    "vector_width": 2,
+    "arrow_size": 8,
+    "keyframe_time_gap": 40,
+    "legend_right_inset": 154,
+    "legend_bottom_inset": 30,
+    "legend_row_gap": 34,
+    "legend_line_length": 44,
+    "legend_label_gap": 16,
+    "equation_x": 840,
+    "decomposition_heading_y": 190,
+    "common_definition_y": 250,
+    "relative_definition_y": 316,
+    "reconstruction_heading_y": 426,
+    "reconstruction_y": 480,
+    "cost_heading_y": 596,
+    "cost_y": 668,
+    "constraint_x": 1320,
+    "common_cost_wash": [
+      888,
+      626,
+      192,
+      84
+    ],
+    "relative_cost_wash": [
+      1109,
+      626,
+      414,
+      84
+    ],
+    "cost_fill_opacity": 0.14,
+    "cost_outline_opacity": 0.65,
+    "cost_outline_width": 1.1,
+    "cost_callout_y": 737,
+    "math_size": 30,
+    "cost_size": 28,
+    "caption_size": 22,
+    "small_size": 24,
+    "callout_size": 20
+  },
+  "NORMALIZATION": {
+    "scaling_seconds": 1.2,
+    "time_reveal_seconds": 0.6,
+    "step_reveal_seconds": 0.2,
+    "rotate_seconds": 0.7,
+    "reflect_seconds": 1.6,
+    "endpoints_seconds": 0.8,
+    "reflection_fade_in_seconds": 0.2,
+    "reflection_fade_out_seconds": 0.4,
+    "reflection_ghost_color": "#8B7B9C",
+    "reflection_ghost_opacity": 0.46,
+    "reflection_selected_color": "#537C63",
+    "reflection_label_offset_x": 60,
+    "reflection_label_gap": 30,
+    "unit_radius": 160,
+    "grid_major_opacity": 0.16,
+    "grid_minor_opacity": 0.065,
+    "grid_width": 0.9,
+    "grid_subdivisions": 2,
+    "axis_extent": 2.35,
+    "axis_opacity": 0.3,
+    "axis_width": 1.0,
+    "axis_head": 6,
+    "axis_color": "#747474",
+    "panel_left": 1090,
+    "panel_top": 150,
+    "panel_width": 446,
+    "panel_height": 600,
+    "heading_size": 34,
+    "heading_line_height": 1.25,
+    "heading_offset_y": -10,
+    "list_top": 76,
+    "list_row": 72,
+    "list_size": 28,
+    "list_number_width": 72,
+    "list_label_width": 132,
+    "list_math_gap": 14,
+    "takeaway_size": 26,
+    "tuple_gap": 10,
+    "tuple_size": 32,
+    "bounds_gap": 16,
+    "bounds_size": 26,
+    "bounds_line_height": 1.5,
+    "domain_color": "#4D719E",
+    "domain_opacity": 0.085,
+    "endpoint_gap": 27,
+    "coordinate_gap": 32,
+    "end_label_radial_x": 55,
+    "end_label_radial_y": 35,
+    "end_label_center": 30,
+    "contact_label_radial_x": 56,
+    "initial_label_dx": 45
+  },
+  "CONTACT_THEORY": {
+    "panel_left": 1090,
+    "panel_width": 414,
+    "math_size": 28,
+    "small_math_size": 24,
+    "caption_size": 22,
+    "line_width": 3,
+    "emphasis_width": 4.5,
+    "near_color": "#537C63",
+    "far_color": "#A02D3C",
+    "reaction_color": "#A02D3C",
+    "variation_color": "#B18254",
+    "side_opacity": 0.075,
+    "ghost_opacity": 0.2,
+    "dash": [
+      7,
+      7
+    ],
+    "dot_radius": 5,
+    "label_gap": 28,
+    "callout_bottom": 750,
+    "cost_caption_y": 160,
+    "cost_equation_y": 228,
+    "cost_top": 290,
+    "cost_row": 70,
+    "cost_value_inset": 50,
+    "cost_bar_width": 364,
+    "cost_bar_height": 3,
+    "cost_bar_offset": 43,
+    "zoom_radius": 285,
+    "zoom_origin_y": 640,
+    "radius_direction": [
+      0.65,
+      -0.7599342076785331
+    ],
+    "radius_label_dx": 18,
+    "velocity_length": 145,
+    "acceleration_length": 110,
+    "jump_length": 125,
+    "plot_left": 1110,
+    "plot_width": 370,
+    "plot_height": 95,
+    "acceleration_plot_top": 420,
+    "jerk_plot_top": 660,
+    "plot_time_label_gap": 21,
+    "symmetry_label_dx": -24,
+    "symmetry_label_dy": 38,
+    "symmetry_callout_start": 0.8,
+    "free_caption_y": 160,
+    "free_equation_y": 235,
+    "free_clock_y": 290,
+    "free_status_inset": 24,
+    "free_status_bottom": 30,
+    "free_fade_seconds": 0.45,
+    "free_endpoint_seconds": 0.6,
+    "free_chord_seconds": 0.2,
+    "free_result_seconds": 0.35,
+    "drone_scale": 340,
+    "drone_size": 0.85,
+    "durations": {
+      "domain": [
+        1.6,
+        1.5
+      ],
+      "side": [
+        1.8,
+        0.35,
+        1.6,
+        1.0
+      ],
+      "cubic": [
+        0,
+        1.3,
+        2.6,
+        1.2,
+        1.2
+      ],
+      "laws": [
+        0,
+        2.2,
+        2.4,
+        2.4,
+        3.0,
+        3.6,
+        1.2
+      ],
+      "construction": [
+        0,
+        0.5
+      ]
+    }
+  },
+  "CONTACT_CONSTRUCTION": {
+    "centers": [
+      320,
+      800,
+      1280
+    ],
+    "center_y": 510,
+    "radius": 210,
+    "figure_top": 185,
+    "figure_width": 448,
+    "figure_height": 310,
+    "figure_padding": 12,
+    "time_windows": {
+      "free": [
+        0.34,
+        0.66
+      ],
+      "point": [
+        0.34,
+        0.66
+      ],
+      "arc": [
+        0.16,
+        0.78
+      ]
+    },
+    "figure_fill": "#FFFFFF",
+    "figure_outline": "#D8DCD7",
+    "figure_line_width": 1,
+    "disk_opacity": 0.23,
+    "disk_width": 0.8,
+    "curve_width": 3,
+    "arc_width": 4.5,
+    "contact_radius": 5,
+    "endpoint_radius": 3.5,
+    "endpoint_width": 1.4,
+    "point_arrow_length": 40,
+    "arc_arrow_length": 18,
+    "arc_arrow_count": 9,
+    "arrow_width": 1.5,
+    "arrow_head": 7,
+    "arc_arrow_head": 5,
+    "arrow_angle": 0.4,
+    "caption_y": 150,
+    "law_y": 548,
+    "caption_size": 25,
+    "law_size": 34,
+    "junction_rule": [
+      96,
+      655,
+      1408
+    ],
+    "junction_rule_color": "#D8DCD7",
+    "junction_rule_width": 1,
+    "continuity_caption": [
+      96,
+      700
+    ],
+    "tangency_caption": [
+      880,
+      700
+    ],
+    "junction_caption_size": 22,
+    "junction_size": 32,
+    "continuity_position": [
+      96,
+      760
+    ],
+    "tangency_position": [
+      880,
+      760
+    ],
+    "contact_label_size": 23,
+    "contact_label_dx": 24,
+    "contact_label_dy": 27
+  },
+  "SCP": {
+    "scene_left": 96,
+    "scene_top": 150,
+    "scene_width": 664,
+    "scene_height": 600,
+    "node_radius": 2.7,
+    "path_width": 1.15,
+    "path_opacity": 0.85,
+    "ghost_opacity": 0.14,
+    "grid_opacity": 0.065,
+    "circle_width": 1.2,
+    "circle_opacity": 0.6,
+    "circle_fill_opacity": 0.035,
+    "arc_half_angle": 0.36,
+    "arc_samples": 20,
+    "normal_width": 1.3,
+    "normal_head": 4,
+    "halfplane_span": 0.18,
+    "halfplane_depth": 0.08,
+    "halfplane_opacity": 0.075,
+    "halfplane_width": 1.7,
+    "halfplane_line_opacity": 0.85,
+    "halfplane_refresh_dim": 0.24,
+    "discretize_seconds": 2.6,
+    "linearize_seconds": 1.0,
+    "first_iteration_seconds": 0.8,
+    "iteration_seconds": 0.7,
+    "finish_seconds": 0.5,
+    "move_start": 0.04,
+    "move_end": 0.48,
+    "refit_start": 0.59,
+    "refit_end": 0.83
+  },
+  "IMPACT_STUDY": {
+    "field": "#000000",
+    "light_size": 5.0,
+    "glow_size": 14.0,
+    "glow_opacity": 0.18,
+    "accent": "#985B3D",
+    "panel_gap": 16,
+    "reference_credit": "Jacob Kegerreis / Durham University \u00b7 NASA Ames"
+  },
+  "PLANET_SHOW": {
+    "field": "#05070E",
+    "core_size": 5.2,
+    "glow_size": 18.0,
+    "glow_alpha": 0.24,
+    "large_low": [
+      0.18,
+      0.24,
+      0.95
+    ],
+    "large_high": [
+      0.38,
+      0.93,
+      1.0
+    ],
+    "small_low": [
+      0.95,
+      0.25,
+      0.12
+    ],
+    "small_high": [
+      1.0,
+      0.87,
+      0.4
+    ],
+    "conflict": [
+      1.0,
+      0.12,
+      0.27
+    ],
+    "yaw": 0.22,
+    "pitch": 0.2,
+    "vortex_light_scale": 0.72,
+    "drain_yaw": 0.18,
+    "drain_pitch": 0.5,
+    "drain_light_scale": 1.02,
+    "drain_glow_alpha": 0.14,
+    "drain_glow_size": 22.0,
+    "drain_bloom_size": 36.0,
+    "drain_bloom_alpha": 0.012,
+    "drain_core_white": 0.28,
+    "drain_inner_low": [
+      1.0,
+      0.12,
+      0.09
+    ],
+    "drain_inner_high": [
+      1.0,
+      0.46,
+      0.16
+    ],
+    "drain_outer_palette": [
+      [
+        0.2,
+        0.25,
+        1.0
+      ],
+      [
+        0.1,
+        0.52,
+        1.0
+      ],
+      [
+        0.12,
+        0.85,
+        1.0
+      ],
+      [
+        0.64,
+        0.94,
+        1.0
+      ]
+    ],
+    "drain_inner_palette": [
+      [
+        1.0,
+        0.1,
+        0.1
+      ],
+      [
+        1.0,
+        0.18,
+        0.12
+      ],
+      [
+        1.0,
+        0.42,
+        0.12
+      ],
+      [
+        1.0,
+        0.76,
+        0.2
+      ],
+      [
+        1.0,
+        0.92,
+        0.5
+      ]
+    ],
+    "drain_trail_seconds": 7.0,
+    "drain_trail_steps": 8,
+    "drain_trail_alpha": 0.22,
+    "drain_focus_height": 3800.0,
+    "drain_view_extent": 680.0
+  },
+  "CONTACT_CATALOGUE": {
+    "origin_x": 558,
+    "origin_y": 440,
+    "radius": 178,
+    "panel_left": 1090,
+    "panel_width": 414,
+    "math_size": 28,
+    "caption_size": 22,
+    "family_size": 64,
+    "line_width": 3,
+    "arc_width": 5,
+    "dot_radius": 5,
+    "near_color": "#537C63",
+    "reaction_color": "#A02D3C",
+    "angular_color": "#386875",
+    "energy_color": "#B18254",
+    "grid_color": "#87918C",
+    "muted_color": "#747A77",
+    "disk_color": "#CDD0C9",
+    "disk_opacity": 0.23,
+    "ghost_opacity": 0.18,
+    "plot_height": 95,
+    "invariant_plot_top": 405,
+    "energy_plot_top": 700,
+    "overview_columns": [
+      96,
+      344,
+      592,
+      840
+    ],
+    "overview_rows": [
+      132,
+      460
+    ],
+    "overview_card_width": 230,
+    "overview_card_height": 290,
+    "overview_label_left": 18,
+    "overview_label_top": 36,
+    "overview_label_size": 32,
+    "overview_figure_inset": 12,
+    "overview_figure_top": 62,
+    "overview_figure_height": 214,
+    "overview_figure_fill": "#FFFFFF",
+    "overview_figure_outline_width": 1.2,
+    "overview_radius": 46,
+    "overview_contact_radius": 3.5,
+    "overview_callout_left": 1110,
+    "overview_callout_top": 200,
+    "overview_callout_width": 394,
+    "overview_question_top": 300,
+    "overview_question_line_gap": 44,
+    "overview_legend_left": 1110,
+    "overview_legend_top": 570,
+    "overview_legend_gap": 50,
+    "overview_group_colors": [
+      "#4D719E",
+      "#C7A34D",
+      "#A02D3C"
+    ],
+    "callout_left": 1110,
+    "callout_top": 270,
+    "callout_width": 394,
+    "primitive_origin_x": 558,
+    "primitive_origin_y": 450,
+    "primitive_radius": 210,
+    "primitive_timeline_y": 700,
+    "timeline_width": 255,
+    "timeline_gap": 148,
+    "proof_curve_origin_y": 365,
+    "proof_radius": 160,
+    "clearance_left": 170,
+    "clearance_top": 610,
+    "clearance_width": 800,
+    "clearance_height": 110,
+    "durations": {
+      "invariants": [
+        0,
+        2.8,
+        4.0,
+        3.4,
+        5.0,
+        5.0
+      ],
+      "transitions": [
+        0,
+        2.9,
+        3.7,
+        3.7
+      ],
+      "mergers": [
+        0,
+        5.3
+      ],
+      "catalogue": [
+        0,
+        0.6,
+        0.6,
+        1.2
+      ],
+      "proof": [
+        0,
+        1.8,
+        1.5,
+        1.4,
+        1.2,
+        1.2,
+        1.6,
+        1.5
+      ],
+      "regimes": [
+        0,
+        4.2,
+        8
+      ]
+    }
+  },
+  "CONTACT_TRANSITIONS": {
+    "comparison": {
+      "intro_seconds": 0.8,
+      "path_color": "#365C43",
+      "path_width": 4.4,
+      "locus_color": "#69756D",
+      "locus_width": 2.4,
+      "locus_dash": [
+        8,
+        5
+      ],
+      "crown_y": 230,
+      "scene_top": 186,
+      "focus_aspect": 1.925925925925926,
+      "connector_color": "#A2AAA1",
+      "focus_border_width": 1.2,
+      "connector_width": 1.2,
+      "sheet_offsets": {
+        "Grazing": 128,
+        "Osculation": 180,
+        "Merger": 128
+      },
+      "rotation_degrees": {
+        "split": -15
+      },
+      "plot_inset": 48,
+      "plot_top": 616,
+      "plot_height": 144,
+      "box_top": 554,
+      "box_height": 258,
+      "box_fill": "#FFFFFF",
+      "box_stroke": "#D4D8D2",
+      "box_width": 1.2,
+      "detail_size": 20,
+      "detail_right": 24,
+      "tick_label_gap": 23,
+      "detail_label": "near contact",
+      "details": {
+        "grazing": {
+          "center": [
+            0.17,
+            0.97
+          ],
+          "width": 1.05
+        },
+        "split": {
+          "center": [
+            0,
+            0.985
+          ],
+          "width": 0.83
+        },
+        "arc": {
+          "center": [
+            -0.15,
+            0.985
+          ],
+          "width": 0.54
+        },
+        "merger_pa": {
+          "center": [
+            0.26,
+            0.9
+          ],
+          "width": 0.96
+        },
+        "merger_ap": {
+          "center": [
+            -0.16,
+            0.95
+          ],
+          "width": 0.78
+        }
+      }
+    },
+    "layouts": {
+      "transitions": {
+        "lefts": [
+          96,
+          576,
+          1056
+        ],
+        "width": 448,
+        "radius": 220
+      },
+      "mergers": {
+        "lefts": [
+          128,
+          832
+        ],
+        "width": 640,
+        "radius": 300
+      }
+    },
+    "panel": {
+      "top": 110,
+      "bottom": 812,
+      "merger_padding": 20
+    },
+    "panel_label_size": 20,
+    "merger_rows": {
+      "left": 208,
+      "width": 1184,
+      "tops": [
+        80,
+        450
+      ],
+      "height": 340,
+      "scene_left": 205,
+      "scene_width": 600,
+      "scene_top": 60,
+      "scene_bottom": 328,
+      "circle_radius": 120,
+      "circle_origin_y": 198,
+      "plot_left": 845,
+      "plot_top": 100,
+      "plot_width": 440,
+      "plot_height": 210,
+      "norm_fractions": [
+        0.42,
+        0.58
+      ]
+    },
+    "framed_plot": {
+      "figure_scale": 0.8,
+      "circle_radius": 80,
+      "circle_origin_y": 350,
+      "center_radius": 3,
+      "scene_top": 186,
+      "scene_bottom": 450,
+      "plot_inset": 0,
+      "plot_top": 554,
+      "plot_height": 258,
+      "label_inset": 18,
+      "norm_top": 24,
+      "radius_below": 16,
+      "frame_width": 1.2
+    },
+    "scene_top": 186,
+    "scene_height": 342,
+    "center_y": 365,
+    "radius": 145,
+    "grazing_center_y": 978,
+    "grazing_radius": 660,
+    "plot_inset": 32,
+    "plot_top": 616,
+    "plot_height": 160,
+    "event_y": 144,
+    "norm_y": 578,
+    "mode_size": 30,
+    "sheet_size": 24,
+    "norm_size": 26,
+    "axis_size": 22,
+    "header_offset": {
+      "Grazing": 24,
+      "Osculation": 44,
+      "Merger": 22
+    },
+    "sheet_gap": 16,
+    "radius_label_gap": 14,
+    "time_label_gap": 12,
+    "tick_length": 6,
+    "path_color": "#537C63",
+    "contact_color": "#A02D3C",
+    "failure_color": "#A02D3C",
+    "failure_fill": 0.055,
+    "disk_color": "#EBECE6",
+    "grid_color": "#9EA59F",
+    "path_width": 3.4,
+    "arc_width": 6,
+    "contact_radius": 5.5,
+    "endpoint_radius": 5.5,
+    "locus_dash": [
+      5,
+      6
+    ],
+    "locus_opacity": 0.6,
+    "plot_samples": 900,
+    "violation_epsilon": 1e-09,
+    "intro_seconds": 1.8,
+    "reveal_seconds": 0.2,
+    "zoom_start": 0.35,
+    "zoom_end": 0.9,
+    "measure_fade_start": 0.55,
+    "measure_fade_end": 0.8,
+    "measure_color": "#747A77",
+    "measure_width": 1.8,
+    "measure_label_gap": 16,
+    "measure_size": 22,
+    "overview_headroom": 1.12,
+    "focus_dash": [
+      5,
+      5
+    ],
+    "replay_motion_end": 0.7,
+    "motion_end": 0.8,
+    "windows": {
+      "grazing": [
+        0.24,
+        0.76,
+        0.2,
+        0.9
+      ],
+      "split": [
+        0.39,
+        0.61,
+        0.012,
+        0.018
+      ],
+      "arc": [
+        0.36,
+        0.64,
+        0.002,
+        0.004
+      ],
+      "merger_pa": [
+        0.47,
+        0.72,
+        2e-06,
+        8e-06
+      ],
+      "merger_ap": [
+        0.28,
+        0.53,
+        2e-06,
+        8e-06
+      ]
+    }
+  },
+  "CORNELL_FLEET": {
+    "scene_bottom_extension": 40,
+    "matching_offset": [
+      -80,
+      0
+    ],
+    "contact_color": "#202322",
+    "separation_color": "#537C63",
+    "contact_width": 1.7,
+    "active_width": 2.5,
+    "pending_dash": [
+      6,
+      5
+    ],
+    "graph_heading_x": 1040,
+    "nodes": [
+      [
+        1375,
+        440
+      ],
+      [
+        1232,
+        244
+      ],
+      [
+        1089,
+        440
+      ]
+    ],
+    "node_scale": 58,
+    "node_radius": 35,
+    "node_label_gap": 47,
+    "number_size": 24,
+    "camera_elevation": -1.5707963267948966,
+    "graph_edge_color": "#202322",
+    "graph_edge_width": 2,
+    "flight_seconds": 5.5,
+    "contact_dwell_seconds": 0.9,
+    "search_seconds": 2.8,
+    "insert_seconds": 0.55,
+    "solve_seconds": 1.5,
+    "repeat_check_seconds": 0.65,
+    "repeat_insert_seconds": 0.45,
+    "repeat_solve_seconds": 1.15,
+    "repeat_hold_seconds": 0.4,
+    "replay_seconds": 5,
+    "replay_contact_window": 0.075
+  },
+  "CORNELL_PHASE": {
+    "left": 196,
+    "top": 136,
+    "width": 915.3846153846154,
+    "limits": [
+      -3.6,
+      1.5,
+      -1.7,
+      1.7
+    ],
+    "x_ticks": [
+      -3,
+      -2,
+      -1,
+      0,
+      1
+    ],
+    "background": "#FFFFFF",
+    "frame_color": "#8E9491",
+    "frame_width": 1.4,
+    "boundary_color": "#A6AAA7",
+    "boundary_width": 1.2,
+    "boundary_alpha": 1,
+    "active_color": "#4D719E",
+    "active_fill": "#D4DDE8",
+    "active_boundary_width": 1.3,
+    "collision_fill": "#E1E3DF",
+    "zero_axis_color": "#C4C8C4",
+    "zero_axis_width": 0.8,
+    "heading_inset_x": 24,
+    "heading_inset_y": 26,
+    "legend_heading_size": 20,
+    "legend_top": 240,
+    "legend_left": 1231,
+    "legend_step": 62,
+    "legend_font_size": 30,
+    "legend_callout_width": 84,
+    "legend_callout_height": 52,
+    "legend_callout_padding": 16,
+    "legend_active_text": "#4D719E",
+    "legend_slide_seconds": 0.2,
+    "key_inset_x": 24,
+    "key_inset_bottom": 36,
+    "key_row_gap": 44,
+    "key_line_length": 36,
+    "key_label_gap": 18,
+    "key_font_size": 24,
+    "key_padding": 12,
+    "key_width": 296,
+    "tick_font_size": 24,
+    "tick_length": 7,
+    "math_size": 30,
+    "trajectory_color": "#303334",
+    "trajectory_width": 4,
+    "contact_color": "#A02D3C",
+    "contact_width": 6,
+    "contact_outline_color": "#111111",
+    "contact_outline_width": 1.25,
+    "start_radius": 6,
+    "endpoint_radius": 7,
+    "endpoint_width": 2.5,
+    "contact_radius": 5.5,
+    "move_seconds": 1.5555555555555556,
+    "hold_seconds": 0.5333333333333333,
+    "slice_move_seconds": 1.9555555555555557,
+    "detail_left": 744.3846153846154,
+    "detail_top": 451,
+    "detail_width": 196,
+    "detail_limits": [
+      -1.36,
+      -1.26,
+      0.035,
+      0.105
+    ]
+  },
+  "PHASE_FIGURES": {
+    "background": "#FFFFFF",
+    "left": 96,
+    "top": 78,
+    "width": 1408,
+    "height": 730,
+    "limits": [
+      -2.4,
+      1.5,
+      0,
+      1.7
+    ],
+    "sections": [
+      {
+        "left": 64,
+        "top": 290,
+        "width": 720,
+        "height": 410
+      },
+      {
+        "left": 816,
+        "top": 290,
+        "width": 720,
+        "height": 410
+      }
+    ],
+    "legend_left": 240,
+    "legend_top": 235,
+    "legend_width": 1120,
+    "legend_font_size": 28,
+    "legend_swatch_size": 16,
+    "legend_gap": 10,
+    "legend_colors": [
+      "#BCCEE1",
+      "#EBCEC2",
+      "#D6C2D2",
+      "#B5D6CE",
+      "#D5D5D5",
+      "#EDE7BC",
+      "#F9C8CE",
+      "#D0E4AC"
+    ],
+    "legend_outline_colors": [
+      "#4478AB",
+      "#C87855",
+      "#8C5582",
+      "#328C78",
+      null,
+      "#CDBB44",
+      "#EF6677",
+      null
+    ],
+    "legend_outline_width": 1.8,
+    "tex_axis_width": 440,
+    "tex_font_size": 16,
+    "tex_frame_width": 0.3,
+    "tex_overview_frame_width": 0.24,
+    "frame_color": "#555A60",
+    "surface_order": [
+      "free",
+      "P",
+      "PP",
+      "PPP",
+      "left",
+      "right"
+    ],
+    "surface_labels": [
+      "F",
+      "P",
+      "PP",
+      "PPP",
+      "PA",
+      "AP"
+    ],
+    "surface_colors": [
+      "#4478AB",
+      "#C87855",
+      "#8C5582",
+      "#328C78",
+      "#CDBB44",
+      "#EF6677"
+    ],
+    "surface_alpha": 0.38,
+    "surface_dpi": 450,
+    "surface_step_seconds": 0.7,
+    "surface_fade_seconds": 0.35,
+    "tex_surface_legend_step": 55,
+    "tex_surface_legend_gap": 10,
+    "tex_swatch_size": 4.8,
+    "callout_color": "#A02D3C",
+    "callout_width": 2.5,
+    "callout_padding": 9,
+    "trajectory_color": "#303334",
+    "trajectory_width": 3.2,
+    "arc_width": 7,
+    "start_radius": 3.6,
+    "endpoint_radius": 3.8,
+    "cursor_radius": 2.4,
+    "contact_radius": 3.8,
+    "endpoint_color": "#000000",
+    "endpoint_width": 1.6,
+    "draw_seconds": 0.5,
+    "hold_seconds": 0.5
+  }
+}

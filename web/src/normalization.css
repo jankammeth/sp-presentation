@@ -1,0 +1,19 @@
+.reveal .normalization-canvas{position:absolute;inset:0;width:var(--slide-width);height:var(--slide-height);max-width:none;max-height:none;margin:0}
+.normalization-annotations{position:absolute;inset:0;pointer-events:none}
+.normalization-label{position:absolute;white-space:nowrap;line-height:1.4;font-weight:300}
+.normalization-label.tone-curve{color:var(--relative-curve-color)}
+.normalization-label.tone-contact{color:var(--relative-contact-color)}
+.normalization-label.tone-reflection-ghost{color:var(--normalization-reflection-ghost-color)}
+.normalization-label.tone-reflection-selected{color:var(--normalization-reflection-selected-color)}
+.normalization-proposition{position:absolute}
+.normalization-summary{position:absolute;left:var(--normalization-panel-left);top:var(--normalization-panel-top);width:var(--normalization-panel-width);height:var(--normalization-panel-height);font-family:var(--sans-font),sans-serif;font-weight:300;pointer-events:none}
+.reveal .normalization-summary h2{margin:0;transform:translateY(var(--normalization-heading-offset-y));font-family:inherit;font-size:var(--normalization-heading-size);line-height:var(--normalization-heading-line-height);font-weight:400;text-transform:none;letter-spacing:normal;color:var(--foreground)}
+.reveal .normalization-summary ol{position:absolute;top:var(--normalization-list-top);left:0;display:block;margin:0;padding:0;width:100%;list-style:none}
+.reveal .normalization-summary li{display:flex;align-items:center;height:var(--normalization-list-row);margin:0;padding:0;font-size:var(--normalization-list-size);line-height:1.25;white-space:nowrap}
+.normalization-step-number{flex:0 0 var(--normalization-list-number-width);font-family:var(--mono-font),monospace;font-size:var(--relative-label-size);color:var(--muted)}
+.normalization-step-label{min-width:var(--normalization-list-label-width)}
+.normalization-step-math{margin-left:var(--normalization-list-math-gap)}
+.normalization-takeaway{position:absolute;bottom:0;left:0;width:100%}
+.reveal .normalization-takeaway p{margin:0;font-size:var(--normalization-takeaway-size);line-height:1.25}
+.normalization-parameters{margin-top:var(--normalization-tuple-gap);font-size:var(--normalization-tuple-size);line-height:1.25;color:var(--result-callout-accent);white-space:nowrap}
+.normalization-bounds{margin-top:var(--normalization-bounds-gap);font-size:var(--normalization-bounds-size);line-height:var(--normalization-bounds-line-height);white-space:nowrap}

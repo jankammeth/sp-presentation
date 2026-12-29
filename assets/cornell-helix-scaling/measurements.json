@@ -1,0 +1,187 @@
+{
+  "cases": [
+    {
+      "robots": 10,
+      "status": "success",
+      "planning_seconds": 0.005683791008777916,
+      "contacts": 1,
+      "interacting_robots": 2,
+      "min_distance": 0.5000000002412258,
+      "api_wall_seconds": 0.00994858390185982,
+      "stages": {
+        "partition": 0.00017804093658924103,
+        "assembly": 0.00015329103916883469,
+        "newton": 0.0015218750340864062,
+        "recovery": 0.0,
+        "reconstruction": 0.0004330839728936553,
+        "validation": 0.0008034171769395471,
+        "collision_search": 0.0024641669588163495,
+        "other": 0.00012991589028388262
+      },
+      "independent_audit": "passed",
+      "attempt": "raw-replacement/N10/attempt-001",
+      "geometry_adjustment": {
+        "rule": "endpoint-exclusive double helix, rescaled to fixed target separation",
+        "samples_per_strand": 5,
+        "sample_parameter": "u = arange(N/2)/(N/2)",
+        "target_minimum_spacing": 1.6,
+        "target_scale": 0.2637852491515048,
+        "start_unchanged": true,
+        "assignment_unchanged": true,
+        "reason": "User-requested regularization of only N=10 and N=20. Avoid the planar N=10 sampling alias and compressed goals; 1.6 m matches the approximate nearest-target spacing at N=50 and N=100. Rule fixed before timing; no seed search or fastest-run selection."
+      },
+      "result_sha256": "bbdaf3b1e7cadf0f22121312efb3ae31f003d8a7e30152025055d64b2be6b62d",
+      "metrics_sha256": "a0ec45536c8f830ece6a0a32ac50b8053fe4377283b729bd07a9321d32f7b7e1"
+    },
+    {
+      "robots": 20,
+      "status": "success",
+      "planning_seconds": 0.002430124906823039,
+      "contacts": 1,
+      "interacting_robots": 2,
+      "min_distance": 0.4951771753237144,
+      "api_wall_seconds": 0.004816458094865084,
+      "stages": {
+        "partition": 0.00017416698392480612,
+        "assembly": 0.00015054200775921345,
+        "newton": 0.0005900409305468202,
+        "recovery": 0.0,
+        "reconstruction": 0.00043633405584841967,
+        "validation": 0.00025850103702396154,
+        "collision_search": 0.0007002499187365174,
+        "other": 0.00012028997298330069
+      },
+      "independent_audit": "passed",
+      "attempt": "raw-replacement/N20/attempt-001",
+      "geometry_adjustment": {
+        "rule": "endpoint-exclusive double helix, rescaled to fixed target separation",
+        "samples_per_strand": 10,
+        "sample_parameter": "u = arange(N/2)/(N/2)",
+        "target_minimum_spacing": 1.6,
+        "target_scale": 0.2637852491515048,
+        "start_unchanged": true,
+        "assignment_unchanged": true,
+        "reason": "User-requested regularization of only N=10 and N=20. Avoid the planar N=10 sampling alias and compressed goals; 1.6 m matches the approximate nearest-target spacing at N=50 and N=100. Rule fixed before timing; no seed search or fastest-run selection."
+      },
+      "result_sha256": "065d9139f9a3ab248621aef73722c18a97890029ec5262acdf45e0332bb7312e",
+      "metrics_sha256": "7bfdfe0c24f5a51d0746d195838062de9702e624dc4f81e94f005504afb0959e"
+    },
+    {
+      "robots": 50,
+      "status": "success",
+      "planning_seconds": 0.008234833017922938,
+      "contacts": 6,
+      "interacting_robots": 11,
+      "min_distance": 0.5000000000033542,
+      "api_wall_seconds": 0.010750209097750485,
+      "stages": {
+        "partition": 0.0008740839548408985,
+        "assembly": 0.0007583759725093842,
+        "newton": 0.0034116661408916116,
+        "recovery": 0.0,
+        "reconstruction": 0.0010983358370140195,
+        "validation": 0.0007164569105952978,
+        "collision_search": 0.0011529169278219342,
+        "other": 0.0002229972742497921
+      },
+      "independent_audit": "passed",
+      "attempt": "raw/N50/attempt-001",
+      "geometry_adjustment": null,
+      "result_sha256": "0bcb9f02cff77a7bfdaf2ec97a2ac4d2dca93af73affbffdc918d7f1bc28b32c",
+      "metrics_sha256": "2a2d1c202a8b98d6618aadab78ef0f9487c431c46cd502087426a18f830be911"
+    },
+    {
+      "robots": 100,
+      "status": "success",
+      "planning_seconds": 0.0163617089856416,
+      "contacts": 11,
+      "interacting_robots": 19,
+      "min_distance": 0.5000000000000001,
+      "api_wall_seconds": 0.019130000029690564,
+      "stages": {
+        "partition": 0.0011539579136297107,
+        "assembly": 0.0015120849711820483,
+        "newton": 0.007844417821615934,
+        "recovery": 0.0,
+        "reconstruction": 0.0020305002108216286,
+        "validation": 0.0013222910929471254,
+        "collision_search": 0.002102664904668927,
+        "other": 0.00039579207077622414
+      },
+      "independent_audit": "passed",
+      "attempt": "raw/N100/attempt-001",
+      "geometry_adjustment": null,
+      "result_sha256": "105274c74c4483d274cf5fbaa2163daaedbe1b34aabf67f0cb8b6e6109c2e09e",
+      "metrics_sha256": "5e4e3071855999abbca936e9c2dff8f1ff028907a384a040310ac6414ebff44c"
+    }
+  ],
+  "failed_cases": [
+    {
+      "robots": 10,
+      "status": "solver_failed",
+      "reason": "infeasible_endpoint_separation",
+      "attempt": "raw/N10/attempt-001"
+    }
+  ],
+  "superseded_cases": [
+    {
+      "robots": 10,
+      "status": "success",
+      "planning_seconds": 0.01879770797677338,
+      "contacts": 2,
+      "interacting_robots": 4,
+      "min_distance": 0.49244391367077245,
+      "api_wall_seconds": 0.024553166003897786,
+      "stages": {
+        "partition": 0.0005489169852808118,
+        "assembly": 0.0002970419591292739,
+        "newton": 0.013694500899873674,
+        "recovery": 0.0,
+        "reconstruction": 0.0007115410408005118,
+        "validation": 0.0010486259125173092,
+        "collision_search": 0.00226425111759454,
+        "other": 0.0002328300615772605
+      },
+      "independent_audit": "passed",
+      "attempt": "raw-additional-1/N10/attempt-001",
+      "geometry_adjustment": {
+        "target_scale_factor": 1.021,
+        "start_unchanged": true,
+        "reason": "User-authorized target enlargement to make endpoint separation feasible."
+      },
+      "result_sha256": "a1fd57a8d8299fefb438e4d3298aa2f1c231b2a6b47758a139a9c37a133676fd",
+      "metrics_sha256": "bc3035c858e981b7fecbeaeac800e733cf847693544e277ad14bb9a477b70d69"
+    },
+    {
+      "robots": 20,
+      "status": "success",
+      "planning_seconds": 0.015827749972231686,
+      "contacts": 6,
+      "interacting_robots": 8,
+      "min_distance": 0.49999999999999967,
+      "api_wall_seconds": 0.018960249959491193,
+      "stages": {
+        "partition": 0.0009072090033441782,
+        "assembly": 0.0014402910601347685,
+        "newton": 0.008013709797523916,
+        "recovery": 0.0,
+        "reconstruction": 0.0014712052652612329,
+        "validation": 0.00222387514077127,
+        "collision_search": 0.0013467909302562475,
+        "other": 0.0004246687749400735
+      },
+      "independent_audit": "passed",
+      "attempt": "raw-additional-1/N20/attempt-001",
+      "geometry_adjustment": null,
+      "result_sha256": "4cf90ce509d322b8c0823af4332df8baea25582a6320838a3adb3b4a28668a85",
+      "metrics_sha256": "361ed1673ecb9a2f3aaee90ce00fca5a3754a7016a4c113c9f7d52d0145e9990"
+    }
+  ],
+  "measured_on": [
+    "2026-11-05T00:29:11.181333+00:00",
+    "2026-11-05T00:41:26.406130+00:00",
+    "2026-11-05T00:54:44.123316+00:00"
+  ],
+  "timing_scope": "metrics.timing.solve_time: initialization, collision checking, local solving, contact/group updates, internal trajectory reconstruction and solver validation. API setup, sampling, cost evaluation, export, plotting and independent audit excluded.",
+  "protocol": "One fresh-process solve per geometry; same archived solver, runtime, hardware, seed and options as the original scaling benchmark. Small-fleet geometry adjustments are explicitly recorded in geometry_adjustment. No warm-up or repeated solves. Only successful, independently audited trajectories enter the plot. All earlier geometries and measurements are retained; replacements are selected explicitly, never by measured runtime."
+}

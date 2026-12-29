@@ -1,0 +1,8247 @@
+{
+  "schema_version": 1,
+  "unit": "seconds",
+  "series": [
+    {
+      "method": "scp",
+      "label": "SCP",
+      "points": [
+        {
+          "N": 2,
+          "attempted": 50,
+          "converged": 50,
+          "q025": 0.008644962310791015,
+          "q25": 0.008733808994293213,
+          "median": 0.008833885192871094,
+          "q75": 0.009858369827270508,
+          "q975": 0.1912392914295196
+        },
+        {
+          "N": 4,
+          "attempted": 50,
+          "converged": 50,
+          "q025": 0.013061589002609253,
+          "q25": 0.013266384601593018,
+          "median": 0.013586044311523438,
+          "q75": 0.11844456195831299,
+          "q975": 1.522996425628661
+        },
+        {
+          "N": 6,
+          "attempted": 50,
+          "converged": 49,
+          "q025": 0.018599605560302733,
+          "q25": 0.018815994262695312,
+          "median": 0.17457795143127441,
+          "q75": 0.5843720436096191,
+          "q975": 3.1564401626586895
+        },
+        {
+          "N": 8,
+          "attempted": 50,
+          "converged": 49,
+          "q025": 0.024256372451782228,
+          "q25": 0.028103113174438477,
+          "median": 1.3010978698730469,
+          "q75": 2.3736820220947266,
+          "q975": 6.929149341583249
+        },
+        {
+          "N": 10,
+          "attempted": 50,
+          "converged": 50,
+          "q025": 0.029765880107879637,
+          "q25": 1.449250876903534,
+          "median": 2.827386498451233,
+          "q75": 4.503320157527924,
+          "q975": 14.466958314180374
+        },
+        {
+          "N": 12,
+          "attempted": 50,
+          "converged": 47,
+          "q025": 0.03657553195953369,
+          "q25": 5.366008043289185,
+          "median": 8.95038390159607,
+          "q75": 15.376623034477234,
+          "q975": 42.06496230363847
+        },
+        {
+          "N": 14,
+          "attempted": 50,
+          "converged": 49,
+          "q025": 2.7213591098785406,
+          "q25": 10.568222999572754,
+          "median": 18.05243492126465,
+          "q75": 30.861427307128906,
+          "q975": 68.34192991256712
+        },
+        {
+          "N": 16,
+          "attempted": 50,
+          "converged": 49,
+          "q025": 0.047774314880371094,
+          "q25": 17.919907093048096,
+          "median": 26.519481897354126,
+          "q75": 50.16061210632324,
+          "q975": 120.30329189300535
+        },
+        {
+          "N": 18,
+          "attempted": 50,
+          "converged": 47,
+          "q025": 13.810721278190613,
+          "q25": 32.469868659973145,
+          "median": 53.60992693901062,
+          "q75": 84.05756664276123,
+          "q975": 140.65677219629288
+        },
+        {
+          "N": 20,
+          "attempted": 50,
+          "converged": 49,
+          "q025": 28.21239447593689,
+          "q25": 61.34547209739685,
+          "median": 106.57509565353394,
+          "q75": 164.21338391304016,
+          "q975": 276.2068563461303
+        }
+      ]
+    },
+    {
+      "method": "sci",
+      "label": "SCI",
+      "points": [
+        {
+          "N": 2,
+          "attempted": 50,
+          "converged": 50,
+          "q025": 0.00023026867638691327,
+          "q25": 0.00023868750577094033,
+          "median": 0.0002486039884388447,
+          "q75": 0.0002848642543540336,
+          "q975": 0.001731748232123209
+        },
+        {
+          "N": 4,
+          "attempted": 50,
+          "converged": 50,
+          "q025": 0.0002410513669019565,
+          "q25": 0.0002555524915806018,
+          "median": 0.00026714651903603226,
+          "q75": 0.001491218754381407,
+          "q975": 0.0033168236186611466
+        },
+        {
+          "N": 6,
+          "attempted": 50,
+          "converged": 50,
+          "q025": 0.0002437731011013966,
+          "q25": 0.0002634682532516308,
+          "median": 0.0014675834972877055,
+          "q75": 0.002428791507554706,
+          "q975": 0.00425697950850008
+        },
+        {
+          "N": 8,
+          "attempted": 50,
+          "converged": 50,
+          "q025": 0.0002554656137363054,
+          "q25": 0.000285313006315846,
+          "median": 0.001609853992704302,
+          "q75": 0.00280938499054173,
+          "q975": 0.009131093132600649
+        },
+        {
+          "N": 10,
+          "attempted": 50,
+          "converged": 50,
+          "q025": 0.00025724877923494205,
+          "q25": 0.0014712709962623194,
+          "median": 0.0016773539973655716,
+          "q75": 0.0031814062531339005,
+          "q975": 0.006950752683769677
+        },
+        {
+          "N": 12,
+          "attempted": 50,
+          "converged": 50,
+          "q025": 0.0002664370353159029,
+          "q25": 0.002699479242437519,
+          "median": 0.003954521002015099,
+          "q75": 0.005076989247754682,
+          "q975": 0.04450191301584707
+        },
+        {
+          "N": 14,
+          "attempted": 50,
+          "converged": 50,
+          "q025": 0.0015212744736345484,
+          "q25": 0.0027810622632387094,
+          "median": 0.004541416012216359,
+          "q75": 0.00648159375123214,
+          "q975": 0.016250793143990448
+        },
+        {
+          "N": 16,
+          "attempted": 50,
+          "converged": 50,
+          "q025": 0.0002823355876898859,
+          "q25": 0.0037321149866329506,
+          "median": 0.0055991249973885715,
+          "q75": 0.008664646506076679,
+          "q975": 0.0265209792596579
+        },
+        {
+          "N": 18,
+          "attempted": 50,
+          "converged": 50,
+          "q025": 0.002671301369991852,
+          "q25": 0.005173061981622595,
+          "median": 0.007195333484560251,
+          "q75": 0.010644624737324193,
+          "q975": 0.02511609513167059
+        },
+        {
+          "N": 20,
+          "attempted": 50,
+          "converged": 50,
+          "q025": 0.0028831025199906437,
+          "q25": 0.006232968509721104,
+          "median": 0.008672604002640583,
+          "q75": 0.013414583256235346,
+          "q975": 0.10926336424381584
+        }
+      ]
+    }
+  ],
+  "selection": "Each method's own solver-converged runs; no accuracy matching",
+  "summary": "Median, IQR and central 95% range across seeds; no fitted curve",
+  "protocol": {
+    "seeds_per_size": 50,
+    "fleet_sizes": [
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      18,
+      20
+    ],
+    "dimension": 2,
+    "scp_intervals": 200,
+    "separation_m": 0.5,
+    "separation_tolerance_m": 0.001,
+    "time_limit_s": 300,
+    "hardware": "Apple M3 Pro, 36 GB memory"
+  },
+  "timing": {
+    "sci": "Adopted SCI solve_time",
+    "scp": "Archived benchmark_runtime (= reported_runtime)"
+  },
+  "attempts": [
+    {
+      "attempt_id": "0099d4b9742672b8b168",
+      "seed": 10,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.8506321907043457
+    },
+    {
+      "attempt_id": "009adcb41d4c89d64c81",
+      "seed": 40,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008718252182006836
+    },
+    {
+      "attempt_id": "00c7ee58b5851ae4163a",
+      "seed": 9,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002539999841246754
+    },
+    {
+      "attempt_id": "00dfcbedb7770b590bd0",
+      "seed": 2,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00769045899505727
+    },
+    {
+      "attempt_id": "00f089ff596ff352cfa8",
+      "seed": 26,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.018689632415771484
+    },
+    {
+      "attempt_id": "011d9995e50e7f3f2675",
+      "seed": 25,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 36.61081910133362
+    },
+    {
+      "attempt_id": "012ecf68c1946cbafd0a",
+      "seed": 19,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.48682212829589844
+    },
+    {
+      "attempt_id": "017a5d25060df1455b69",
+      "seed": 32,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.09106707572937012
+    },
+    {
+      "attempt_id": "01d2ba9ab225077f0858",
+      "seed": 10,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.011207208008272573
+    },
+    {
+      "attempt_id": "020a468e06d352dc96f5",
+      "seed": 1,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 6.135124921798706
+    },
+    {
+      "attempt_id": "028a6b57cae79ba1df39",
+      "seed": 10,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 101.64021873474121
+    },
+    {
+      "attempt_id": "02ff464b6bbc547b437c",
+      "seed": 24,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 121.32992792129517
+    },
+    {
+      "attempt_id": "035abc70b690c6cf96e8",
+      "seed": 29,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00022966600954532623
+    },
+    {
+      "attempt_id": "03697c0b8294f978b72a",
+      "seed": 32,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00027333301841281354
+    },
+    {
+      "attempt_id": "037441e87b10eea33cf5",
+      "seed": 12,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.012320167006691918
+    },
+    {
+      "attempt_id": "03864f725292b4af02f1",
+      "seed": 25,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.000249416014412418
+    },
+    {
+      "attempt_id": "03fc8dd62deed77e039f",
+      "seed": 9,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 10.084927082061768
+    },
+    {
+      "attempt_id": "040b1240c124349c4ca5",
+      "seed": 10,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0016177920042537153
+    },
+    {
+      "attempt_id": "04c593fea6e2bba4a86a",
+      "seed": 40,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0032134579960256815
+    },
+    {
+      "attempt_id": "058c4155d57f889ca14f",
+      "seed": 24,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0016279580013360828
+    },
+    {
+      "attempt_id": "0611ea9863591db8598c",
+      "seed": 37,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013551712036132812
+    },
+    {
+      "attempt_id": "0645707845590699f5a3",
+      "seed": 41,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.014028072357177734
+    },
+    {
+      "attempt_id": "06700c3698c676ffe1ff",
+      "seed": 39,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013317108154296875
+    },
+    {
+      "attempt_id": "068a15a555dac93484b5",
+      "seed": 16,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.018750905990600586
+    },
+    {
+      "attempt_id": "068d359871b53f67bb2c",
+      "seed": 24,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002555839892011136
+    },
+    {
+      "attempt_id": "06c4bc374ceaf7fda78d",
+      "seed": 26,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.7946751117706299
+    },
+    {
+      "attempt_id": "06ebe553783c6af0a0e4",
+      "seed": 17,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 14.46260404586792
+    },
+    {
+      "attempt_id": "07eb979bb3ff5adc4b0c",
+      "seed": 13,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.01323390007019043
+    },
+    {
+      "attempt_id": "08203029b43f2010aef0",
+      "seed": 16,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.005644124990794808
+    },
+    {
+      "attempt_id": "092af62566693f7347e3",
+      "seed": 15,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.018691062927246094
+    },
+    {
+      "attempt_id": "092fe14e76515c8278f3",
+      "seed": 26,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0003013749956153333
+    },
+    {
+      "attempt_id": "0934b60e3464bd70358c",
+      "seed": 30,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.09524393081665039
+    },
+    {
+      "attempt_id": "096fb6c0c74e8af2c4fa",
+      "seed": 26,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 14.47739291191101
+    },
+    {
+      "attempt_id": "09d9fa7ea2c0751c26c2",
+      "seed": 49,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0016177920042537153
+    },
+    {
+      "attempt_id": "0a420604a8a50f1280a9",
+      "seed": 11,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0012608749966602772
+    },
+    {
+      "attempt_id": "0b4544c6b7e33dffe96e",
+      "seed": 32,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0034277079976163805
+    },
+    {
+      "attempt_id": "0b8d928587595582fb03",
+      "seed": 27,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.3031620979309082
+    },
+    {
+      "attempt_id": "0b99ea08579e468e3d6c",
+      "seed": 6,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013694286346435547
+    },
+    {
+      "attempt_id": "0ba060d47c0ff80b0ab5",
+      "seed": 35,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 99.82213497161865
+    },
+    {
+      "attempt_id": "0ba1b2e2ac28670b1aa2",
+      "seed": 0,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.008533541986253113
+    },
+    {
+      "attempt_id": "0bb624ec8b0ec2fb695c",
+      "seed": 1,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0015522920002695173
+    },
+    {
+      "attempt_id": "0c0e27d1165d94048020",
+      "seed": 44,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002594749996205792
+    },
+    {
+      "attempt_id": "0caac626f2760be37d3a",
+      "seed": 38,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 2.854933977127075
+    },
+    {
+      "attempt_id": "0d1b5249a7aba6f00187",
+      "seed": 35,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.021648750000167638
+    },
+    {
+      "attempt_id": "0d791a4843acf10c3fe4",
+      "seed": 29,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002554579987190664
+    },
+    {
+      "attempt_id": "0ded9ec04faf9b1514b6",
+      "seed": 2,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0024177919840440154
+    },
+    {
+      "attempt_id": "0e36dc117c446f5ba0da",
+      "seed": 3,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0038257499982137233
+    },
+    {
+      "attempt_id": "0e9204796427cdfa5c7f",
+      "seed": 9,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.006153082998935133
+    },
+    {
+      "attempt_id": "0ed08d7953d26755ba79",
+      "seed": 15,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.011309333000099286
+    },
+    {
+      "attempt_id": "0f0c7d1a58dfd8f77bd2",
+      "seed": 38,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 164.21338391304016
+    },
+    {
+      "attempt_id": "0f1aef5976afde29e656",
+      "seed": 7,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002506250166334212
+    },
+    {
+      "attempt_id": "0f41aaf56b3b2ece7abd",
+      "seed": 34,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0060424999974202365
+    },
+    {
+      "attempt_id": "0f4cc9e1c2dd59c32141",
+      "seed": 44,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013378143310546875
+    },
+    {
+      "attempt_id": "0f61e8fef7309916433c",
+      "seed": 9,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.001504999992903322
+    },
+    {
+      "attempt_id": "0f6839f0a29b1ae2cba5",
+      "seed": 14,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00031162501545622945
+    },
+    {
+      "attempt_id": "0f78fefcbca7c141e0ec",
+      "seed": 47,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002630624978337437
+    },
+    {
+      "attempt_id": "0fd0d9efa0ed8cd32c13",
+      "seed": 5,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 26.000607013702393
+    },
+    {
+      "attempt_id": "101a3eba07dd62b714be",
+      "seed": 28,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00789404200622812
+    },
+    {
+      "attempt_id": "104579cc74f7d973245a",
+      "seed": 2,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.024929417006205767
+    },
+    {
+      "attempt_id": "109e5d6664f2d10f5664",
+      "seed": 34,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008707046508789062
+    },
+    {
+      "attempt_id": "10f441ed130001ac352e",
+      "seed": 16,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008648157119750977
+    },
+    {
+      "attempt_id": "11e975629237c82c4ab4",
+      "seed": 37,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 4.755804777145386
+    },
+    {
+      "attempt_id": "1221b990da58baca01e8",
+      "seed": 24,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.009754708007676527
+    },
+    {
+      "attempt_id": "1236370e6c64acad4dcc",
+      "seed": 9,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004377417004434392
+    },
+    {
+      "attempt_id": "1277fced110e08b801d9",
+      "seed": 40,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.8988509178161621
+    },
+    {
+      "attempt_id": "12bac58e52fcd59e6db9",
+      "seed": 38,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.024251937866210938
+    },
+    {
+      "attempt_id": "12cf47ae9985273c0f11",
+      "seed": 7,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 3.1633191108703613
+    },
+    {
+      "attempt_id": "12fdcc6bf27ecc5b14bb",
+      "seed": 13,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 24.847748041152954
+    },
+    {
+      "attempt_id": "134daa97973c9e9ce668",
+      "seed": 31,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.009457375010242686
+    },
+    {
+      "attempt_id": "13669fc21062ab82a6b1",
+      "seed": 39,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 53.60992693901062
+    },
+    {
+      "attempt_id": "142bdf752ae3dbcae316",
+      "seed": 9,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013504981994628906
+    },
+    {
+      "attempt_id": "1449679b22dc76680272",
+      "seed": 45,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.010347000003093854
+    },
+    {
+      "attempt_id": "147e148139377b63daa7",
+      "seed": 2,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.005379707989050075
+    },
+    {
+      "attempt_id": "14b36e573e4d4453550b",
+      "seed": 42,
+      "N": 12,
+      "method": "scp",
+      "solver_success": false,
+      "seconds": null
+    },
+    {
+      "attempt_id": "14ccea66f4b164643867",
+      "seed": 12,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 8.964287042617798
+    },
+    {
+      "attempt_id": "14e569497e6bd6b2dc8e",
+      "seed": 24,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 13.699590921401978
+    },
+    {
+      "attempt_id": "14ebeea767ed3821abdb",
+      "seed": 27,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.007902874989667907
+    },
+    {
+      "attempt_id": "150b456de9bfa94d8fc5",
+      "seed": 3,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.009245872497558594
+    },
+    {
+      "attempt_id": "150f1202b71900b8ea01",
+      "seed": 34,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 15.105167150497437
+    },
+    {
+      "attempt_id": "165dd04854565a82c03d",
+      "seed": 13,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004230124992318451
+    },
+    {
+      "attempt_id": "16638816a2391b8c820d",
+      "seed": 15,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00407391699263826
+    },
+    {
+      "attempt_id": "16940294a3a0689b6103",
+      "seed": 30,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 3.2676842212677
+    },
+    {
+      "attempt_id": "16a3b497337903e6a16a",
+      "seed": 16,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 23.06607222557068
+    },
+    {
+      "attempt_id": "16ba80b3460f65a40f81",
+      "seed": 38,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 2.4067139625549316
+    },
+    {
+      "attempt_id": "16df2a0011a54e2ae3d2",
+      "seed": 38,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 13.413514852523804
+    },
+    {
+      "attempt_id": "174c2fce3b9e70072a3f",
+      "seed": 43,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0014623330207541585
+    },
+    {
+      "attempt_id": "17951d380dd6fbedd07a",
+      "seed": 43,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0014407080016098917
+    },
+    {
+      "attempt_id": "179c7098270dfe33a0ec",
+      "seed": 41,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 40.12997817993164
+    },
+    {
+      "attempt_id": "18430c2bdba6f031c915",
+      "seed": 39,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.00940704345703125
+    },
+    {
+      "attempt_id": "1866ec5a91ed04589607",
+      "seed": 48,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 141.13311910629272
+    },
+    {
+      "attempt_id": "18c96b87fc73aa9e6117",
+      "seed": 33,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 58.782819986343384
+    },
+    {
+      "attempt_id": "18fd556c0b7c7585765f",
+      "seed": 19,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 70.56332302093506
+    },
+    {
+      "attempt_id": "1989c40f10c3d6fa7d28",
+      "seed": 0,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.006853917002445087
+    },
+    {
+      "attempt_id": "1a58adc89ae6a1b5c94a",
+      "seed": 48,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.2869701385498047
+    },
+    {
+      "attempt_id": "1ad06ed7462093182ea1",
+      "seed": 45,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.46884894371032715
+    },
+    {
+      "attempt_id": "1ad989814b2e83a93d6d",
+      "seed": 30,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 5.8698601722717285
+    },
+    {
+      "attempt_id": "1b509fe96b13a812603a",
+      "seed": 33,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00025599999935366213
+    },
+    {
+      "attempt_id": "1b646c1bad3a9aa83af0",
+      "seed": 31,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.001745041983667761
+    },
+    {
+      "attempt_id": "1b7acdc92500569e58ff",
+      "seed": 4,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 32.66471719741821
+    },
+    {
+      "attempt_id": "1bbc8e15717228bc1e00",
+      "seed": 37,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.7327852249145508
+    },
+    {
+      "attempt_id": "1c0e41dc2689c18f7284",
+      "seed": 40,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 4.352981805801392
+    },
+    {
+      "attempt_id": "1c42be7ac7e8ed40b6c6",
+      "seed": 3,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004279000015230849
+    },
+    {
+      "attempt_id": "1cd02cc3fc1d5b10b05f",
+      "seed": 33,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 43.152360916137695
+    },
+    {
+      "attempt_id": "1d0d1386f1b70865569f",
+      "seed": 22,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.017657916992902756
+    },
+    {
+      "attempt_id": "1d4ab58caf7ba364b4e8",
+      "seed": 37,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0015949170046951622
+    },
+    {
+      "attempt_id": "1dffc4d5b09cffb57b48",
+      "seed": 33,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.006501541996840388
+    },
+    {
+      "attempt_id": "1e08ac28169eb0c521da",
+      "seed": 16,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 21.499613761901855
+    },
+    {
+      "attempt_id": "1e45bb85c6f340ebf380",
+      "seed": 6,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0048075410013552755
+    },
+    {
+      "attempt_id": "1e7e736251ef21a89845",
+      "seed": 28,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008739948272705078
+    },
+    {
+      "attempt_id": "1f66384f00b249a21e9c",
+      "seed": 49,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0015974160050973296
+    },
+    {
+      "attempt_id": "1f8e9225f448bbc45ed0",
+      "seed": 46,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 11.449704885482788
+    },
+    {
+      "attempt_id": "1f996b8911399450ac06",
+      "seed": 49,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0053772499959450215
+    },
+    {
+      "attempt_id": "1fa27370e59f2d0c3c78",
+      "seed": 27,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 15.648078918457031
+    },
+    {
+      "attempt_id": "20436bfcf34a2d43784c",
+      "seed": 2,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 124.45097303390503
+    },
+    {
+      "attempt_id": "2117f4e33b66cdfc83ba",
+      "seed": 5,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 38.97307276725769
+    },
+    {
+      "attempt_id": "219db67e231364461744",
+      "seed": 40,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0016362080059479922
+    },
+    {
+      "attempt_id": "21aaaeb2baf33ff90618",
+      "seed": 18,
+      "N": 6,
+      "method": "scp",
+      "solver_success": false,
+      "seconds": null
+    },
+    {
+      "attempt_id": "21c7e76856097d4a7394",
+      "seed": 13,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.019864797592163086
+    },
+    {
+      "attempt_id": "226c4f17cba5bdd5e65c",
+      "seed": 7,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0062630000174976885
+    },
+    {
+      "attempt_id": "234922fd70b751954acb",
+      "seed": 8,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0065630000026430935
+    },
+    {
+      "attempt_id": "23ebc0767f5d95ba4108",
+      "seed": 11,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 11.443135976791382
+    },
+    {
+      "attempt_id": "2415025b5011d275ced3",
+      "seed": 35,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004191874992102385
+    },
+    {
+      "attempt_id": "246e14ac5bc8e7bf49ac",
+      "seed": 14,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002493330102879554
+    },
+    {
+      "attempt_id": "24f5596b2e3acf928154",
+      "seed": 0,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0026855000178329647
+    },
+    {
+      "attempt_id": "256517426294b4bf6ec0",
+      "seed": 12,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.009020805358886719
+    },
+    {
+      "attempt_id": "2573f38f6887b24ca25f",
+      "seed": 5,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 108.7863941192627
+    },
+    {
+      "attempt_id": "258c8c107410d7255004",
+      "seed": 17,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.018680095672607422
+    },
+    {
+      "attempt_id": "25e0b9679df85c71cb7f",
+      "seed": 41,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0015844169829506427
+    },
+    {
+      "attempt_id": "25e8451b39f0bcd1d19b",
+      "seed": 18,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.009180375025607646
+    },
+    {
+      "attempt_id": "26023a99b3aeeb3d63a9",
+      "seed": 24,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.009478541993303224
+    },
+    {
+      "attempt_id": "26026fe3790e723af300",
+      "seed": 11,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.024281978607177734
+    },
+    {
+      "attempt_id": "260eb49bce5801a544a6",
+      "seed": 40,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 15.682343006134033
+    },
+    {
+      "attempt_id": "26aedb1d6ee3b4222bf6",
+      "seed": 48,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00024608298554085195
+    },
+    {
+      "attempt_id": "26bf7a7e7199f1547c8e",
+      "seed": 42,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002947089960798621
+    },
+    {
+      "attempt_id": "2750b6e5181757d1ff2c",
+      "seed": 40,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.008674334007082507
+    },
+    {
+      "attempt_id": "27ef44098581d2c59f40",
+      "seed": 3,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.6147091388702393
+    },
+    {
+      "attempt_id": "2801a89e6f1521089f75",
+      "seed": 8,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00024737499188631773
+    },
+    {
+      "attempt_id": "2837eb0107a9d3f7ca24",
+      "seed": 49,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.006933791999472305
+    },
+    {
+      "attempt_id": "2852d42bbc05d99e2708",
+      "seed": 4,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 17.579603910446167
+    },
+    {
+      "attempt_id": "2876a33c14e895aa7bfc",
+      "seed": 11,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.018966197967529297
+    },
+    {
+      "attempt_id": "296e73fa2fef02cae265",
+      "seed": 15,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 23.62226414680481
+    },
+    {
+      "attempt_id": "29d05dcbcf7d9f4eca50",
+      "seed": 14,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 8.735126733779907
+    },
+    {
+      "attempt_id": "2a02c557dbc2edfdb00f",
+      "seed": 44,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.3936009407043457
+    },
+    {
+      "attempt_id": "2a3773c28908be1aeabb",
+      "seed": 36,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 49.564358711242676
+    },
+    {
+      "attempt_id": "2abf8b58f25b240d1d79",
+      "seed": 1,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013117790222167969
+    },
+    {
+      "attempt_id": "2acc4324c5edc4a079b1",
+      "seed": 21,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00546087502152659
+    },
+    {
+      "attempt_id": "2ae7c46c5e8da3a9083f",
+      "seed": 45,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0028491250122897327
+    },
+    {
+      "attempt_id": "2afed76fe9408af7f2be",
+      "seed": 34,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 36.1745080947876
+    },
+    {
+      "attempt_id": "2b794a6194be970cae03",
+      "seed": 29,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00024366698926314712
+    },
+    {
+      "attempt_id": "2bda6a548e2b0a078713",
+      "seed": 8,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.018641948699951172
+    },
+    {
+      "attempt_id": "2c11d5b7d22c090ce88f",
+      "seed": 25,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00024054100504145026
+    },
+    {
+      "attempt_id": "2c23a645740cdad30b57",
+      "seed": 35,
+      "N": 12,
+      "method": "scp",
+      "solver_success": false,
+      "seconds": null
+    },
+    {
+      "attempt_id": "2c42705f05a74c6a8122",
+      "seed": 40,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 43.357940912246704
+    },
+    {
+      "attempt_id": "2c6f8ffce114688c60e5",
+      "seed": 44,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00442700000712648
+    },
+    {
+      "attempt_id": "2c898bed3e621dbe9b11",
+      "seed": 33,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 8.052340984344482
+    },
+    {
+      "attempt_id": "2ca30d7e72a235a38e1d",
+      "seed": 47,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.01456924999365583
+    },
+    {
+      "attempt_id": "2cd42c623e3111d4aeb4",
+      "seed": 30,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002432458015391603
+    },
+    {
+      "attempt_id": "2d0c05616514e6c1f644",
+      "seed": 11,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 35.90303683280945
+    },
+    {
+      "attempt_id": "2e283ef8594e6c54031b",
+      "seed": 19,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.024274110794067383
+    },
+    {
+      "attempt_id": "2e41a11e4e50f6d7bef6",
+      "seed": 27,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.000244334019953385
+    },
+    {
+      "attempt_id": "2ea6dccf13dd060bbe16",
+      "seed": 23,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.009869813919067383
+    },
+    {
+      "attempt_id": "2ed78fa156c4c5083143",
+      "seed": 29,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 38.34750175476074
+    },
+    {
+      "attempt_id": "2eef801ca00f88b7a309",
+      "seed": 21,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 2.605106830596924
+    },
+    {
+      "attempt_id": "2f7a5a4580d0451e40e1",
+      "seed": 25,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.6413140296936035
+    },
+    {
+      "attempt_id": "2f9d8993b68ba26b822e",
+      "seed": 49,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 33.98560428619385
+    },
+    {
+      "attempt_id": "2fcaa47adc5cf90a46b9",
+      "seed": 21,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 7.701533317565918
+    },
+    {
+      "attempt_id": "2fd1a8c0b08ad4a93887",
+      "seed": 20,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.005900791002204642
+    },
+    {
+      "attempt_id": "2fdce644e2e8c93e845c",
+      "seed": 4,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 3.2094130516052246
+    },
+    {
+      "attempt_id": "3026d98a904dd510fbb5",
+      "seed": 41,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002690419787541032
+    },
+    {
+      "attempt_id": "306f19c46c331d96fe6a",
+      "seed": 40,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00384308397769928
+    },
+    {
+      "attempt_id": "30d7a7d54b09e5774802",
+      "seed": 18,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.03481483459472656
+    },
+    {
+      "attempt_id": "30ea0d419522f7a335f8",
+      "seed": 7,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00031433298136107624
+    },
+    {
+      "attempt_id": "30ef83d4bb834c92485d",
+      "seed": 38,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 24.344425916671753
+    },
+    {
+      "attempt_id": "30fe2e78602151be9dc2",
+      "seed": 45,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0016454999858979136
+    },
+    {
+      "attempt_id": "31551a03d5e1d4f65531",
+      "seed": 48,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00026341702323406935
+    },
+    {
+      "attempt_id": "316998549fc6c6ffadf2",
+      "seed": 10,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0038563339912798256
+    },
+    {
+      "attempt_id": "3195b893a51ce15fa127",
+      "seed": 18,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 53.32136392593384
+    },
+    {
+      "attempt_id": "31d5e0a6a2f99662471f",
+      "seed": 42,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00024995801504701376
+    },
+    {
+      "attempt_id": "32068b907902330824ae",
+      "seed": 25,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0014585840108338743
+    },
+    {
+      "attempt_id": "324f378097a099e4cb78",
+      "seed": 10,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0016444169741589576
+    },
+    {
+      "attempt_id": "3297315fe80f097477a2",
+      "seed": 42,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.04846929098130204
+    },
+    {
+      "attempt_id": "32fbd86834a6d2cedbda",
+      "seed": 3,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004017457977170125
+    },
+    {
+      "attempt_id": "332106a869ebdc8929a8",
+      "seed": 15,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00027216700254939497
+    },
+    {
+      "attempt_id": "339f1219eddcb56361b1",
+      "seed": 38,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008790969848632812
+    },
+    {
+      "attempt_id": "347fc1b0cb469c06da13",
+      "seed": 43,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.010729707981226966
+    },
+    {
+      "attempt_id": "34fc1146f16bf03c3297",
+      "seed": 32,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.003964667004765943
+    },
+    {
+      "attempt_id": "3511b563f4236e815b91",
+      "seed": 41,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0087692909874022
+    },
+    {
+      "attempt_id": "3517c0e82cb8c64986d4",
+      "seed": 20,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.3147680759429932
+    },
+    {
+      "attempt_id": "35374fb157eb2b44b044",
+      "seed": 41,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002304170047864318
+    },
+    {
+      "attempt_id": "358cd930a1b6dd052fd5",
+      "seed": 7,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.007210374984424561
+    },
+    {
+      "attempt_id": "365e6a7dd03b17e2b2ea",
+      "seed": 5,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.010143041610717773
+    },
+    {
+      "attempt_id": "368aad4147c13562d0dc",
+      "seed": 44,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002552499936427921
+    },
+    {
+      "attempt_id": "36cad4adb14cbd6c00ce",
+      "seed": 10,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00939512500190176
+    },
+    {
+      "attempt_id": "375a5af25d2e5b5344c5",
+      "seed": 38,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0017382499936502427
+    },
+    {
+      "attempt_id": "383a80ee7ffa40138ed2",
+      "seed": 47,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.17395710945129395
+    },
+    {
+      "attempt_id": "38c95bc537f00815f548",
+      "seed": 15,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.18619704246520996
+    },
+    {
+      "attempt_id": "3965e381f4ffe3e544aa",
+      "seed": 8,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.03084341701469384
+    },
+    {
+      "attempt_id": "3981c3c4aa94132c6e04",
+      "seed": 3,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.008734249975532293
+    },
+    {
+      "attempt_id": "39943abac2d6f52ad23d",
+      "seed": 5,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00026125001022592187
+    },
+    {
+      "attempt_id": "3a77876f125fd081408a",
+      "seed": 20,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002587500202935189
+    },
+    {
+      "attempt_id": "3ad07691e338005be24e",
+      "seed": 29,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.16744494438171387
+    },
+    {
+      "attempt_id": "3b50aebfcc933f85236b",
+      "seed": 13,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.1412200927734375
+    },
+    {
+      "attempt_id": "3b56140215516263825b",
+      "seed": 42,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.01271949999500066
+    },
+    {
+      "attempt_id": "3b716557eaef78dc6a67",
+      "seed": 15,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002725542028201744
+    },
+    {
+      "attempt_id": "3b82dc38010d0352fd46",
+      "seed": 37,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.009292458998970687
+    },
+    {
+      "attempt_id": "3bec415d3db11815421a",
+      "seed": 39,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.02257429200108163
+    },
+    {
+      "attempt_id": "3c13157ef5447c7f868f",
+      "seed": 34,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004398416000185534
+    },
+    {
+      "attempt_id": "3c6ff92dd355b91d4235",
+      "seed": 40,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.028103113174438477
+    },
+    {
+      "attempt_id": "3d24e5256b709ea40f6b",
+      "seed": 47,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.3010978698730469
+    },
+    {
+      "attempt_id": "3d3afbdb15ecd888d466",
+      "seed": 29,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.01392817497253418
+    },
+    {
+      "attempt_id": "3d4a59ef40a0f361ab8c",
+      "seed": 35,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0016632089973427355
+    },
+    {
+      "attempt_id": "3d60a76ae90363303ebf",
+      "seed": 31,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 27.187744855880737
+    },
+    {
+      "attempt_id": "3d766c4c992d7ff299ae",
+      "seed": 22,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013634204864501953
+    },
+    {
+      "attempt_id": "3dab74dc20d032d312b9",
+      "seed": 8,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0017555829836055636
+    },
+    {
+      "attempt_id": "3e1c9b0876352c398b45",
+      "seed": 5,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.024194002151489258
+    },
+    {
+      "attempt_id": "3e28c9de51cca1460034",
+      "seed": 23,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 18.444322109222412
+    },
+    {
+      "attempt_id": "3e2b8e843f6b23fd382e",
+      "seed": 8,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 283.3136339187622
+    },
+    {
+      "attempt_id": "3e55e4208ca01ce96e63",
+      "seed": 46,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013380765914916992
+    },
+    {
+      "attempt_id": "3e64f83334b6d5e2e189",
+      "seed": 45,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 80.00486922264099
+    },
+    {
+      "attempt_id": "3e6dbeb74c62bc3be3e7",
+      "seed": 34,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0037012919783592224
+    },
+    {
+      "attempt_id": "3ec1b158cd40658b61d9",
+      "seed": 2,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.003207625006325543
+    },
+    {
+      "attempt_id": "3eebac63c31067e5d327",
+      "seed": 20,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.031130075454711914
+    },
+    {
+      "attempt_id": "3ef03c5cfa4e1b3f601b",
+      "seed": 44,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 6.215533971786499
+    },
+    {
+      "attempt_id": "3ef508990934571e9017",
+      "seed": 38,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0027397920202929527
+    },
+    {
+      "attempt_id": "3f1c33ac08a395b53049",
+      "seed": 36,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 7.015766143798828
+    },
+    {
+      "attempt_id": "3f76462da5e4644f8f95",
+      "seed": 26,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 11.795629978179932
+    },
+    {
+      "attempt_id": "3fa562116e61cca2a816",
+      "seed": 16,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 3.8430283069610596
+    },
+    {
+      "attempt_id": "4027ab4f1517b7753214",
+      "seed": 32,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.013620375015307218
+    },
+    {
+      "attempt_id": "4057015c59b0cde4bd35",
+      "seed": 33,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.012686834001215175
+    },
+    {
+      "attempt_id": "40d74269039d80afe141",
+      "seed": 37,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 25.008725881576538
+    },
+    {
+      "attempt_id": "4169a7731235ec8a4ee0",
+      "seed": 12,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.02466726303100586
+    },
+    {
+      "attempt_id": "419e3ef10047495a53a0",
+      "seed": 1,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0045628749940078706
+    },
+    {
+      "attempt_id": "41dea46dd6efacefeac1",
+      "seed": 2,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.1999199390411377
+    },
+    {
+      "attempt_id": "42d5e9250f923bbad59c",
+      "seed": 13,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.009866041014902294
+    },
+    {
+      "attempt_id": "42ddaee305a4d3f8b580",
+      "seed": 46,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008647918701171875
+    },
+    {
+      "attempt_id": "42f502e9100545204525",
+      "seed": 4,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.003626823425293
+    },
+    {
+      "attempt_id": "42ff160732dc06fe4597",
+      "seed": 45,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.3431811332702637
+    },
+    {
+      "attempt_id": "43b3e60a5763c0dc8e46",
+      "seed": 17,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002670840185601264
+    },
+    {
+      "attempt_id": "43ffd11c3dd729ce473f",
+      "seed": 38,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00026504098786972463
+    },
+    {
+      "attempt_id": "44162fde8e345bf1e115",
+      "seed": 34,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.3386259078979492
+    },
+    {
+      "attempt_id": "444564b2ca4d223ec1cb",
+      "seed": 49,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008796930313110352
+    },
+    {
+      "attempt_id": "44838d13df1af2c4efa6",
+      "seed": 5,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 7.095325946807861
+    },
+    {
+      "attempt_id": "448885cd3f7c04b6ad8f",
+      "seed": 8,
+      "N": 18,
+      "method": "scp",
+      "solver_success": false,
+      "seconds": null
+    },
+    {
+      "attempt_id": "451c83c1c51f63e6108c",
+      "seed": 2,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013049840927124023
+    },
+    {
+      "attempt_id": "45e248725792d77326ed",
+      "seed": 2,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.001512624992756173
+    },
+    {
+      "attempt_id": "45eeea9ff30a1db3c58c",
+      "seed": 32,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.018702030181884766
+    },
+    {
+      "attempt_id": "4615c590652e22e3aa0b",
+      "seed": 32,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00026295799762010574
+    },
+    {
+      "attempt_id": "472a3024f8859be5d117",
+      "seed": 28,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00591358300880529
+    },
+    {
+      "attempt_id": "476bbe57d3dd08f58200",
+      "seed": 26,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0027283329982310534
+    },
+    {
+      "attempt_id": "478c90d767e3c28a7fe7",
+      "seed": 34,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 14.43101692199707
+    },
+    {
+      "attempt_id": "483f4bde419992073aa2",
+      "seed": 31,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008759021759033203
+    },
+    {
+      "attempt_id": "48cdc572891872b06dab",
+      "seed": 1,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.005190374999074265
+    },
+    {
+      "attempt_id": "48dffdcfaab2561661c2",
+      "seed": 13,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00024154200218617916
+    },
+    {
+      "attempt_id": "4966d36f25535beb1c9d",
+      "seed": 13,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 18.05243492126465
+    },
+    {
+      "attempt_id": "497de9fdcb000f595a2e",
+      "seed": 6,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.024376869201660156
+    },
+    {
+      "attempt_id": "49b33f8622351a2a9a64",
+      "seed": 6,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0026028749998658895
+    },
+    {
+      "attempt_id": "4a02e139b0753a72f27a",
+      "seed": 22,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00025837498833425343
+    },
+    {
+      "attempt_id": "4a6b90ffd45094266c10",
+      "seed": 12,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 20.274219036102295
+    },
+    {
+      "attempt_id": "4a6f005c841d2def38e8",
+      "seed": 25,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 120.15051078796387
+    },
+    {
+      "attempt_id": "4ab1ea4e5b772222ce0f",
+      "seed": 36,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0016261250129900873
+    },
+    {
+      "attempt_id": "4acd86f7f8266e0c8c65",
+      "seed": 5,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013160943984985352
+    },
+    {
+      "attempt_id": "4ad909bc0de2d3576f63",
+      "seed": 29,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.003890207997756079
+    },
+    {
+      "attempt_id": "4b863c38422f68b72d70",
+      "seed": 4,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.04704594612121582
+    },
+    {
+      "attempt_id": "4b98e774bd298ea9d31d",
+      "seed": 18,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0014900829992257059
+    },
+    {
+      "attempt_id": "4ba7894a6e31a47547f3",
+      "seed": 12,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 108.99393892288208
+    },
+    {
+      "attempt_id": "4bfc0f7531879045e263",
+      "seed": 46,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.049700040981406346
+    },
+    {
+      "attempt_id": "4c0d62eaa9cef17a4752",
+      "seed": 12,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 15.451289892196655
+    },
+    {
+      "attempt_id": "4c44133b058a555a5d92",
+      "seed": 4,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 6.348672866821289
+    },
+    {
+      "attempt_id": "4c56e1c7eaa2b9b743f8",
+      "seed": 11,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00027225000667385757
+    },
+    {
+      "attempt_id": "4cd7e66e4d5df5b20e8a",
+      "seed": 28,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0038422079815063626
+    },
+    {
+      "attempt_id": "4cfc6dd4a69c58c22a5b",
+      "seed": 30,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0037585000100079924
+    },
+    {
+      "attempt_id": "4d1b65691c7e2df0d10c",
+      "seed": 9,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.8853840827941895
+    },
+    {
+      "attempt_id": "4dd5454c3abcef99fcb1",
+      "seed": 14,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00026083298143930733
+    },
+    {
+      "attempt_id": "4e22db311bdb660cb6a1",
+      "seed": 14,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0014908339944668114
+    },
+    {
+      "attempt_id": "4e6dcbf7a916077b0775",
+      "seed": 24,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002651416987646371
+    },
+    {
+      "attempt_id": "4ea1d6cbfa73fa69247a",
+      "seed": 7,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.001652375009143725
+    },
+    {
+      "attempt_id": "4ebeea7e53c13243d08d",
+      "seed": 40,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 65.40564584732056
+    },
+    {
+      "attempt_id": "4ef5a44603bea1c8db48",
+      "seed": 36,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013113021850585938
+    },
+    {
+      "attempt_id": "4f76ed89dfae84a44535",
+      "seed": 35,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.34003782272338867
+    },
+    {
+      "attempt_id": "4fdb0a58d437102bc184",
+      "seed": 19,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 23.823591947555542
+    },
+    {
+      "attempt_id": "5013db606d70e123f9bd",
+      "seed": 44,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008736848831176758
+    },
+    {
+      "attempt_id": "501a3e9ebfc40a0078cb",
+      "seed": 28,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.17457795143127441
+    },
+    {
+      "attempt_id": "5066583d40fcdefd266b",
+      "seed": 6,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 15.099278211593628
+    },
+    {
+      "attempt_id": "507278574249d957f1a9",
+      "seed": 33,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.018691062927246094
+    },
+    {
+      "attempt_id": "50cbc2ba75f09a110cc7",
+      "seed": 33,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 30.308040857315063
+    },
+    {
+      "attempt_id": "50d08184fe297978fad8",
+      "seed": 48,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002954999799840152
+    },
+    {
+      "attempt_id": "513593a0a845448b6908",
+      "seed": 39,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004030292009701952
+    },
+    {
+      "attempt_id": "514539c09a5bc985e1e9",
+      "seed": 0,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 35.219959020614624
+    },
+    {
+      "attempt_id": "515c0cdbe1e3d077ae99",
+      "seed": 30,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0053153329936321825
+    },
+    {
+      "attempt_id": "51df245eb48320723a5e",
+      "seed": 0,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 3.9131009578704834
+    },
+    {
+      "attempt_id": "523d3b1c33918bb84334",
+      "seed": 20,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.006228083017049357
+    },
+    {
+      "attempt_id": "52550d5f61e3c5231af1",
+      "seed": 36,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.00864410400390625
+    },
+    {
+      "attempt_id": "525e3bc7ff42a036bd25",
+      "seed": 18,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013020992279052734
+    },
+    {
+      "attempt_id": "52adf1620f2c7ff180c5",
+      "seed": 31,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0029651249933522195
+    },
+    {
+      "attempt_id": "52bcb5983b7a6d986e3c",
+      "seed": 16,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.003944374999264255
+    },
+    {
+      "attempt_id": "52cc499b595bb582737b",
+      "seed": 10,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.005544292012928054
+    },
+    {
+      "attempt_id": "5364441ac9e5ae577a80",
+      "seed": 45,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 116.20121598243713
+    },
+    {
+      "attempt_id": "53b475bbd0022af4c2d2",
+      "seed": 9,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00024812499759718776
+    },
+    {
+      "attempt_id": "53cebafc348df3b61960",
+      "seed": 16,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0016540420183446258
+    },
+    {
+      "attempt_id": "541f27d92f0c382dfbfc",
+      "seed": 16,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 31.293912172317505
+    },
+    {
+      "attempt_id": "547ce6fe48bb1fed444e",
+      "seed": 23,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00024354198831133544
+    },
+    {
+      "attempt_id": "54a70fe66560f7e7543b",
+      "seed": 17,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00025745798484422266
+    },
+    {
+      "attempt_id": "54d7838a6152fa37d41f",
+      "seed": 44,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.22315692901611328
+    },
+    {
+      "attempt_id": "54fec4366679389e4614",
+      "seed": 42,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004513042018515989
+    },
+    {
+      "attempt_id": "5537affeaf4e3b27cc2b",
+      "seed": 0,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 233.92533826828003
+    },
+    {
+      "attempt_id": "55552b488ee4fe3bdfcf",
+      "seed": 13,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.000276540988124907
+    },
+    {
+      "attempt_id": "55a4c413537ca64f5503",
+      "seed": 10,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0016342919843737036
+    },
+    {
+      "attempt_id": "55ccca35b2da5e02c262",
+      "seed": 49,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0033468329929746687
+    },
+    {
+      "attempt_id": "55e6538dc3b4b5b0f1e6",
+      "seed": 17,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013145923614501953
+    },
+    {
+      "attempt_id": "563fba2f6095152a0492",
+      "seed": 31,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0016980829823296517
+    },
+    {
+      "attempt_id": "5688ad0ba3ff93a6d1a9",
+      "seed": 18,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00028037498123012483
+    },
+    {
+      "attempt_id": "56ca3930ba0bc27f4c34",
+      "seed": 30,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.6467411518096924
+    },
+    {
+      "attempt_id": "5704ab491c6582a60e52",
+      "seed": 10,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.3471989631652832
+    },
+    {
+      "attempt_id": "571a534cb4570b435728",
+      "seed": 45,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 5.918272018432617
+    },
+    {
+      "attempt_id": "57500f440186f5954ddc",
+      "seed": 35,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002329580020159483
+    },
+    {
+      "attempt_id": "576aad8cb4202a5de4d4",
+      "seed": 40,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 50.16061210632324
+    },
+    {
+      "attempt_id": "5775f2ab2b9cb5fa71bd",
+      "seed": 16,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.010712832998251542
+    },
+    {
+      "attempt_id": "577d65543b4832b15508",
+      "seed": 39,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.0274660587310791
+    },
+    {
+      "attempt_id": "57b877f7df2817fae093",
+      "seed": 23,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004197041998850182
+    },
+    {
+      "attempt_id": "57c190f9d64f96fadcb3",
+      "seed": 37,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00025979100610129535
+    },
+    {
+      "attempt_id": "57c7883aec5e748afb37",
+      "seed": 21,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 169.0473132133484
+    },
+    {
+      "attempt_id": "57d99ae56c26b3e68e2a",
+      "seed": 38,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00023662502644583583
+    },
+    {
+      "attempt_id": "57dae967744317b54c28",
+      "seed": 27,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.003513666015351191
+    },
+    {
+      "attempt_id": "581fd487b21407eddffb",
+      "seed": 16,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 12.14010214805603
+    },
+    {
+      "attempt_id": "58267ffcd07a1890ee7e",
+      "seed": 15,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0015617499884683639
+    },
+    {
+      "attempt_id": "58283795783a8e0257a1",
+      "seed": 44,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.001472083997214213
+    },
+    {
+      "attempt_id": "584f6a29e83ed14a8356",
+      "seed": 24,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013370037078857422
+    },
+    {
+      "attempt_id": "5933d6e94a1dc02c36b3",
+      "seed": 12,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.019383668899536133
+    },
+    {
+      "attempt_id": "5979f1edb164770b5bb1",
+      "seed": 45,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002897416998166591
+    },
+    {
+      "attempt_id": "5a3ed4d471c3d7e3525b",
+      "seed": 46,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 21.135565042495728
+    },
+    {
+      "attempt_id": "5a864d00f111d74706aa",
+      "seed": 26,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.003102749993558973
+    },
+    {
+      "attempt_id": "5a9c3d97158ba95c4dd6",
+      "seed": 45,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.9583468437194824
+    },
+    {
+      "attempt_id": "5ad56e7212e70d282ee2",
+      "seed": 37,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0031272089981939644
+    },
+    {
+      "attempt_id": "5b24483650941f59f0ac",
+      "seed": 17,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 30.300734996795654
+    },
+    {
+      "attempt_id": "5b9690a471e8dc593beb",
+      "seed": 7,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 18.039749145507812
+    },
+    {
+      "attempt_id": "5b9eb4ca6566d489ae81",
+      "seed": 15,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0017600419814698398
+    },
+    {
+      "attempt_id": "5bb48faf1d1adbbb178f",
+      "seed": 1,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004111958027351648
+    },
+    {
+      "attempt_id": "5bffba74528e2ef98996",
+      "seed": 3,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 23.80631184577942
+    },
+    {
+      "attempt_id": "5c0cf2bc3ec30ce638b3",
+      "seed": 25,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.017815250001149252
+    },
+    {
+      "attempt_id": "5c13513a0b592037bc62",
+      "seed": 9,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 11.081212282180786
+    },
+    {
+      "attempt_id": "5ccd83c21e28a2d6f453",
+      "seed": 9,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.5029533750202972
+    },
+    {
+      "attempt_id": "5ccea2f6b8039349966a",
+      "seed": 5,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.019082069396972656
+    },
+    {
+      "attempt_id": "5d264092d6fdd701e0a2",
+      "seed": 33,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.4689762592315674
+    },
+    {
+      "attempt_id": "5d3181235d113f8507b6",
+      "seed": 40,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002670374989975244
+    },
+    {
+      "attempt_id": "5d6045e9892044db8a78",
+      "seed": 20,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.005108457989990711
+    },
+    {
+      "attempt_id": "5d76c226d2fc032fa614",
+      "seed": 29,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 11.202136993408203
+    },
+    {
+      "attempt_id": "5d7cd379893bc9b70967",
+      "seed": 5,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.023678665980696678
+    },
+    {
+      "attempt_id": "5d7d8f2b0ed4a78e76e5",
+      "seed": 14,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.012797207979019731
+    },
+    {
+      "attempt_id": "5d98f40728b15db6aea2",
+      "seed": 40,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.03244974999688566
+    },
+    {
+      "attempt_id": "5df2c9fd63d7dc38202c",
+      "seed": 46,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.336986780166626
+    },
+    {
+      "attempt_id": "5ed5a4c2e7d9e984d91b",
+      "seed": 46,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 9.148463010787964
+    },
+    {
+      "attempt_id": "5f27a7b43ebd8c90f417",
+      "seed": 18,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 22.14674711227417
+    },
+    {
+      "attempt_id": "5f29d8cb34846d44baea",
+      "seed": 40,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 32.275020122528076
+    },
+    {
+      "attempt_id": "5f6efb464d48e7a2f276",
+      "seed": 34,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 125.65667200088501
+    },
+    {
+      "attempt_id": "6002c6c15f20e0563788",
+      "seed": 1,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004331709002144635
+    },
+    {
+      "attempt_id": "6052e288f485be0441a0",
+      "seed": 9,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.009824037551879883
+    },
+    {
+      "attempt_id": "605af0d4a8d32d71cabe",
+      "seed": 47,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.006585750001249835
+    },
+    {
+      "attempt_id": "610122cb798984e73117",
+      "seed": 13,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.03652811050415039
+    },
+    {
+      "attempt_id": "6105400ddc1fabdf9bce",
+      "seed": 12,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002820666995830834
+    },
+    {
+      "attempt_id": "614c39b595b0632ef282",
+      "seed": 9,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.5843720436096191
+    },
+    {
+      "attempt_id": "616c29c046d7a924abd3",
+      "seed": 24,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 20.533040761947632
+    },
+    {
+      "attempt_id": "61a6d2c00415977189f2",
+      "seed": 6,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008878231048583984
+    },
+    {
+      "attempt_id": "62430bad8863b1f602aa",
+      "seed": 32,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0013651250046677887
+    },
+    {
+      "attempt_id": "626f12b196d712c22bc7",
+      "seed": 40,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002890000178012997
+    },
+    {
+      "attempt_id": "62c96e936b73298d87db",
+      "seed": 11,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.04936695098876953
+    },
+    {
+      "attempt_id": "630699330c7b1e29af50",
+      "seed": 44,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 165.12467503547668
+    },
+    {
+      "attempt_id": "633afc1c1f085ef8505e",
+      "seed": 16,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.029533708991948515
+    },
+    {
+      "attempt_id": "640229f7d3e86bd2c54d",
+      "seed": 19,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 6.773187875747681
+    },
+    {
+      "attempt_id": "6469a420ea9d1dd37bfd",
+      "seed": 31,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.41538476943969727
+    },
+    {
+      "attempt_id": "6471b7fbdeea69888482",
+      "seed": 10,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0015568749804515392
+    },
+    {
+      "attempt_id": "648c35abacf6e4af3e5f",
+      "seed": 13,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004275333980331197
+    },
+    {
+      "attempt_id": "649d83e9ce363b2ee3e5",
+      "seed": 24,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.7444181442260742
+    },
+    {
+      "attempt_id": "64ab85152391e32e4a48",
+      "seed": 5,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00024091600789688528
+    },
+    {
+      "attempt_id": "64b1a50a4bb61a0f9334",
+      "seed": 47,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 24.89791488647461
+    },
+    {
+      "attempt_id": "64f2f25cd1dab4f1a826",
+      "seed": 16,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 11.645861148834229
+    },
+    {
+      "attempt_id": "65458d6fae7c910ae910",
+      "seed": 49,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 37.16402792930603
+    },
+    {
+      "attempt_id": "65462939ef211ce00666",
+      "seed": 26,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00026266698841936886
+    },
+    {
+      "attempt_id": "6570e5635cd587c73989",
+      "seed": 2,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 46.64403200149536
+    },
+    {
+      "attempt_id": "659299caec8a6b96dbe6",
+      "seed": 43,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 101.84938216209412
+    },
+    {
+      "attempt_id": "65bad8385577ce27692e",
+      "seed": 33,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00168058299459517
+    },
+    {
+      "attempt_id": "65d2df907cf5abbacdd4",
+      "seed": 34,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.3502810001373291
+    },
+    {
+      "attempt_id": "65f698228ae987081689",
+      "seed": 48,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.009134054183959961
+    },
+    {
+      "attempt_id": "6615cef9e92a77d19e54",
+      "seed": 22,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008706092834472656
+    },
+    {
+      "attempt_id": "66393affcfba097d0448",
+      "seed": 42,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 7.98536491394043
+    },
+    {
+      "attempt_id": "6674fb05274f8bf2be2c",
+      "seed": 38,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002752919972408563
+    },
+    {
+      "attempt_id": "669dacc68e318607a4ab",
+      "seed": 30,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 42.763659954071045
+    },
+    {
+      "attempt_id": "66fc13efd73b632015d5",
+      "seed": 21,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 131.20656418800354
+    },
+    {
+      "attempt_id": "67aae2110e5880219ffe",
+      "seed": 20,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 27.038400888442993
+    },
+    {
+      "attempt_id": "682525812580e60e56e6",
+      "seed": 19,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0018732910102698952
+    },
+    {
+      "attempt_id": "688f3d9e77b5bd4d30ee",
+      "seed": 26,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0016513750015292317
+    },
+    {
+      "attempt_id": "68adee2eb5badf12c005",
+      "seed": 36,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00023745899670757353
+    },
+    {
+      "attempt_id": "6959a5c57169abc7eb71",
+      "seed": 21,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013620376586914062
+    },
+    {
+      "attempt_id": "69b282a3e6883b2e8baf",
+      "seed": 0,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 33.24078893661499
+    },
+    {
+      "attempt_id": "6a2ef6285dc6053bc812",
+      "seed": 14,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008763790130615234
+    },
+    {
+      "attempt_id": "6a62f360ae3baf314e11",
+      "seed": 47,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.008513082982972264
+    },
+    {
+      "attempt_id": "6a6e0579074b8ec8526e",
+      "seed": 20,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 7.902883052825928
+    },
+    {
+      "attempt_id": "6ad8081b08e5de77bb6a",
+      "seed": 28,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 9.628452062606812
+    },
+    {
+      "attempt_id": "6b9959d9f1e815baddcd",
+      "seed": 14,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 95.06939816474915
+    },
+    {
+      "attempt_id": "6bc70ac6d2a850bce3cd",
+      "seed": 43,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.003914500004611909
+    },
+    {
+      "attempt_id": "6c168b1aba1d9af6cdc1",
+      "seed": 43,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.006222958007128909
+    },
+    {
+      "attempt_id": "6cd062976d41101eec81",
+      "seed": 20,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 15.60213303565979
+    },
+    {
+      "attempt_id": "6d0f79ca056b44a63bf5",
+      "seed": 5,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002682920021470636
+    },
+    {
+      "attempt_id": "6d47bf86baaaf13731e3",
+      "seed": 27,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002809832978527993
+    },
+    {
+      "attempt_id": "6d5ea346401a01bc526a",
+      "seed": 6,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.029970884323120117
+    },
+    {
+      "attempt_id": "6dd13471978915176b45",
+      "seed": 26,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.007798000006005168
+    },
+    {
+      "attempt_id": "6de4a9c18409fb148f69",
+      "seed": 42,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004850042023463175
+    },
+    {
+      "attempt_id": "6df42ad44e375846871f",
+      "seed": 0,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.001820291014155373
+    },
+    {
+      "attempt_id": "6e04c5271ae3c494c357",
+      "seed": 20,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 37.46346616744995
+    },
+    {
+      "attempt_id": "6f26fae700e5b39ebdc9",
+      "seed": 12,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002375410113018006
+    },
+    {
+      "attempt_id": "6f3867129e7bbf0219f5",
+      "seed": 32,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 14.559062004089355
+    },
+    {
+      "attempt_id": "6f3d0bac9181f16e8cb6",
+      "seed": 10,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00029054199694655836
+    },
+    {
+      "attempt_id": "6f4d11c2e4f79e9b8310",
+      "seed": 8,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0034328330075368285
+    },
+    {
+      "attempt_id": "6f6f1e3978458943b288",
+      "seed": 6,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002683329803403467
+    },
+    {
+      "attempt_id": "6fd99a8e3d494af5326d",
+      "seed": 17,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00023066598805598915
+    },
+    {
+      "attempt_id": "7011d3d753e233b71b9a",
+      "seed": 1,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.03221321105957031
+    },
+    {
+      "attempt_id": "70984417be2e59e0bbba",
+      "seed": 21,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002505420125089586
+    },
+    {
+      "attempt_id": "70cdbf664a24dc958e04",
+      "seed": 3,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00025183300022035837
+    },
+    {
+      "attempt_id": "70f0849bc8d8fbf76778",
+      "seed": 3,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 62.433650970458984
+    },
+    {
+      "attempt_id": "710c17ae266e47084cab",
+      "seed": 48,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 151.64114904403687
+    },
+    {
+      "attempt_id": "717d8094c14ba772c24c",
+      "seed": 1,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008631229400634766
+    },
+    {
+      "attempt_id": "71d7179e975ae32dbd92",
+      "seed": 15,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.02982020378112793
+    },
+    {
+      "attempt_id": "7228c427cd3df39a5854",
+      "seed": 44,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0014855840126983821
+    },
+    {
+      "attempt_id": "7242f4584432454aae20",
+      "seed": 11,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.010291542013874277
+    },
+    {
+      "attempt_id": "726c64ee8d0635daa53e",
+      "seed": 39,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002303329820279032
+    },
+    {
+      "attempt_id": "72f842c49d5c51465b7f",
+      "seed": 34,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00025066701346077025
+    },
+    {
+      "attempt_id": "732ec3710ff8f3bb84c3",
+      "seed": 46,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 57.1185736656189
+    },
+    {
+      "attempt_id": "7341becc09e6b4f67ae7",
+      "seed": 17,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 30.089837789535522
+    },
+    {
+      "attempt_id": "7344897b7fe7dc1b36c8",
+      "seed": 47,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002722249977523461
+    },
+    {
+      "attempt_id": "73691186d83905c782da",
+      "seed": 14,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.009478374995524064
+    },
+    {
+      "attempt_id": "73d9afecb3d48560e8b8",
+      "seed": 1,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.003824584011454135
+    },
+    {
+      "attempt_id": "73e1927de3841f6b89cf",
+      "seed": 8,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002559589920565486
+    },
+    {
+      "attempt_id": "73e38c32986266da7315",
+      "seed": 39,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 30.861427307128906
+    },
+    {
+      "attempt_id": "74054db3fe40632fbcfa",
+      "seed": 20,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0027836250083055347
+    },
+    {
+      "attempt_id": "7459171daa2ad459e03c",
+      "seed": 9,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0028870409878436476
+    },
+    {
+      "attempt_id": "7492237afea3ed72f9cb",
+      "seed": 28,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 138.52577590942383
+    },
+    {
+      "attempt_id": "749761bf7112c10a8c6a",
+      "seed": 43,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.9645979404449463
+    },
+    {
+      "attempt_id": "74f793363b11315c9a47",
+      "seed": 32,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.02975010871887207
+    },
+    {
+      "attempt_id": "7512703b69d6f7dec919",
+      "seed": 26,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 4.207180023193359
+    },
+    {
+      "attempt_id": "7575c86767e9192bdc9a",
+      "seed": 27,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 25.19547700881958
+    },
+    {
+      "attempt_id": "75789c9421f45d6d4b8a",
+      "seed": 48,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 12.404305934906006
+    },
+    {
+      "attempt_id": "75a883b722276519dd36",
+      "seed": 2,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 146.45417594909668
+    },
+    {
+      "attempt_id": "75ad3bde6e8ea73866d3",
+      "seed": 4,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 106.57509565353394
+    },
+    {
+      "attempt_id": "75bc1ac240393739a8f9",
+      "seed": 8,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004654582997318357
+    },
+    {
+      "attempt_id": "75bc6252bb7c2b46fb1d",
+      "seed": 42,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008778810501098633
+    },
+    {
+      "attempt_id": "75c3c13bb8133ae815a1",
+      "seed": 38,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00026633398374542594
+    },
+    {
+      "attempt_id": "75ed870f181a379649a4",
+      "seed": 18,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00961312500294298
+    },
+    {
+      "attempt_id": "76287371f9897e1c80b6",
+      "seed": 41,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.007180291984695941
+    },
+    {
+      "attempt_id": "77b3dba2285d14efe967",
+      "seed": 20,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013789176940917969
+    },
+    {
+      "attempt_id": "77d8dace89c31e805e94",
+      "seed": 46,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0025575000036042184
+    },
+    {
+      "attempt_id": "790d32e643811e0fec72",
+      "seed": 10,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 70.05168890953064
+    },
+    {
+      "attempt_id": "7a129c737fe6bac2417b",
+      "seed": 5,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.001696207997156307
+    },
+    {
+      "attempt_id": "7a4880e4331cc958b550",
+      "seed": 33,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0025516249879729003
+    },
+    {
+      "attempt_id": "7aa1c8559ae14a8b87d6",
+      "seed": 49,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0015613749856129289
+    },
+    {
+      "attempt_id": "7ac84e11d0176b97402e",
+      "seed": 0,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.010086774826049805
+    },
+    {
+      "attempt_id": "7b0f7897b6e20a1a6bf4",
+      "seed": 41,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.024364948272705078
+    },
+    {
+      "attempt_id": "7b23a0d3339500da9391",
+      "seed": 2,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.019104792008874938
+    },
+    {
+      "attempt_id": "7b3e5bf374b39fb487b8",
+      "seed": 46,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 5.157181978225708
+    },
+    {
+      "attempt_id": "7b6a995e853b7bb9a627",
+      "seed": 17,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008831977844238281
+    },
+    {
+      "attempt_id": "7b95d4a9f3f1821abd61",
+      "seed": 23,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.2216229438781738
+    },
+    {
+      "attempt_id": "7bc00058038531cce470",
+      "seed": 15,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 34.08042001724243
+    },
+    {
+      "attempt_id": "7bf6e9757ea0111d19f8",
+      "seed": 36,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002876084006857127
+    },
+    {
+      "attempt_id": "7c0b324ba8515e3f0f7e",
+      "seed": 4,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00025520799681544304
+    },
+    {
+      "attempt_id": "7c151bdda9191187e123",
+      "seed": 24,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.003702082991367206
+    },
+    {
+      "attempt_id": "7c4c09e6489c71ae939f",
+      "seed": 30,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 51.00877380371094
+    },
+    {
+      "attempt_id": "7cf166febc49b2b75d14",
+      "seed": 11,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002548749907873571
+    },
+    {
+      "attempt_id": "7d1ef5fecfcea8971156",
+      "seed": 2,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 2.9771230220794678
+    },
+    {
+      "attempt_id": "7d2d3b26e1bd41e84576",
+      "seed": 17,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.006687415996566415
+    },
+    {
+      "attempt_id": "7d49db8416d627f35f19",
+      "seed": 4,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.018589019775390625
+    },
+    {
+      "attempt_id": "7de75c0c4d476eab0b89",
+      "seed": 10,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 82.03146004676819
+    },
+    {
+      "attempt_id": "7e1a03c584e2ea2d60ab",
+      "seed": 4,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002808166987961158
+    },
+    {
+      "attempt_id": "7e7c28b6909ac2bdfb1e",
+      "seed": 15,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002786791999824345
+    },
+    {
+      "attempt_id": "7e96666d4df68ac79fa8",
+      "seed": 32,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 61.34547209739685
+    },
+    {
+      "attempt_id": "7ea77772d9ab03a99892",
+      "seed": 31,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002640000020619482
+    },
+    {
+      "attempt_id": "7ebccef7c45294772f1c",
+      "seed": 29,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.010065208974992856
+    },
+    {
+      "attempt_id": "7eecffcc0ab622e78051",
+      "seed": 18,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 63.53759407997131
+    },
+    {
+      "attempt_id": "7f3dadeebb408d0768b8",
+      "seed": 2,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00025629199808463454
+    },
+    {
+      "attempt_id": "7f6293dbeca4d3d1a149",
+      "seed": 33,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.001403709000442177
+    },
+    {
+      "attempt_id": "8063f388644ba89396bf",
+      "seed": 31,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.009994374995585531
+    },
+    {
+      "attempt_id": "8077a383c895674da87b",
+      "seed": 6,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.018815994262695312
+    },
+    {
+      "attempt_id": "80b12a31cfa4dcbbdc2e",
+      "seed": 27,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00027050002245232463
+    },
+    {
+      "attempt_id": "81cd6989bb94b7181b3f",
+      "seed": 9,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.0549471378326416
+    },
+    {
+      "attempt_id": "81d3d3a4039f1b018056",
+      "seed": 47,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0015257500053849071
+    },
+    {
+      "attempt_id": "8284ad4ee05b05867654",
+      "seed": 44,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004950792004819959
+    },
+    {
+      "attempt_id": "82a67ad99289957afbba",
+      "seed": 40,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.000244999973801896
+    },
+    {
+      "attempt_id": "82dd786bc01dbd0ca1df",
+      "seed": 29,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00454624998383224
+    },
+    {
+      "attempt_id": "83062d6e39d04d6b5259",
+      "seed": 25,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.018699169158935547
+    },
+    {
+      "attempt_id": "830ac783b3fca66b1c85",
+      "seed": 36,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0027937499980907887
+    },
+    {
+      "attempt_id": "833e98b37d05f8d5b777",
+      "seed": 46,
+      "N": 16,
+      "method": "scp",
+      "solver_success": false,
+      "seconds": null
+    },
+    {
+      "attempt_id": "834565ea5b34595eade7",
+      "seed": 21,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0028834170079790056
+    },
+    {
+      "attempt_id": "838a42b49794be459c67",
+      "seed": 7,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 80.03354597091675
+    },
+    {
+      "attempt_id": "83b3f9c0bb0750c34c9a",
+      "seed": 35,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 9.456315040588379
+    },
+    {
+      "attempt_id": "83ee3b09a47b9f951212",
+      "seed": 6,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 34.08882403373718
+    },
+    {
+      "attempt_id": "84ca6ac26047b40af329",
+      "seed": 18,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 4.862155914306641
+    },
+    {
+      "attempt_id": "858d01fe561a5b4cea2e",
+      "seed": 19,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 92.17220687866211
+    },
+    {
+      "attempt_id": "85caeec0dc757a4e1ef7",
+      "seed": 22,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002398329961579293
+    },
+    {
+      "attempt_id": "85e5531883b23b1dbb2f",
+      "seed": 8,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.010167121887207031
+    },
+    {
+      "attempt_id": "863b9bb226bd53e120ad",
+      "seed": 6,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 11.228630065917969
+    },
+    {
+      "attempt_id": "8662478d7e7ffd19aa68",
+      "seed": 42,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00023591701756231487
+    },
+    {
+      "attempt_id": "869c53e76bf34afe6304",
+      "seed": 37,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004008957999758422
+    },
+    {
+      "attempt_id": "873fbdf68e4bc9e04bd6",
+      "seed": 46,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00023850001161918044
+    },
+    {
+      "attempt_id": "877d1d61f7d9c61bd887",
+      "seed": 37,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.3443729877471924
+    },
+    {
+      "attempt_id": "87b57115927882b75737",
+      "seed": 36,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.008140583988279104
+    },
+    {
+      "attempt_id": "883aa0b3b03420a644af",
+      "seed": 9,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 7.009033918380737
+    },
+    {
+      "attempt_id": "8887bdeba748d651402b",
+      "seed": 32,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.013110833999235183
+    },
+    {
+      "attempt_id": "88fbe5f3c30c93357085",
+      "seed": 13,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00591154201538302
+    },
+    {
+      "attempt_id": "89c1f63cd9210f0304c1",
+      "seed": 45,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.02734616698580794
+    },
+    {
+      "attempt_id": "89ec7ee07c77686dba40",
+      "seed": 14,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013158798217773438
+    },
+    {
+      "attempt_id": "8a0e3f2bcd669ca210fd",
+      "seed": 42,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 68.04565691947937
+    },
+    {
+      "attempt_id": "8a8b422769a1264eca19",
+      "seed": 37,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.001662499998928979
+    },
+    {
+      "attempt_id": "8a8be30c5b883a2fd6bc",
+      "seed": 28,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00024958301219157875
+    },
+    {
+      "attempt_id": "8a987f51c74deb0ca0eb",
+      "seed": 32,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0070063750026747584
+    },
+    {
+      "attempt_id": "8ac0cb62697b6439befb",
+      "seed": 13,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 77.37862181663513
+    },
+    {
+      "attempt_id": "8adaa249040e4cace2fb",
+      "seed": 31,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0024188749957829714
+    },
+    {
+      "attempt_id": "8b59b37c5e31612e8054",
+      "seed": 24,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.001871999993454665
+    },
+    {
+      "attempt_id": "8b893f964c3d2740338c",
+      "seed": 13,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0014870830054860562
+    },
+    {
+      "attempt_id": "8b90a7e21084c037b891",
+      "seed": 34,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004947708017425612
+    },
+    {
+      "attempt_id": "8b9a8b36446e93bb4a07",
+      "seed": 32,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 39.81151986122131
+    },
+    {
+      "attempt_id": "8b9ce65d52d7ac5ffcf2",
+      "seed": 19,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.02517029200680554
+    },
+    {
+      "attempt_id": "8b9ff67388afaf951f30",
+      "seed": 0,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.3014981746673584
+    },
+    {
+      "attempt_id": "8bce2b1c96f4442590b1",
+      "seed": 22,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 20.29872727394104
+    },
+    {
+      "attempt_id": "8bd863e703f79e5b8012",
+      "seed": 16,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.05130910873413086
+    },
+    {
+      "attempt_id": "8c41200cfd830c3d9ffc",
+      "seed": 16,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00025145799736492336
+    },
+    {
+      "attempt_id": "8c41d5371dd7861519fc",
+      "seed": 13,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 87.17240381240845
+    },
+    {
+      "attempt_id": "8c870145a3b485e303e9",
+      "seed": 12,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 129.4579668045044
+    },
+    {
+      "attempt_id": "8cacdd4e2cf168120b86",
+      "seed": 25,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013699769973754883
+    },
+    {
+      "attempt_id": "8cd5f130b57a9e4e5837",
+      "seed": 9,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00026679199072532356
+    },
+    {
+      "attempt_id": "8d093d536a7833071ff4",
+      "seed": 43,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008756875991821289
+    },
+    {
+      "attempt_id": "8dbe713ef126026dd90f",
+      "seed": 36,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.3587038516998291
+    },
+    {
+      "attempt_id": "8e6ec181fb545cdd2c50",
+      "seed": 27,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.056045458011794835
+    },
+    {
+      "attempt_id": "8f72b51c5d9d941850d6",
+      "seed": 44,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 8.95038390159607
+    },
+    {
+      "attempt_id": "8f9e6a3c0a8404342c02",
+      "seed": 22,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0071515829768031836
+    },
+    {
+      "attempt_id": "8fe46d9834481f2e035a",
+      "seed": 0,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.31876301765441895
+    },
+    {
+      "attempt_id": "8ff68e826c9bfc52703f",
+      "seed": 12,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00023924998822622
+    },
+    {
+      "attempt_id": "9002f37b48222ab2cae3",
+      "seed": 3,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 62.35613012313843
+    },
+    {
+      "attempt_id": "90e070e6de3b63260de6",
+      "seed": 17,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.008815167006105185
+    },
+    {
+      "attempt_id": "913cb2ce912e72cb5711",
+      "seed": 6,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002555419923737645
+    },
+    {
+      "attempt_id": "914544924acf948fc376",
+      "seed": 21,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.08830445798230357
+    },
+    {
+      "attempt_id": "918402c103e8afb4b1a6",
+      "seed": 19,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002627582987770438
+    },
+    {
+      "attempt_id": "91c87e85dce66a448d7d",
+      "seed": 30,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00394699999014847
+    },
+    {
+      "attempt_id": "91f6ac7426541cc65298",
+      "seed": 15,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.01776920902193524
+    },
+    {
+      "attempt_id": "92178771a5d0c584116c",
+      "seed": 12,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.001692207995802164
+    },
+    {
+      "attempt_id": "9268a78c8211dc9b67fb",
+      "seed": 25,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.663097858428955
+    },
+    {
+      "attempt_id": "9328e34c52a519886774",
+      "seed": 7,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 3.4775807857513428
+    },
+    {
+      "attempt_id": "937ea0a7d39670084477",
+      "seed": 6,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004377541015855968
+    },
+    {
+      "attempt_id": "938509b88307278d684d",
+      "seed": 4,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008931875228881836
+    },
+    {
+      "attempt_id": "9449c2f5e79441406988",
+      "seed": 20,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 85.46858406066895
+    },
+    {
+      "attempt_id": "94968192e4a9ccf5b512",
+      "seed": 17,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 26.743287086486816
+    },
+    {
+      "attempt_id": "94a12044550d446e32f5",
+      "seed": 21,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.018909931182861328
+    },
+    {
+      "attempt_id": "94eaf6cb7fd872850309",
+      "seed": 4,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0015277499915100634
+    },
+    {
+      "attempt_id": "94f202038e2f54e2708f",
+      "seed": 11,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 22.231651782989502
+    },
+    {
+      "attempt_id": "955ac9fc7196f2993b24",
+      "seed": 7,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.018764019012451172
+    },
+    {
+      "attempt_id": "958071f6b8750890d8dd",
+      "seed": 26,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00468512499355711
+    },
+    {
+      "attempt_id": "9596ccc58950a2ca6615",
+      "seed": 16,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00024329201551154256
+    },
+    {
+      "attempt_id": "95d6c17dc75018dee114",
+      "seed": 2,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.005852624977706
+    },
+    {
+      "attempt_id": "95ecd85c949809fc715d",
+      "seed": 33,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 212.82332301139832
+    },
+    {
+      "attempt_id": "95f183aac38d0504f528",
+      "seed": 34,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 14.213454008102417
+    },
+    {
+      "attempt_id": "95f3cc7d1c25ef2c11ea",
+      "seed": 21,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 2.405996799468994
+    },
+    {
+      "attempt_id": "9639394bc7d015d8d52d",
+      "seed": 36,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 16.9381320476532
+    },
+    {
+      "attempt_id": "966b9ac80e57740b7fb5",
+      "seed": 30,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0014542090066242963
+    },
+    {
+      "attempt_id": "96a2ca6b9518a8ae61e3",
+      "seed": 35,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 132.58743381500244
+    },
+    {
+      "attempt_id": "96d86f2e2065f0658e5d",
+      "seed": 21,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0037885830097366124
+    },
+    {
+      "attempt_id": "974b2cf9e503ec600fd6",
+      "seed": 25,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004036416998133063
+    },
+    {
+      "attempt_id": "97843a0f16f47223e76d",
+      "seed": 31,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 4.670644044876099
+    },
+    {
+      "attempt_id": "97bd587bf5e4f48243a8",
+      "seed": 36,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 70.75125503540039
+    },
+    {
+      "attempt_id": "97d667941906c70da326",
+      "seed": 24,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 56.8182315826416
+    },
+    {
+      "attempt_id": "98507f0f6d4458e766ec",
+      "seed": 37,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.006551290978677571
+    },
+    {
+      "attempt_id": "98697c71177d03874237",
+      "seed": 39,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 7.611304998397827
+    },
+    {
+      "attempt_id": "987566ddbeaa43dcafdb",
+      "seed": 49,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002570409851614386
+    },
+    {
+      "attempt_id": "987c3a55ecba2f7980b4",
+      "seed": 7,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00026920801610685885
+    },
+    {
+      "attempt_id": "98a08128fb215daa6685",
+      "seed": 44,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.006405374995665625
+    },
+    {
+      "attempt_id": "98f139baad08e25213b9",
+      "seed": 45,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00026370800333097577
+    },
+    {
+      "attempt_id": "9913e931c0648a2d2862",
+      "seed": 7,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.003060415998334065
+    },
+    {
+      "attempt_id": "99485f4e4279a489881e",
+      "seed": 48,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00793154101120308
+    },
+    {
+      "attempt_id": "99ccba2dc4f9eae62bd0",
+      "seed": 35,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0015407910104840994
+    },
+    {
+      "attempt_id": "9a18aff7f89133542b29",
+      "seed": 38,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013154029846191406
+    },
+    {
+      "attempt_id": "9a2b31d3b46b8d32f452",
+      "seed": 28,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 2.3736820220947266
+    },
+    {
+      "attempt_id": "9a32a66b7f0fd7f2dbb5",
+      "seed": 37,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 147.27129983901978
+    },
+    {
+      "attempt_id": "9a5fef8afaabc9fa54f7",
+      "seed": 28,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 5.4421210289001465
+    },
+    {
+      "attempt_id": "9a8ba284950d7da0f488",
+      "seed": 14,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00025749998167157173
+    },
+    {
+      "attempt_id": "9a8d62183d11d30f8aba",
+      "seed": 23,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.03456699999514967
+    },
+    {
+      "attempt_id": "9ab70f5fde77bcf1c323",
+      "seed": 25,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0015073750109877437
+    },
+    {
+      "attempt_id": "9ada9fb87a469d6f0c93",
+      "seed": 31,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.01883387565612793
+    },
+    {
+      "attempt_id": "9b416dfd89549f314f62",
+      "seed": 37,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0025124579842668027
+    },
+    {
+      "attempt_id": "9b6059dd05f30a69e72e",
+      "seed": 22,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004684416024247184
+    },
+    {
+      "attempt_id": "9b874172729489f0f272",
+      "seed": 4,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00023791700368747115
+    },
+    {
+      "attempt_id": "9be22cde01c96fb5deb9",
+      "seed": 46,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.007960458024172112
+    },
+    {
+      "attempt_id": "9bfff4f4776f530b7e36",
+      "seed": 4,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.007691709004575387
+    },
+    {
+      "attempt_id": "9c5c05eb80b70515953f",
+      "seed": 43,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002880830143112689
+    },
+    {
+      "attempt_id": "9c69b360959a6851e21c",
+      "seed": 46,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0028618329961318523
+    },
+    {
+      "attempt_id": "9c795dc81f249b9567f9",
+      "seed": 47,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 66.19300603866577
+    },
+    {
+      "attempt_id": "9c89e8d707e8c0c186d7",
+      "seed": 25,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002774170134216547
+    },
+    {
+      "attempt_id": "9cc04dd591189a703c6e",
+      "seed": 2,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002636541990796104
+    },
+    {
+      "attempt_id": "9d7c79199c4be6717fb2",
+      "seed": 6,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.010910792014328763
+    },
+    {
+      "attempt_id": "9d8a37f2915ba302d641",
+      "seed": 25,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 26.32127094268799
+    },
+    {
+      "attempt_id": "9db4a1bdf766edc13f0f",
+      "seed": 17,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004998499993234873
+    },
+    {
+      "attempt_id": "9db6437fafd0f7321700",
+      "seed": 11,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013102054595947266
+    },
+    {
+      "attempt_id": "9dc1561b71b55ab391c2",
+      "seed": 39,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.04726696014404297
+    },
+    {
+      "attempt_id": "9e2bd8d8c788fdd837b1",
+      "seed": 39,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.01945781707763672
+    },
+    {
+      "attempt_id": "9e7ee396e8c47443a7d2",
+      "seed": 29,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 13.750530242919922
+    },
+    {
+      "attempt_id": "9e80709d56009979cd61",
+      "seed": 48,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.030048847198486328
+    },
+    {
+      "attempt_id": "9e8bbe8538d6fb679ca7",
+      "seed": 35,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013280153274536133
+    },
+    {
+      "attempt_id": "9ea29460993b4288e281",
+      "seed": 28,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00026541700935922563
+    },
+    {
+      "attempt_id": "9eafad5558a59e550f5e",
+      "seed": 46,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002575840044301003
+    },
+    {
+      "attempt_id": "9ebcc05255abc07eb658",
+      "seed": 37,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 2.369295120239258
+    },
+    {
+      "attempt_id": "9ef4f31af9f35acbe9b9",
+      "seed": 41,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 45.369786977767944
+    },
+    {
+      "attempt_id": "9f06144faa0b6a0a4719",
+      "seed": 40,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0016474580042995512
+    },
+    {
+      "attempt_id": "9f475ee6663f7acc9bc3",
+      "seed": 22,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004235790984239429
+    },
+    {
+      "attempt_id": "9f94f56f60fbe0855fe5",
+      "seed": 5,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004069375019753352
+    },
+    {
+      "attempt_id": "a0ca3bc32f4e23ae2057",
+      "seed": 15,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 174.0018138885498
+    },
+    {
+      "attempt_id": "a0e5129bf4081cbca4f6",
+      "seed": 3,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004525625001406297
+    },
+    {
+      "attempt_id": "a0f984a4055c46aeac0a",
+      "seed": 47,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 3.285531759262085
+    },
+    {
+      "attempt_id": "a10a807b3dc94874d02b",
+      "seed": 27,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 32.11796712875366
+    },
+    {
+      "attempt_id": "a13d1d26380379c55ea3",
+      "seed": 27,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0016227080195676535
+    },
+    {
+      "attempt_id": "a1660b5a8ce0775cbd21",
+      "seed": 34,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.024670124053955078
+    },
+    {
+      "attempt_id": "a1770076727a7014fe84",
+      "seed": 47,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0017338340112473816
+    },
+    {
+      "attempt_id": "a181b0ffbad61631ad51",
+      "seed": 27,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.018130417010979727
+    },
+    {
+      "attempt_id": "a18e75145d45490d7910",
+      "seed": 23,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002645333996042609
+    },
+    {
+      "attempt_id": "a19e9b7a47602249a45a",
+      "seed": 7,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 116.19674777984619
+    },
+    {
+      "attempt_id": "a1b15e508765104522a5",
+      "seed": 27,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 3.9363858699798584
+    },
+    {
+      "attempt_id": "a1ff231fda8f7df5e4ad",
+      "seed": 43,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 13.409478902816772
+    },
+    {
+      "attempt_id": "a2a255c9f1c369efeef4",
+      "seed": 18,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.005357625021133572
+    },
+    {
+      "attempt_id": "a2c81995ffff8c9e04f5",
+      "seed": 7,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.006237374996999279
+    },
+    {
+      "attempt_id": "a2de49c1ed8fa12e4b7c",
+      "seed": 19,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.006668500020168722
+    },
+    {
+      "attempt_id": "a390003f7f39d0b5b0d6",
+      "seed": 29,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.093275785446167
+    },
+    {
+      "attempt_id": "a3a4fce81617ea730646",
+      "seed": 10,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 22.580868005752563
+    },
+    {
+      "attempt_id": "a3d7fa8c88ab55581297",
+      "seed": 6,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0051213339902460575
+    },
+    {
+      "attempt_id": "a41a2c9c5c810cda020f",
+      "seed": 10,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 2.7998390197753906
+    },
+    {
+      "attempt_id": "a42353e12e4fe92338a4",
+      "seed": 7,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002808999997796491
+    },
+    {
+      "attempt_id": "a45fca1d456c4ba4b8e8",
+      "seed": 27,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.009070873260498047
+    },
+    {
+      "attempt_id": "a4c2d97c9aba58639efb",
+      "seed": 37,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0014716250007040799
+    },
+    {
+      "attempt_id": "a50862abac6e1965b308",
+      "seed": 26,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.038864850997924805
+    },
+    {
+      "attempt_id": "a557533345349e96133c",
+      "seed": 12,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.009209167008521035
+    },
+    {
+      "attempt_id": "a58cd205361d87336336",
+      "seed": 42,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002705582999624312
+    },
+    {
+      "attempt_id": "a59284e419da496a91ab",
+      "seed": 49,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.9382889270782471
+    },
+    {
+      "attempt_id": "a59fafaff702aef6cbb4",
+      "seed": 32,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.02521491050720215
+    },
+    {
+      "attempt_id": "a5a62079359e68708180",
+      "seed": 4,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.001477209007134661
+    },
+    {
+      "attempt_id": "a5ce002358e36d826eaa",
+      "seed": 39,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 72.15296196937561
+    },
+    {
+      "attempt_id": "a6266125302e324e17a6",
+      "seed": 3,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.007252459006849676
+    },
+    {
+      "attempt_id": "a6583624da77917f2a2c",
+      "seed": 6,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002779580245260149
+    },
+    {
+      "attempt_id": "a67ac48c6c8e0f90dd68",
+      "seed": 33,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 3.039322853088379
+    },
+    {
+      "attempt_id": "a6b32700fd3313a131ac",
+      "seed": 33,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013150930404663086
+    },
+    {
+      "attempt_id": "a6d12609fac158e844a0",
+      "seed": 41,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.124790906906128
+    },
+    {
+      "attempt_id": "a724eb30ed6851ba03ea",
+      "seed": 26,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 41.107661962509155
+    },
+    {
+      "attempt_id": "a76e7a2141b42fa4dca5",
+      "seed": 36,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00026208400959149003
+    },
+    {
+      "attempt_id": "a7874a49e32f484e105e",
+      "seed": 41,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0016716249810997397
+    },
+    {
+      "attempt_id": "a797a3fa841561b9156e",
+      "seed": 28,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 2.5689306259155273
+    },
+    {
+      "attempt_id": "a7c0f89c6990679418e6",
+      "seed": 19,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008732795715332031
+    },
+    {
+      "attempt_id": "a7e3c910fdf31592c7db",
+      "seed": 27,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 160.2960238456726
+    },
+    {
+      "attempt_id": "a7f6657a80af7909d817",
+      "seed": 20,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008944272994995117
+    },
+    {
+      "attempt_id": "a80cfe55a5277bb04254",
+      "seed": 23,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 19.498017072677612
+    },
+    {
+      "attempt_id": "a8344ddbf88645aaa4de",
+      "seed": 26,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.006671167007880285
+    },
+    {
+      "attempt_id": "a882e2e1bf1b8507620e",
+      "seed": 41,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.03083650002372451
+    },
+    {
+      "attempt_id": "a88b1d6a2601dcea9520",
+      "seed": 8,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 9.335004806518555
+    },
+    {
+      "attempt_id": "a88ecaf1a6670ec93b05",
+      "seed": 12,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.9856901168823242
+    },
+    {
+      "attempt_id": "a8b424a5e2b96d00fc90",
+      "seed": 7,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 32.82736277580261
+    },
+    {
+      "attempt_id": "a8cb5009a54b4f5775ea",
+      "seed": 2,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 3.0535459518432617
+    },
+    {
+      "attempt_id": "a8d8d808d29a6afaba81",
+      "seed": 45,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008835792541503906
+    },
+    {
+      "attempt_id": "a8da1aff0c5868442a27",
+      "seed": 14,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.049803733825683594
+    },
+    {
+      "attempt_id": "a8f7d20f7d455e1c1a8a",
+      "seed": 1,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.7048790454864502
+    },
+    {
+      "attempt_id": "a9103538f661b38808b4",
+      "seed": 23,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.007067375001497567
+    },
+    {
+      "attempt_id": "a94acb846383c3b527bb",
+      "seed": 11,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.008160708006471395
+    },
+    {
+      "attempt_id": "a97b1ed58d0b62aa8fc7",
+      "seed": 21,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 7.910963773727417
+    },
+    {
+      "attempt_id": "a980c0929bd1535364a2",
+      "seed": 13,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.000272540986770764
+    },
+    {
+      "attempt_id": "a98fc5e03839a8cd8090",
+      "seed": 45,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0016747500048950315
+    },
+    {
+      "attempt_id": "a9a5634a6528c772babd",
+      "seed": 1,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 12.57177186012268
+    },
+    {
+      "attempt_id": "aa2c8275e4dd64f1fc91",
+      "seed": 3,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 5.601781129837036
+    },
+    {
+      "attempt_id": "aaf86bd9ff87058ab142",
+      "seed": 35,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 2.1798689365386963
+    },
+    {
+      "attempt_id": "ab71ed4b8c00c913fd74",
+      "seed": 29,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.001542707992484793
+    },
+    {
+      "attempt_id": "ac0a38743ed63887fae8",
+      "seed": 12,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.007270542002515867
+    },
+    {
+      "attempt_id": "ac125f409a24c72342e1",
+      "seed": 28,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0014986250025685877
+    },
+    {
+      "attempt_id": "ace82f0846e80b7a144c",
+      "seed": 43,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.5402259826660156
+    },
+    {
+      "attempt_id": "acf142f633cc655d410a",
+      "seed": 38,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002780208014883101
+    },
+    {
+      "attempt_id": "ad61f4c0ef0a59267ebb",
+      "seed": 30,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 11.939497947692871
+    },
+    {
+      "attempt_id": "ad919839820ded9fa99e",
+      "seed": 4,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002645665983436629
+    },
+    {
+      "attempt_id": "ad92bbcce1ec0b049f9a",
+      "seed": 8,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 3.31306791305542
+    },
+    {
+      "attempt_id": "ada462d2931ed255ee66",
+      "seed": 22,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.4507520198822021
+    },
+    {
+      "attempt_id": "adb318a6ea5e7cdedba8",
+      "seed": 28,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.052206833002856
+    },
+    {
+      "attempt_id": "adc01b0da282530adac2",
+      "seed": 30,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.005986333009786904
+    },
+    {
+      "attempt_id": "add5901662681e426880",
+      "seed": 31,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.005134416976943612
+    },
+    {
+      "attempt_id": "adf536c44c6562ebcc62",
+      "seed": 1,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 45.00478005409241
+    },
+    {
+      "attempt_id": "adfde9d44559f0812389",
+      "seed": 8,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 32.35568714141846
+    },
+    {
+      "attempt_id": "ae3acd79dd38e77ff752",
+      "seed": 22,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 58.814985036849976
+    },
+    {
+      "attempt_id": "ae65219ef5f646680413",
+      "seed": 48,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00278791700839065
+    },
+    {
+      "attempt_id": "aeb8aed20029ec9dcb69",
+      "seed": 37,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00025812501553446054
+    },
+    {
+      "attempt_id": "aec00801d4fe06efb38a",
+      "seed": 34,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 40.95635628700256
+    },
+    {
+      "attempt_id": "aef506b101d9fed7a04e",
+      "seed": 38,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.03684425354003906
+    },
+    {
+      "attempt_id": "af379b7f4576be0aa4ec",
+      "seed": 33,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00942074999329634
+    },
+    {
+      "attempt_id": "af4711ddacee983509a1",
+      "seed": 15,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.16133928298950195
+    },
+    {
+      "attempt_id": "af5402828fe97a593c8c",
+      "seed": 8,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.008635584003059193
+    },
+    {
+      "attempt_id": "afb4f6d404c4dbc9ca85",
+      "seed": 44,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 19.819825172424316
+    },
+    {
+      "attempt_id": "b0b66bc73c74f163acb7",
+      "seed": 32,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.00876307487487793
+    },
+    {
+      "attempt_id": "b18adcf7eb270934c94b",
+      "seed": 35,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008698225021362305
+    },
+    {
+      "attempt_id": "b20a28fb81f60f33f70c",
+      "seed": 22,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 54.85935163497925
+    },
+    {
+      "attempt_id": "b2700953dd7f1763610f",
+      "seed": 30,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.005794041993794963
+    },
+    {
+      "attempt_id": "b28aaffa24c2d38a5f46",
+      "seed": 47,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 3.126457929611206
+    },
+    {
+      "attempt_id": "b29cd0ca0d5b40fa94ed",
+      "seed": 0,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 15.596132755279541
+    },
+    {
+      "attempt_id": "b2b6a6185db42e254c6e",
+      "seed": 31,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 26.05421018600464
+    },
+    {
+      "attempt_id": "b2e13a6942dbc7ee14ce",
+      "seed": 4,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0013721249997615814
+    },
+    {
+      "attempt_id": "b3523e9d44f4ae0aa7f4",
+      "seed": 43,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 80.6457679271698
+    },
+    {
+      "attempt_id": "b35845af6e52a60c770d",
+      "seed": 25,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 7.369455099105835
+    },
+    {
+      "attempt_id": "b401651aa566e5d0dbc3",
+      "seed": 46,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0016311660001520067
+    },
+    {
+      "attempt_id": "b4256cbd49f5e4ebcc87",
+      "seed": 14,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.001605291006853804
+    },
+    {
+      "attempt_id": "b42fe230148bf04d8434",
+      "seed": 49,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 4.553432941436768
+    },
+    {
+      "attempt_id": "b4b615957957cca60907",
+      "seed": 16,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.011131540988571942
+    },
+    {
+      "attempt_id": "b4ec784ecdba9b383dea",
+      "seed": 48,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.02055066599859856
+    },
+    {
+      "attempt_id": "b5fb92cdd9df546c683c",
+      "seed": 20,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002680830075405538
+    },
+    {
+      "attempt_id": "b6052437f618025ca842",
+      "seed": 3,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013721227645874023
+    },
+    {
+      "attempt_id": "b69118427cb448cead83",
+      "seed": 25,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00516645799507387
+    },
+    {
+      "attempt_id": "b6d917bd00b1afceb867",
+      "seed": 27,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 82.23596906661987
+    },
+    {
+      "attempt_id": "b73838a4b9e80a846f27",
+      "seed": 39,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004779166978551075
+    },
+    {
+      "attempt_id": "b769c93090d0c4e13583",
+      "seed": 11,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0033609579841140658
+    },
+    {
+      "attempt_id": "b79c433ea562d781adfa",
+      "seed": 41,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00025866698706522584
+    },
+    {
+      "attempt_id": "b7ea169ffc6153e2107a",
+      "seed": 48,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002447999984724447
+    },
+    {
+      "attempt_id": "b88658c85fbdbd28049b",
+      "seed": 42,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013305902481079102
+    },
+    {
+      "attempt_id": "b9192c06588d96b0615c",
+      "seed": 12,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0017108329921029508
+    },
+    {
+      "attempt_id": "b97465a9b36cc8f30407",
+      "seed": 23,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 69.25870513916016
+    },
+    {
+      "attempt_id": "b9a03d9216d1b458816c",
+      "seed": 12,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00024754198966547847
+    },
+    {
+      "attempt_id": "b9e5f3d60425177ca571",
+      "seed": 11,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00025716700474731624
+    },
+    {
+      "attempt_id": "ba6b487574f228497c34",
+      "seed": 45,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.005925208010012284
+    },
+    {
+      "attempt_id": "babc3e9084fd17a8232a",
+      "seed": 14,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.0899701118469238
+    },
+    {
+      "attempt_id": "bb5f4d47c4c2cb476ac2",
+      "seed": 45,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 207.32169389724731
+    },
+    {
+      "attempt_id": "bb857de20ac6964d1b40",
+      "seed": 28,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013273000717163086
+    },
+    {
+      "attempt_id": "bc5549d90c7d9a56f6bf",
+      "seed": 47,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0016682080167811364
+    },
+    {
+      "attempt_id": "bc79e2efb505491ec735",
+      "seed": 31,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.667011022567749
+    },
+    {
+      "attempt_id": "bca5db1dabbfecd016a7",
+      "seed": 41,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.006601834000321105
+    },
+    {
+      "attempt_id": "bd20fe9359874aeb6795",
+      "seed": 29,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0013512090081349015
+    },
+    {
+      "attempt_id": "bd2b8fcd7deefc43c700",
+      "seed": 32,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002446669968776405
+    },
+    {
+      "attempt_id": "bd37c35e071ea75f0548",
+      "seed": 5,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.008331125020049512
+    },
+    {
+      "attempt_id": "bd8aee66a62c711f5be1",
+      "seed": 22,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 205.429368019104
+    },
+    {
+      "attempt_id": "bdbbf6f01c01b028e230",
+      "seed": 32,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 92.61154222488403
+    },
+    {
+      "attempt_id": "be052409fc3d2053fb63",
+      "seed": 8,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.1203300952911377
+    },
+    {
+      "attempt_id": "be65416def2e0fa8f7d2",
+      "seed": 1,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002917919773608446
+    },
+    {
+      "attempt_id": "be83c04ad27482cd3ce0",
+      "seed": 2,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.601085901260376
+    },
+    {
+      "attempt_id": "be9823d0c31ba3605adf",
+      "seed": 39,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00028066697996109724
+    },
+    {
+      "attempt_id": "bea63606add8c4552df6",
+      "seed": 42,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.01923990249633789
+    },
+    {
+      "attempt_id": "beece7ad75bdac18d466",
+      "seed": 25,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0028433339903131127
+    },
+    {
+      "attempt_id": "bef34b2280fdc0f9a9e0",
+      "seed": 39,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00866804100223817
+    },
+    {
+      "attempt_id": "bfbf26e5101d3d4be293",
+      "seed": 37,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008714914321899414
+    },
+    {
+      "attempt_id": "c0171ac6447866af5680",
+      "seed": 30,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 137.95747303962708
+    },
+    {
+      "attempt_id": "c028d904529e721d44e0",
+      "seed": 13,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 7.236653804779053
+    },
+    {
+      "attempt_id": "c07b7bb42be1c06f4f3f",
+      "seed": 23,
+      "N": 8,
+      "method": "scp",
+      "solver_success": false,
+      "seconds": null
+    },
+    {
+      "attempt_id": "c0b7adbc105aa1f1eeb3",
+      "seed": 38,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.008375874982448295
+    },
+    {
+      "attempt_id": "c0e91d21c6b29724766a",
+      "seed": 35,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 8.356302976608276
+    },
+    {
+      "attempt_id": "c0f55ffec78f07117e75",
+      "seed": 29,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.03232884407043457
+    },
+    {
+      "attempt_id": "c17b2aeef77989543edb",
+      "seed": 15,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 18.33978509902954
+    },
+    {
+      "attempt_id": "c1b40a8762ffb702f78f",
+      "seed": 19,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004010292002931237
+    },
+    {
+      "attempt_id": "c1c6412a7d9d30d4a237",
+      "seed": 14,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 77.48296117782593
+    },
+    {
+      "attempt_id": "c1ef8ec70c55391a7339",
+      "seed": 10,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.05114889144897461
+    },
+    {
+      "attempt_id": "c1effedba7f955b17003",
+      "seed": 22,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 17.919907093048096
+    },
+    {
+      "attempt_id": "c20b4a99899845357384",
+      "seed": 43,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.12441706657409668
+    },
+    {
+      "attempt_id": "c22f99fd272810218e01",
+      "seed": 28,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 79.21163010597229
+    },
+    {
+      "attempt_id": "c234b484ba8d1bb87270",
+      "seed": 49,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 17.88758087158203
+    },
+    {
+      "attempt_id": "c27e96a9c43343a7ae17",
+      "seed": 4,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004900333995465189
+    },
+    {
+      "attempt_id": "c2c33a092ddba57cc28f",
+      "seed": 31,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.7056901454925537
+    },
+    {
+      "attempt_id": "c2ea690eba3648c69b19",
+      "seed": 48,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.006278500019107014
+    },
+    {
+      "attempt_id": "c328d61abcf53e05aac9",
+      "seed": 42,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0015826659800950438
+    },
+    {
+      "attempt_id": "c3428e8d292470674214",
+      "seed": 24,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.005719332984881476
+    },
+    {
+      "attempt_id": "c381b53a79d0c5e75b5c",
+      "seed": 45,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 90.79680895805359
+    },
+    {
+      "attempt_id": "c38fe78e52bab8b59738",
+      "seed": 18,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002882000000681728
+    },
+    {
+      "attempt_id": "c43dfeb5808f8403217e",
+      "seed": 41,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008757829666137695
+    },
+    {
+      "attempt_id": "c4b39556e620b70978a3",
+      "seed": 13,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.007975332991918549
+    },
+    {
+      "attempt_id": "c4bd9560400cee6f51e5",
+      "seed": 23,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.017392540990840644
+    },
+    {
+      "attempt_id": "c4c7a48d2d201e45a6a3",
+      "seed": 16,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.005698166001820937
+    },
+    {
+      "attempt_id": "c4ec337d312546f716cc",
+      "seed": 23,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0026838749763555825
+    },
+    {
+      "attempt_id": "c524b67f3ab51b4351d7",
+      "seed": 18,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.003797791985562071
+    },
+    {
+      "attempt_id": "c52eaa301c90f0a7c219",
+      "seed": 25,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008665084838867188
+    },
+    {
+      "attempt_id": "c548f9511f78fb9e2841",
+      "seed": 48,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.010389375005615875
+    },
+    {
+      "attempt_id": "c55e314a907f632e79e9",
+      "seed": 17,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.005221500003244728
+    },
+    {
+      "attempt_id": "c568b7eafc90ba3343df",
+      "seed": 33,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00024154200218617916
+    },
+    {
+      "attempt_id": "c59caf1d68b825fe4770",
+      "seed": 7,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008670806884765625
+    },
+    {
+      "attempt_id": "c5b282987e852887c9db",
+      "seed": 43,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.005143332993611693
+    },
+    {
+      "attempt_id": "c5dbb0084766093d32c2",
+      "seed": 49,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 24.334508180618286
+    },
+    {
+      "attempt_id": "c61d37a397de9ae2f030",
+      "seed": 8,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 6.775952100753784
+    },
+    {
+      "attempt_id": "c66169012df663111189",
+      "seed": 1,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.4146580696105957
+    },
+    {
+      "attempt_id": "c6988e877a3f22be3acf",
+      "seed": 30,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002534159866627306
+    },
+    {
+      "attempt_id": "c6c2d607f2584599cdef",
+      "seed": 23,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 38.39650821685791
+    },
+    {
+      "attempt_id": "c74481e872d8d7759c2a",
+      "seed": 41,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 19.84863018989563
+    },
+    {
+      "attempt_id": "c7773b65caf3d70c5093",
+      "seed": 40,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.9897520542144775
+    },
+    {
+      "attempt_id": "c7894521b2cb4a886478",
+      "seed": 5,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 7.833164930343628
+    },
+    {
+      "attempt_id": "c78eff49a143f07cad00",
+      "seed": 15,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 126.73584508895874
+    },
+    {
+      "attempt_id": "c7c78a894dc1d99be37e",
+      "seed": 0,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00048158300342038274
+    },
+    {
+      "attempt_id": "c80672fc5fc5dfc636f3",
+      "seed": 1,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 10.568222999572754
+    },
+    {
+      "attempt_id": "c81c26b24dd31eb879cc",
+      "seed": 44,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 2.2340378761291504
+    },
+    {
+      "attempt_id": "c84a0f41a11d3ff9a231",
+      "seed": 3,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 17.570791959762573
+    },
+    {
+      "attempt_id": "c8676493cca0f478c394",
+      "seed": 39,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 11.32480502128601
+    },
+    {
+      "attempt_id": "c8e4ba8a4117daafba23",
+      "seed": 36,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00029062500107102096
+    },
+    {
+      "attempt_id": "c9d20f9ca80fc0268513",
+      "seed": 22,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.005554125003982335
+    },
+    {
+      "attempt_id": "c9f0e31fea96d7e5f541",
+      "seed": 43,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.04674792289733887
+    },
+    {
+      "attempt_id": "ca172aed77a3906c4309",
+      "seed": 47,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008804082870483398
+    },
+    {
+      "attempt_id": "caa390aaaa612f4fa47f",
+      "seed": 8,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.011665291007375345
+    },
+    {
+      "attempt_id": "cbc4749c2fecdb1e3fa4",
+      "seed": 4,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 8.828413248062134
+    },
+    {
+      "attempt_id": "ccb32007dd28056e172c",
+      "seed": 25,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 85.87916421890259
+    },
+    {
+      "attempt_id": "ccb65e1f0e5b35615589",
+      "seed": 1,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0030488330230582505
+    },
+    {
+      "attempt_id": "cd0c84e387497ef5c4e4",
+      "seed": 22,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 5.472616195678711
+    },
+    {
+      "attempt_id": "cdcd64c41fc60057cb21",
+      "seed": 48,
+      "N": 14,
+      "method": "scp",
+      "solver_success": false,
+      "seconds": null
+    },
+    {
+      "attempt_id": "cdddeed5d46aa4b4bbff",
+      "seed": 7,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013264179229736328
+    },
+    {
+      "attempt_id": "ce5e7c10605655414b08",
+      "seed": 44,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 14.440459966659546
+    },
+    {
+      "attempt_id": "ce866afc2ea8bafb2461",
+      "seed": 32,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00027204101206734776
+    },
+    {
+      "attempt_id": "ce86cce30c599d464a80",
+      "seed": 38,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0036089170025661588
+    },
+    {
+      "attempt_id": "cf0961f887bd027c092c",
+      "seed": 49,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.9103260040283203
+    },
+    {
+      "attempt_id": "cf7c4f321f25eb2128af",
+      "seed": 49,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.005934041022555903
+    },
+    {
+      "attempt_id": "d0100297408853f0e087",
+      "seed": 36,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.03570413589477539
+    },
+    {
+      "attempt_id": "d040b3a4d36dd027a353",
+      "seed": 31,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00023025000700727105
+    },
+    {
+      "attempt_id": "d0757d0d33851c18805a",
+      "seed": 11,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004059124999912456
+    },
+    {
+      "attempt_id": "d0a0bd359b95b0279ef1",
+      "seed": 49,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.007953958003781736
+    },
+    {
+      "attempt_id": "d136e5463a2263aa162b",
+      "seed": 24,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.9442310333251953
+    },
+    {
+      "attempt_id": "d1546e3ef3d90cb96a22",
+      "seed": 27,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 25.536635160446167
+    },
+    {
+      "attempt_id": "d1549c23c07aa7d7eea8",
+      "seed": 18,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0013177500222809613
+    },
+    {
+      "attempt_id": "d158cb099a07a3e938b6",
+      "seed": 17,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00028408400248736143
+    },
+    {
+      "attempt_id": "d192410632b84c9403e5",
+      "seed": 46,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0043203750101383775
+    },
+    {
+      "attempt_id": "d25d1f1a344e754399c9",
+      "seed": 19,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00024029199266806245
+    },
+    {
+      "attempt_id": "d26efa9f6d9ba47ccd02",
+      "seed": 35,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.11534820799715817
+    },
+    {
+      "attempt_id": "d2b442ad9cf851ef11b5",
+      "seed": 26,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 39.958263874053955
+    },
+    {
+      "attempt_id": "d2ca32400b7ce6e7b5d0",
+      "seed": 9,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 33.181267976760864
+    },
+    {
+      "attempt_id": "d2f751eef2b4901f142b",
+      "seed": 14,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.019107818603515625
+    },
+    {
+      "attempt_id": "d317de03e24b4a9e458c",
+      "seed": 26,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.041294097900390625
+    },
+    {
+      "attempt_id": "d34b02e8f9f120c231ad",
+      "seed": 34,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002737750008236617
+    },
+    {
+      "attempt_id": "d354f3459ab31db67002",
+      "seed": 39,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00027170797693543136
+    },
+    {
+      "attempt_id": "d35828b81c61a686a1cc",
+      "seed": 6,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00025283399736508727
+    },
+    {
+      "attempt_id": "d37a466eea1385310704",
+      "seed": 48,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.01336812973022461
+    },
+    {
+      "attempt_id": "d37c84d95e192bd4983c",
+      "seed": 26,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0055107919906731695
+    },
+    {
+      "attempt_id": "d39f30c7e24955e87da3",
+      "seed": 35,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002583750174380839
+    },
+    {
+      "attempt_id": "d3b9e774420d1b0ced1c",
+      "seed": 28,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 15.303282260894775
+    },
+    {
+      "attempt_id": "d449daa62b15b966cb25",
+      "seed": 21,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0016416659927926958
+    },
+    {
+      "attempt_id": "d453ae487acaafc4ac37",
+      "seed": 8,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.005120082991197705
+    },
+    {
+      "attempt_id": "d4569cc85687d8ec2cc7",
+      "seed": 39,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002757500042207539
+    },
+    {
+      "attempt_id": "d45cc3d6075a7318923d",
+      "seed": 20,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0028080410265829414
+    },
+    {
+      "attempt_id": "d4b016ce694b3c0e05bf",
+      "seed": 3,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 21.814049005508423
+    },
+    {
+      "attempt_id": "d54628e114b74332c416",
+      "seed": 23,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 58.37515687942505
+    },
+    {
+      "attempt_id": "d55aed542670fdb552bd",
+      "seed": 21,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 70.97034192085266
+    },
+    {
+      "attempt_id": "d59ca87a08d2d4b587fa",
+      "seed": 29,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.008662939071655273
+    },
+    {
+      "attempt_id": "d5bb8d960e4d855d784e",
+      "seed": 11,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 30.94566583633423
+    },
+    {
+      "attempt_id": "d5dbfaf7b63a5023491a",
+      "seed": 27,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0028211669996380806
+    },
+    {
+      "attempt_id": "d6e1c1ee0d620b1df635",
+      "seed": 9,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0016634579806122929
+    },
+    {
+      "attempt_id": "d6f3eb4fee9daa01af0c",
+      "seed": 13,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00024408299941569567
+    },
+    {
+      "attempt_id": "d6fa23bd9f883cb1cc97",
+      "seed": 35,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.009498957981122658
+    },
+    {
+      "attempt_id": "d74b37982e53bd8f3974",
+      "seed": 45,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.675137996673584
+    },
+    {
+      "attempt_id": "d7881f8b228194686806",
+      "seed": 41,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 115.40235114097595
+    },
+    {
+      "attempt_id": "d7a680f17b23ef643216",
+      "seed": 5,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002673330018296838
+    },
+    {
+      "attempt_id": "d7e4c9b8c3f0351dd2e5",
+      "seed": 9,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.007681582996156067
+    },
+    {
+      "attempt_id": "d831f8d6166618cf4337",
+      "seed": 47,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 199.84378814697266
+    },
+    {
+      "attempt_id": "d8689b7a5bdb2ce5e307",
+      "seed": 49,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.008677167003042996
+    },
+    {
+      "attempt_id": "d8d6efe49d618097373f",
+      "seed": 17,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.001560417003929615
+    },
+    {
+      "attempt_id": "d8d99108a450240b72f1",
+      "seed": 1,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 111.73606395721436
+    },
+    {
+      "attempt_id": "d933a67500943f2a27bb",
+      "seed": 43,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 3.9541947841644287
+    },
+    {
+      "attempt_id": "d9355447b864d3ceb5bc",
+      "seed": 47,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00024079199647530913
+    },
+    {
+      "attempt_id": "d93cf66a16ad9de35f1a",
+      "seed": 14,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.02743697166442871
+    },
+    {
+      "attempt_id": "d94f43820f74515767b7",
+      "seed": 42,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 26.519481897354126
+    },
+    {
+      "attempt_id": "d9bc5db12bfcbebac1f2",
+      "seed": 38,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 37.04914712905884
+    },
+    {
+      "attempt_id": "da66913d30203c5f3358",
+      "seed": 39,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.005556874995818362
+    },
+    {
+      "attempt_id": "da6c7b344cdec1edc94f",
+      "seed": 3,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0016122500237543136
+    },
+    {
+      "attempt_id": "da9ddbd97de43a740234",
+      "seed": 26,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 37.73165798187256
+    },
+    {
+      "attempt_id": "dab3299446079b5a1f8c",
+      "seed": 15,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0067262919910717756
+    },
+    {
+      "attempt_id": "dab4fc53142976b6add5",
+      "seed": 22,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.0188748836517334
+    },
+    {
+      "attempt_id": "db0d6da9b01620fb093f",
+      "seed": 0,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0015165000222623348
+    },
+    {
+      "attempt_id": "db17c71216ee8b98e4ee",
+      "seed": 17,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 20.483773946762085
+    },
+    {
+      "attempt_id": "db4f74a4e3e4deffc21b",
+      "seed": 48,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.2121310234069824
+    },
+    {
+      "attempt_id": "db59b5c02b1ee807e98b",
+      "seed": 3,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 54.242921113967896
+    },
+    {
+      "attempt_id": "db752b55b946e2528b9a",
+      "seed": 30,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.35239505767822266
+    },
+    {
+      "attempt_id": "db86d93d0f8c3a1ca391",
+      "seed": 23,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.10052704811096191
+    },
+    {
+      "attempt_id": "dc11831bc3794abce291",
+      "seed": 2,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 11.843728303909302
+    },
+    {
+      "attempt_id": "dc3f55314b201f82b555",
+      "seed": 23,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0014913750055711716
+    },
+    {
+      "attempt_id": "dc5f9d701e62308389c9",
+      "seed": 29,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00939049999578856
+    },
+    {
+      "attempt_id": "dc97ed00d77a3aff7dbe",
+      "seed": 44,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004390292015159503
+    },
+    {
+      "attempt_id": "dcc95c03d324cde9fe4d",
+      "seed": 30,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0013679999974556267
+    },
+    {
+      "attempt_id": "dd0b6235c62526eaad3c",
+      "seed": 43,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00023383399820886552
+    },
+    {
+      "attempt_id": "dda1238694b4cf8784b7",
+      "seed": 33,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0026509580202400684
+    },
+    {
+      "attempt_id": "ddb5b50c4c9e801a4489",
+      "seed": 0,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.001578499999595806
+    },
+    {
+      "attempt_id": "ddd75a5d4da3e0cdc764",
+      "seed": 41,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.4607641696929932
+    },
+    {
+      "attempt_id": "ddf09a51823305368247",
+      "seed": 10,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 2.6017279624938965
+    },
+    {
+      "attempt_id": "de1079991349bb6a623d",
+      "seed": 40,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0038710840162821114
+    },
+    {
+      "attempt_id": "de846075e80baf88a420",
+      "seed": 37,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 22.425493001937866
+    },
+    {
+      "attempt_id": "dea1348ab770858eb481",
+      "seed": 6,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 19.727186918258667
+    },
+    {
+      "attempt_id": "deea924eee4f6a120249",
+      "seed": 10,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.014712333009811118
+    },
+    {
+      "attempt_id": "df022e8a44997d2ad794",
+      "seed": 11,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.030663013458251953
+    },
+    {
+      "attempt_id": "df09d04f43db8487966b",
+      "seed": 45,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.005426041985629126
+    },
+    {
+      "attempt_id": "df2ec6b25d81a05853c7",
+      "seed": 41,
+      "N": 12,
+      "method": "scp",
+      "solver_success": false,
+      "seconds": null
+    },
+    {
+      "attempt_id": "dfa8a86544b27ca65f09",
+      "seed": 4,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.01068937499076128
+    },
+    {
+      "attempt_id": "e0e0b164bf3e893f2018",
+      "seed": 42,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 110.00191712379456
+    },
+    {
+      "attempt_id": "e0e9aec066390075f3c1",
+      "seed": 28,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0026663750177249312
+    },
+    {
+      "attempt_id": "e103cd2f34795b64999d",
+      "seed": 24,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0014709999959450215
+    },
+    {
+      "attempt_id": "e113d93902531c60a820",
+      "seed": 23,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 3.299771308898926
+    },
+    {
+      "attempt_id": "e149697cde8b545f79f5",
+      "seed": 15,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 7.169159889221191
+    },
+    {
+      "attempt_id": "e15f38141ca0e6120b1f",
+      "seed": 41,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0026102910051122308
+    },
+    {
+      "attempt_id": "e17577449c5d724903a0",
+      "seed": 35,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0014635419938713312
+    },
+    {
+      "attempt_id": "e2383e982dfc1baaf7ce",
+      "seed": 24,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 2.640073776245117
+    },
+    {
+      "attempt_id": "e243293b6c747889584c",
+      "seed": 44,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004041542008053511
+    },
+    {
+      "attempt_id": "e3acf97c92449295e5db",
+      "seed": 11,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002522919967304915
+    },
+    {
+      "attempt_id": "e3ad98d982c1346631d5",
+      "seed": 20,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.018584728240966797
+    },
+    {
+      "attempt_id": "e3c0499ad0cf8200c76f",
+      "seed": 27,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0036096250114496797
+    },
+    {
+      "attempt_id": "e411702ac167bb8e4c19",
+      "seed": 14,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 3.390119791030884
+    },
+    {
+      "attempt_id": "e4f1d75592e99470c8cd",
+      "seed": 16,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 209.55381774902344
+    },
+    {
+      "attempt_id": "e5475d7670f5a9885f04",
+      "seed": 19,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00026020800578407943
+    },
+    {
+      "attempt_id": "e5972e18b962c561e3e6",
+      "seed": 46,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0015101669996511191
+    },
+    {
+      "attempt_id": "e5ef2d0e0c46f67ba918",
+      "seed": 12,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.01346898078918457
+    },
+    {
+      "attempt_id": "e612d70b7a4ee5e55e92",
+      "seed": 22,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.015317332989070565
+    },
+    {
+      "attempt_id": "e6499e76eebb71890a92",
+      "seed": 34,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0015866670000832528
+    },
+    {
+      "attempt_id": "e66266587b67697eea22",
+      "seed": 46,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.6469321250915527
+    },
+    {
+      "attempt_id": "e6804ed9b1ab3f652078",
+      "seed": 9,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 297.2071919441223
+    },
+    {
+      "attempt_id": "e6f5d58ddb2292e4b670",
+      "seed": 36,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002438209019601345
+    },
+    {
+      "attempt_id": "e7010aeb8868658e8480",
+      "seed": 24,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 18.07232689857483
+    },
+    {
+      "attempt_id": "e770e0ef2b1a72dfc5bd",
+      "seed": 2,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 4.8290040493011475
+    },
+    {
+      "attempt_id": "e7a84e9c0009e802c853",
+      "seed": 48,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 20.729825019836426
+    },
+    {
+      "attempt_id": "e80c3bcf20922cbe46b2",
+      "seed": 45,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0016024579817894846
+    },
+    {
+      "attempt_id": "e80f3b35b7ef811a2299",
+      "seed": 23,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.894486582983518
+    },
+    {
+      "attempt_id": "e87eb7beff927fa745c5",
+      "seed": 36,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.007571958005428314
+    },
+    {
+      "attempt_id": "e87fb5acf0b2cdf33f34",
+      "seed": 21,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004181917000096291
+    },
+    {
+      "attempt_id": "e8be4c9376bb0e90aac3",
+      "seed": 0,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 3.974133014678955
+    },
+    {
+      "attempt_id": "e91cfb1e676d609567c4",
+      "seed": 0,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.007895332993939519
+    },
+    {
+      "attempt_id": "e98c45f4bfa5bddfa662",
+      "seed": 46,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0055907499918248504
+    },
+    {
+      "attempt_id": "e9b118e4adc96e1914c5",
+      "seed": 19,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.019575292011722922
+    },
+    {
+      "attempt_id": "e9edd46b2e19b1a83e95",
+      "seed": 34,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004124667000724003
+    },
+    {
+      "attempt_id": "ea493b97ea4a48c01f62",
+      "seed": 47,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002551669895183295
+    },
+    {
+      "attempt_id": "eaf779681c43aa6a5a27",
+      "seed": 42,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.7511570453643799
+    },
+    {
+      "attempt_id": "eb2af6659cfc0acc2918",
+      "seed": 16,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0014463750121649355
+    },
+    {
+      "attempt_id": "eb6528b16ed8700ca5f2",
+      "seed": 11,
+      "N": 20,
+      "method": "scp",
+      "solver_success": false,
+      "seconds": null
+    },
+    {
+      "attempt_id": "eb90d3b59461f89f1169",
+      "seed": 17,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.02670001983642578
+    },
+    {
+      "attempt_id": "ec27ec86c733d3c6a52d",
+      "seed": 22,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0016172500036191195
+    },
+    {
+      "attempt_id": "ecb5baab3b12c06f065c",
+      "seed": 21,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.000250832992605865
+    },
+    {
+      "attempt_id": "ecc87a67e990d3bfdf66",
+      "seed": 48,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0017184170137625188
+    },
+    {
+      "attempt_id": "eccd2761d4c617d22ecb",
+      "seed": 5,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 50.25396490097046
+    },
+    {
+      "attempt_id": "ed4dab8842ced1ecd784",
+      "seed": 7,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 4.2535998821258545
+    },
+    {
+      "attempt_id": "ee33d4dc38765a10eafa",
+      "seed": 6,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00027383299311622977
+    },
+    {
+      "attempt_id": "ee3ccabd129900827160",
+      "seed": 5,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0029662919987458736
+    },
+    {
+      "attempt_id": "ee481f6bb266d6a15a9b",
+      "seed": 19,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002490829792805016
+    },
+    {
+      "attempt_id": "ee6edf1753f5e0f89031",
+      "seed": 17,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.4454131126403809
+    },
+    {
+      "attempt_id": "eeb98c474aa102fd67a6",
+      "seed": 34,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002695420116651803
+    },
+    {
+      "attempt_id": "eec21cf1eca7d3732f76",
+      "seed": 25,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.005167290975805372
+    },
+    {
+      "attempt_id": "eec3c1d3063bb23ca9d4",
+      "seed": 29,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 39.72546982765198
+    },
+    {
+      "attempt_id": "eec4ddf9be8fd9b08e1e",
+      "seed": 20,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002672090195119381
+    },
+    {
+      "attempt_id": "eed5d38bf801fd5fecc5",
+      "seed": 43,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0015512079990003258
+    },
+    {
+      "attempt_id": "ef00b7af20d6a23bd796",
+      "seed": 31,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0014897079963702708
+    },
+    {
+      "attempt_id": "ef12b27464cb6f303c2f",
+      "seed": 3,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00787291701999493
+    },
+    {
+      "attempt_id": "ef5ec3ce2c931a2679d9",
+      "seed": 33,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.053464651107788086
+    },
+    {
+      "attempt_id": "ef9f839bdfabbdb3b45e",
+      "seed": 1,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00025637500220909715
+    },
+    {
+      "attempt_id": "efcb473d0e6572edf490",
+      "seed": 42,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 4.1946539878845215
+    },
+    {
+      "attempt_id": "f00922c9dc9e29ffacff",
+      "seed": 43,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0014907500008121133
+    },
+    {
+      "attempt_id": "f02b9b0384a37a37ba77",
+      "seed": 23,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.002739749994361773
+    },
+    {
+      "attempt_id": "f03ef80f17a18d7dc345",
+      "seed": 27,
+      "N": 6,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.018650054931640625
+    },
+    {
+      "attempt_id": "f05d089d0be1f0b49532",
+      "seed": 26,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.001305165991652757
+    },
+    {
+      "attempt_id": "f0c56b924981ceebd008",
+      "seed": 28,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0029062919784337282
+    },
+    {
+      "attempt_id": "f1140c2b5abfe2945414",
+      "seed": 3,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002944169973488897
+    },
+    {
+      "attempt_id": "f1755c77e6499ebf14ca",
+      "seed": 42,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.022274749993812293
+    },
+    {
+      "attempt_id": "f19ace9814cd24da140c",
+      "seed": 35,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 69.07600092887878
+    },
+    {
+      "attempt_id": "f1bbcba34f5be8503af4",
+      "seed": 21,
+      "N": 18,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.014756625023437664
+    },
+    {
+      "attempt_id": "f2342bb8e912089cf04b",
+      "seed": 31,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 50.48072004318237
+    },
+    {
+      "attempt_id": "f26d400aaa560d3dbb5e",
+      "seed": 36,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.014701540989335626
+    },
+    {
+      "attempt_id": "f2bdc562a217a8969a02",
+      "seed": 47,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.029673099517822266
+    },
+    {
+      "attempt_id": "f332578d2e0eef58db5a",
+      "seed": 14,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0024925830075517297
+    },
+    {
+      "attempt_id": "f38a5fd48428b8f18c5c",
+      "seed": 36,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 5.969107151031494
+    },
+    {
+      "attempt_id": "f39897753e8bde07001c",
+      "seed": 5,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004019082989543676
+    },
+    {
+      "attempt_id": "f421f85ada2d81ab09ab",
+      "seed": 28,
+      "N": 10,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0014914170023985207
+    },
+    {
+      "attempt_id": "f448dcd16a46947e2de2",
+      "seed": 49,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.8794267177581787
+    },
+    {
+      "attempt_id": "f4b7727e225aef78ee84",
+      "seed": 24,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.6056568622589111
+    },
+    {
+      "attempt_id": "f5351542dae634e81595",
+      "seed": 19,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.016010833001928404
+    },
+    {
+      "attempt_id": "f551d1890e38979af852",
+      "seed": 34,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.012099916988518089
+    },
+    {
+      "attempt_id": "f5845f4887c1bdbb712b",
+      "seed": 49,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 184.31432175636292
+    },
+    {
+      "attempt_id": "f61baacd321e6f92758f",
+      "seed": 18,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0029678750142920762
+    },
+    {
+      "attempt_id": "f622049cda57622f050b",
+      "seed": 6,
+      "N": 18,
+      "method": "scp",
+      "solver_success": false,
+      "seconds": null
+    },
+    {
+      "attempt_id": "f660d23b58dbddef5c88",
+      "seed": 1,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002734580193646252
+    },
+    {
+      "attempt_id": "f716bfef2b4d3f1a2d66",
+      "seed": 15,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00026754100690595806
+    },
+    {
+      "attempt_id": "f74ea8e60c56f6099ebd",
+      "seed": 12,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002632910036481917
+    },
+    {
+      "attempt_id": "f762be1041395a2d9e9a",
+      "seed": 33,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00509508399409242
+    },
+    {
+      "attempt_id": "f7b2e23f108dfeb59954",
+      "seed": 39,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002565000031609088
+    },
+    {
+      "attempt_id": "f7cda858f60c63d16ef1",
+      "seed": 11,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.01144020800711587
+    },
+    {
+      "attempt_id": "f80f12ffd71f20c4b50a",
+      "seed": 19,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 104.33012199401855
+    },
+    {
+      "attempt_id": "f8322938c67fa4728308",
+      "seed": 14,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00026116700610145926
+    },
+    {
+      "attempt_id": "f84775542310ae677787",
+      "seed": 19,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013250112533569336
+    },
+    {
+      "attempt_id": "f88068e9020df4bd984a",
+      "seed": 32,
+      "N": 16,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 35.38654804229736
+    },
+    {
+      "attempt_id": "f8ef19eae98e093bfe14",
+      "seed": 29,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 47.86510896682739
+    },
+    {
+      "attempt_id": "f8fbb09fb0ad88ed797f",
+      "seed": 47,
+      "N": 14,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 8.78556489944458
+    },
+    {
+      "attempt_id": "f9386604d8bbeca7f4c2",
+      "seed": 35,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.016320458991685882
+    },
+    {
+      "attempt_id": "f94f7e13bbb57420454f",
+      "seed": 30,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.013421058654785156
+    },
+    {
+      "attempt_id": "f9a14d93a87af67cb4d8",
+      "seed": 21,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0002766250108834356
+    },
+    {
+      "attempt_id": "f9ccb81b9d26b274c951",
+      "seed": 17,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004331416974309832
+    },
+    {
+      "attempt_id": "faa12e63b943189444d0",
+      "seed": 37,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 62.30208492279053
+    },
+    {
+      "attempt_id": "faf957ab4dba5b8a3dbe",
+      "seed": 31,
+      "N": 20,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 247.77974605560303
+    },
+    {
+      "attempt_id": "fb5b2bb81b3e8d6546be",
+      "seed": 18,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.03114795684814453
+    },
+    {
+      "attempt_id": "fb5e2fafdac1fe399619",
+      "seed": 30,
+      "N": 8,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0038143749989103526
+    },
+    {
+      "attempt_id": "fb6df19f2baeb34f9cc0",
+      "seed": 8,
+      "N": 4,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.6927502155303955
+    },
+    {
+      "attempt_id": "fba371d6bdbfe88d5792",
+      "seed": 24,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0015513329999521375
+    },
+    {
+      "attempt_id": "fbda217be3fc79ef1509",
+      "seed": 20,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00029070800519548357
+    },
+    {
+      "attempt_id": "fc0791af372590882b75",
+      "seed": 29,
+      "N": 14,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00532887497683987
+    },
+    {
+      "attempt_id": "fc528b05a302a5ce7c74",
+      "seed": 38,
+      "N": 20,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.009385916986502707
+    },
+    {
+      "attempt_id": "fc78c7b21c5f14781ee7",
+      "seed": 0,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0028370410145726055
+    },
+    {
+      "attempt_id": "fcc56aeb85a0f275875d",
+      "seed": 44,
+      "N": 2,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00023170799249783158
+    },
+    {
+      "attempt_id": "fd23aa5abe881834c385",
+      "seed": 7,
+      "N": 16,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.006749332998879254
+    },
+    {
+      "attempt_id": "fd700b84c51bf9fe8ce2",
+      "seed": 13,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.009429931640625
+    },
+    {
+      "attempt_id": "fd7490351b183471e485",
+      "seed": 36,
+      "N": 18,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 69.68404793739319
+    },
+    {
+      "attempt_id": "fd7709982c9239b71f04",
+      "seed": 0,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.0020354579901322722
+    },
+    {
+      "attempt_id": "fdb1fe74ee551392b82a",
+      "seed": 18,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.8240268230438232
+    },
+    {
+      "attempt_id": "fdd483b7619a2b57b6dc",
+      "seed": 10,
+      "N": 12,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.03819084167480469
+    },
+    {
+      "attempt_id": "fe1a0581db5891e2183b",
+      "seed": 18,
+      "N": 18,
+      "method": "scp",
+      "solver_success": false,
+      "seconds": null
+    },
+    {
+      "attempt_id": "fe30b8d087b40ee8b3e4",
+      "seed": 0,
+      "N": 8,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 2.62646222114563
+    },
+    {
+      "attempt_id": "fed7d4b7fa41aff47a39",
+      "seed": 18,
+      "N": 4,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00025599999935366213
+    },
+    {
+      "attempt_id": "fedc54344d0fbfce3390",
+      "seed": 19,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 10.132312059402466
+    },
+    {
+      "attempt_id": "ff1f0fbd0bf80bcb7b26",
+      "seed": 43,
+      "N": 10,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 1.5281140804290771
+    },
+    {
+      "attempt_id": "ff89fc25f39ab65e9828",
+      "seed": 21,
+      "N": 2,
+      "method": "scp",
+      "solver_success": true,
+      "seconds": 0.00935673713684082
+    },
+    {
+      "attempt_id": "ff966f1399f771ddfd27",
+      "seed": 22,
+      "N": 6,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.00025416602147743106
+    },
+    {
+      "attempt_id": "ffd6123139e486f01ec9",
+      "seed": 20,
+      "N": 12,
+      "method": "sci",
+      "solver_success": true,
+      "seconds": 0.004351875017164275
+    }
+  ]
+}

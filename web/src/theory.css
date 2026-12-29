@@ -1,0 +1,24 @@
+.reveal .theory-canvas{position:absolute;inset:0;width:var(--slide-width);height:var(--slide-height);max-width:none;max-height:none;margin:0}
+.theory-annotations{position:absolute;inset:0;pointer-events:none}
+.reveal img.phase-snapshot{position:absolute;display:block;object-fit:contain;max-width:none;max-height:none;margin:0;border:0;box-shadow:none;pointer-events:none;transition:none}
+.reveal .phase-overlay{position:absolute;inset:0;width:var(--slide-width);height:var(--slide-height);max-width:none;max-height:none;margin:0;pointer-events:none}
+.theory-label{position:absolute;white-space:nowrap;font-weight:300;font-size:var(--theory-math-size);line-height:1.4}
+.theory-small{font-size:var(--theory-caption-size)}
+.theory-mono{font-family:var(--mono-font),monospace;font-weight:400}
+.theory-label.tone-near{color:var(--theory-near-color)}
+.theory-label.tone-far{color:var(--theory-far-color)}
+.theory-label.tone-variation{color:var(--theory-variation-color)}
+.theory-label.tone-reaction{color:var(--theory-reaction-color)}
+.theory-label.tone-muted{color:var(--muted)}
+.theory-label.tone-safe{color:var(--safe)}
+.theory-label.tone-danger{color:var(--danger)}
+.theory-label.tone-robot1{color:var(--robot-0)}
+.theory-label.tone-robot2{color:var(--robot-1)}
+.theory-proposition,.theory-symmetry,.theory-free-proposition{left:var(--theory-panel-left);bottom:calc(var(--slide-height) - var(--theory-callout-bottom));width:var(--theory-panel-width)}
+.theory-costs{position:absolute;left:var(--theory-panel-left);top:var(--theory-cost-top);width:var(--theory-panel-width);font-size:var(--theory-math-size)}
+.theory-costs>div{height:var(--theory-cost-row);padding-right:var(--theory-cost-value-inset)}
+.theory-costs span{float:right;font-variant-numeric:tabular-nums}
+.theory-cost-near{color:var(--theory-near-color)}
+.theory-cost-far{color:var(--theory-far-color)}
+.theory-contact-result{left:var(--catalogue-callout-left);top:var(--catalogue-callout-top);width:var(--catalogue-callout-width)}
+[data-theory-kind="catalogue"] .theory-contact-result{left:var(--catalogue-overview-callout-left);top:var(--catalogue-overview-callout-top);width:var(--catalogue-overview-callout-width)}

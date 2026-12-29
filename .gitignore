@@ -1,0 +1,9 @@
+node_modules/
+output/
+build/
+.DS_Store
+.env
+.env.*
+*.log
+web/presenter-notes.json
+web/presenter-notes.json.*.tmp

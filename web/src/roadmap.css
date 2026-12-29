@@ -1,0 +1,26 @@
+.roadmap-viewport{position:absolute;inset:0 0 88px;overflow:hidden}
+.roadmap-world{position:absolute;inset:0 auto auto 0;width:var(--roadmap-world-width);height:var(--slide-height);transform-origin:0 0;will-change:transform}
+.roadmap-stop{opacity:0;visibility:hidden}
+.roadmap-caption{position:absolute;left:var(--stop-x);top:var(--stop-label-y);width:var(--stop-width);display:flex;flex-direction:column;gap:var(--roadmap-label-gap);line-height:var(--roadmap-line-height)}
+.roadmap-label{font-size:var(--roadmap-label-size);font-weight:300}
+.roadmap-detail{font:400 var(--roadmap-detail-size)/var(--roadmap-line-height) var(--mono-font),monospace;color:var(--muted)}
+.roadmap-image{position:absolute;left:var(--stop-x);top:var(--stop-y);width:var(--stop-width);height:var(--stop-height);margin:0;box-shadow:var(--roadmap-photo-shadow)}
+.reveal .roadmap-image img{display:block;width:100%;height:100%;object-fit:contain;max-width:none;max-height:none;margin:0;border:0;box-shadow:none}
+.roadmap-paper{background:var(--roadmap-paper-color);box-shadow:var(--roadmap-paper-shadow)}
+.roadmap-bachelor .roadmap-caption,.roadmap-iros .roadmap-caption{text-align:center}
+.roadmap-iros,.roadmap-venice{color:var(--roadmap-iros-color)}
+.roadmap-prototype,.roadmap-semester{color:var(--roadmap-prototype-color)}
+.roadmap-prototype .roadmap-image{box-shadow:none}
+.roadmap-semester .roadmap-label{font-size:var(--roadmap-endpoint-size)}
+.roadmap-semester .roadmap-detail{order:-1}
+.roadmap-source{font:400 var(--roadmap-detail-size)/var(--roadmap-line-height) var(--mono-font),monospace}
+.roadmap-trail{position:absolute;left:0;top:var(--roadmap-world-top);width:var(--roadmap-world-width);height:var(--roadmap-world-height);overflow:visible;fill:none;stroke:var(--roadmap-connector-color);stroke-width:var(--roadmap-line-width);stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.roadmap-route{opacity:0}
+.roadmap-route-2{stroke:var(--roadmap-iros-color)}
+.roadmap-route-3,.roadmap-route-4,.roadmap-arrow{stroke:var(--roadmap-prototype-color)}
+.roadmap-waypoint{fill:var(--background);opacity:0}
+.roadmap-waypoint-2,.roadmap-waypoint-3{stroke:var(--roadmap-iros-color)}
+.roadmap-waypoint-4{stroke:var(--roadmap-prototype-color)}
+.roadmap-arrow{opacity:0}
+.roadmap-reference{opacity:0;visibility:hidden}
+.roadmap-slide .slide-reference a{color:inherit;text-decoration:none}

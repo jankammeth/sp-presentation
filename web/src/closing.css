@@ -1,0 +1,8 @@
+.closing-team{left:var(--closing-people-left);bottom:calc(var(--slide-height) - var(--title-frame-top) - var(--title-frame-height));display:flex;flex-direction:column;gap:var(--closing-heading-gap)}
+.reveal .closing-slide .closing-heading{position:static;margin-left:var(--closing-heading-offset);font-size:var(--closing-heading-size)}
+.closing-people{display:flex;gap:var(--closing-people-gap)}
+.closing-slide .closing-person{width:var(--closing-person-width);margin:0;text-align:center}
+.closing-portrait{position:relative;width:var(--closing-portrait-width);height:var(--closing-portrait-height);margin:0 auto;overflow:hidden;border-radius:var(--closing-portrait-radius)}
+.reveal .closing-portrait img{position:absolute;object-fit:fill}
+.closing-person figcaption{margin-top:var(--closing-name-gap);font-size:var(--closing-name-size);line-height:var(--closing-name-line-height);white-space:nowrap}
+.closing-slide .title-resources{left:var(--closing-qr-left);top:var(--closing-qr-top);gap:var(--closing-resource-gap)}

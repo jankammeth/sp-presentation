@@ -1,0 +1,18 @@
+/* Definitions and constraints use the existing visual/equation column grid. */
+.trajectory-layout{position:absolute;left:var(--slide-margin);right:var(--slide-margin);top:50%;transform:translateY(-50%);display:grid;grid-template-columns:var(--slide-visual-width) minmax(0,1fr);gap:var(--slide-column-gap)}
+.trajectory-definitions{min-width:0}
+.trajectory-definition{padding-top:24px}
+.definition-robot{--notation-color:var(--robot-0)}
+.definition-fleet{--notation-color:var(--contact);margin-top:64px}
+.notation-label{margin:0;font:300 var(--slide-annotation-size)/1.35 var(--sans-font),sans-serif;color:var(--muted)}
+.notation-math{margin-top:28px;font-size:var(--slide-notation-size);color:var(--foreground)}
+.notation-explanation{margin:20px 0 0;font:300 var(--slide-body-size)/1.45 var(--sans-font),sans-serif;color:var(--muted)}
+.notation-explanation i{font-style:italic}
+.trajectory-horizon{margin:50px 0 0;display:flex;align-items:baseline;gap:24px;font:300 var(--slide-annotation-size)/1.35 var(--sans-font),sans-serif;color:var(--muted)}
+.endpoint-reveal{padding-top:24px;min-width:0}
+.endpoint-equations{margin-top:28px;font-size:var(--slide-equation-size)}
+.endpoint-data{color:var(--foreground)}
+.endpoint-indices{margin-top:30px;font-size:var(--slide-annotation-size);color:var(--muted)}
+.endpoint-explanation{margin:50px 0 0;font:300 var(--slide-body-size)/1.5 var(--sans-font),sans-serif;color:var(--muted)}
+.reveal .slides .endpoint-reveal.fragment{transition:opacity .18s ease,visibility .18s ease}
+@media(prefers-reduced-motion:reduce){.reveal .slides .endpoint-reveal.fragment{transition:none}}

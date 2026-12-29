@@ -1,0 +1,20 @@
+{
+  "name": "motion-planning-presentation",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "start": "npm run build && node web/serve.mjs",
+    "build": "node web/build.mjs",
+    "serve": "node web/serve.mjs",
+    "test": "node --test \"web/tests/*.test.mjs\""
+  },
+  "dependencies": {
+    "reveal.js": "6.0.2"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

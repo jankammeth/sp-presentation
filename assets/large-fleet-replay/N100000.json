@@ -1,0 +1,62 @@
+{
+  "n": 100000,
+  "physical_duration": 100,
+  "fps": 30,
+  "leg_frames": 200,
+  "hold_frames": 12,
+  "total_frames": 424,
+  "loop_seconds": 14.133333333333333,
+  "width": 1244,
+  "height": 1556,
+  "planning_seconds": 19.720769790990744,
+  "api_wall_seconds": 20.0480795839685,
+  "contacts": 12739,
+  "independent_audit": "not_run",
+  "source": "paper-motion-planning/output/helix-scaling-expanded-20261023/N100000/attempt-001",
+  "source_hashes": {
+    "input.npz": "1aacb6b38f038d9bf02f5b4e87fb2d88ed00ab157236a499ab19d4f57d3c898e",
+    "run-0/trajectory.npz": "738a06caa6e66afa7051230e4f45363b34f32a9b20d4e26842bc71d7f1160dec",
+    "run-0/metrics.json": "2c7d701f1945e040907771551b60fe91492b9ad27b4fd4f7d2bd48585af1f7fe",
+    "result.json": "39d15f1f7c2431e587a426d18831cfbc35e0e656d4ad3e431aacf894b4a8ad1c",
+    "geometry.json": "72e1ffdbe582cb9c3ce17890113f9d9b0501171e518c61a1f2a22b40fe35adf8"
+  },
+  "outputs": {
+    "N100000.mp4": "640814e6b8f161650c8f7fd731cebabdea21ecb01b3686132784a98e4950b4ca",
+    "N100000-poster.png": "97a0e1bc70e1cf6cc0d1766399e3917f81fc19328bff3e2fd6d43899e77c291e"
+  },
+  "importer_sha256": "b9728fd53573a168ea97592076e0d27ac8e7520fd109ee37430723a3ca7efe8e",
+  "style": {
+    "width": 1244,
+    "height": 1556,
+    "fps": 30,
+    "azimuth": -0.62,
+    "elevation": 0.55,
+    "horizontal_padding": 56,
+    "vertical_padding": 100,
+    "point_opacity": 0.65,
+    "point_edge_weight": 0.25,
+    "crf": 17,
+    "poster_time": 100
+  },
+  "background": "#F7F6F2",
+  "colors": [
+    "#4D719E",
+    "#A02D3C"
+  ],
+  "camera": {
+    "center_projected": [
+      -4.547473508864641e-13,
+      -10544.59159227221
+    ],
+    "scale": 0.05467884169700563,
+    "orientation": "Website azimuth/elevation; fixed fit of the larger workspace"
+  },
+  "checks": {
+    "start_max_error": 5.684341886080802e-14,
+    "goal_max_error": 4.4650505515164696e-11,
+    "minimum_visible_robots": 100000,
+    "distinct_physical_frames": 201,
+    "robot_positions_rasterized": 20100000
+  },
+  "note": "All robots, no subsampling or new solve. Original piecewise cubics evaluated in physical time. Every robot contributes a bilinear point; overlapping pixels accumulate ink. Reverse playback repeats the same saved frames. Solver checks permit a 1 cm separation deficit at R=0.5 m; no independent audit was run for this archived fleet."
+}

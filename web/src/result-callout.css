@@ -1,0 +1,7 @@
+/* Shared soft-wash treatment for manuscript-classified results. */
+.result-callout{position:absolute;padding:var(--result-callout-padding);background:var(--result-callout-background);color:var(--foreground);line-height:var(--result-callout-line-height);font-weight:300}
+.reveal .result-callout p{margin:0}
+.result-callout-kind{color:var(--result-callout-accent);font:400 var(--result-callout-kind-size)/var(--result-callout-line-height) var(--mono-font),monospace}
+.reveal .result-callout .result-callout-statement{margin-top:var(--result-callout-kind-gap);font-size:var(--result-callout-statement-size)}
+.result-callout-conclusion{color:var(--result-callout-accent);font-weight:400}
+.reveal .result-callout .result-callout-assumptions{margin-top:var(--result-callout-assumption-gap);color:var(--muted);font:400 var(--result-callout-assumption-size)/var(--result-callout-line-height) var(--mono-font),monospace}

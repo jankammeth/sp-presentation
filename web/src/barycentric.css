@@ -1,0 +1,9 @@
+.reveal .barycentric-canvas{position:absolute;inset:0;width:var(--slide-width);height:var(--slide-height);max-width:none;max-height:none;margin:0}
+.barycentric-annotations{position:absolute;inset:0;pointer-events:none}
+.barycentric-label{position:absolute;white-space:nowrap;line-height:1.4;font-weight:300}
+.barycentric-math{font-size:var(--barycentric-math-size)}
+.barycentric-cost{font-size:var(--barycentric-cost-size)}
+.barycentric-small{font-size:var(--barycentric-small-size)}
+.barycentric-caption{font-size:var(--barycentric-caption-size);font-family:var(--mono-font),monospace;font-weight:400}
+.barycentric-callout{font-size:var(--barycentric-callout-size);font-family:var(--mono-font),monospace;font-weight:400}
+.barycentric-label.tone-muted{color:var(--muted)}

@@ -1,0 +1,6 @@
+.reveal .contact-cases-canvas{position:absolute;inset:0;width:var(--slide-width);height:var(--slide-height);max-width:none;max-height:none;margin:0}
+.contact-cases-labels{position:absolute;inset:0;pointer-events:none}
+.contact-cases-labels span{position:absolute;white-space:nowrap;font-size:var(--contact-cases-plot-label-size)}
+.contact-cases-proposition{left:var(--contact-cases-panel-left);top:var(--contact-cases-proposition-center-y);width:var(--contact-cases-panel-width);transform:translateY(-50%)}
+.contact-cases-slide[data-contact-cases-stage="isolated"] [data-contact-cases-row="1"],
+.contact-cases-slide:not([data-contact-cases-stage="proposition"]) .contact-cases-proposition{visibility:hidden}

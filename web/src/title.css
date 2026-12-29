@@ -1,0 +1,23 @@
+.reveal .slides>section.title-slide{padding:0}
+.title-slide>*{position:absolute}
+.reveal .title-slide img{max-width:none;max-height:none;margin:0;border:0;box-shadow:none;object-fit:contain}
+.title-slide .title-scene-frame{left:var(--title-frame-left);top:var(--title-frame-top);width:var(--title-frame-width);height:var(--title-frame-height);margin:0;overflow:hidden;pointer-events:none}
+.title-scene-frame::after{content:'';position:absolute;inset:0;border:var(--scene-frame-width) solid var(--scene-frame-color);pointer-events:none}
+.title-slide .title-scene{position:absolute;left:calc(-1*var(--title-frame-left));top:calc(-1*var(--title-frame-top));width:var(--slide-width);height:var(--slide-height);max-width:none;max-height:none;margin:0;pointer-events:none}
+.title-eth{left:var(--title-eth-left);top:var(--title-eth-top);width:var(--title-eth-width);height:var(--title-eth-height)}
+.title-idsc{left:var(--title-idsc-left);top:var(--title-idsc-top);width:var(--title-idsc-width);height:var(--title-idsc-height)}
+.title-semester{left:var(--title-text-left);top:var(--title-semester-top);font:400 var(--title-semester-size) var(--mono-font),monospace;color:var(--muted);letter-spacing:var(--title-semester-spacing)}
+.reveal .title-heading{left:var(--title-heading-left);top:var(--title-heading-top);margin:0;font:300 var(--title-heading-size)/var(--title-heading-line-height) var(--sans-font),sans-serif;letter-spacing:var(--title-heading-spacing);color:var(--foreground);text-transform:none}
+.title-authors{left:var(--title-text-left);top:var(--title-authors-top)}
+.title-slide .title-authors p{font-size:var(--title-name-size);line-height:var(--title-name-line-height);margin:0}
+.title-resources{left:var(--title-qr-left);top:var(--title-qr-top);display:flex;gap:var(--title-resource-gap)}
+.reveal .title-resource{display:flex;flex-direction:column;align-items:center;gap:var(--title-resource-label-gap);width:var(--title-qr-size);color:var(--foreground);text-decoration:none}
+.title-qr-frame{position:relative;display:block;width:var(--title-qr-size);height:var(--title-qr-size)}
+.title-qr{display:block;width:100%;height:100%}
+.title-resource-label{width:max-content;white-space:nowrap;text-align:center;font-size:var(--title-resource-label-size);line-height:var(--title-resource-line-height)}
+.title-resource-label small{display:block;font:400 var(--title-resource-source-size)/var(--title-resource-line-height) var(--mono-font),monospace;color:var(--muted)}
+.title-scene-frame .scene-status{top:var(--scene-frame-label-inset);left:var(--scene-frame-label-inset);color:var(--safe)}
+.title-scene-frame .scene-count{bottom:var(--scene-frame-label-inset);left:var(--scene-frame-label-inset)}
+.title-scene-frame .scene-time{bottom:var(--scene-frame-label-inset);right:var(--scene-frame-label-inset)}
+/* The full-size helix passes behind the labels; a paper halo keeps them legible. */
+.title-scene-frame .scene-label{text-shadow:0 0 3px var(--background),0 0 6px var(--background),0 0 10px var(--background)}
