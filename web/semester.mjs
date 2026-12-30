@@ -41,7 +41,7 @@ export function semesterHTML(inputs,{theme,renderMath,css,js}){
     sciSlides(theme,renderMath),
     finaleSlides(['evidence']),
     boundsSlide(theme,renderMath),
-    obstacleSlide({denseCover:true},theme,renderMath),
+    obstacleSlide({denseCover:true,media:inputs.campusMedia},theme,renderMath),
     prioritySlide(),
     finaleSlides(['spatial'],largeFleetMedia),
     closingSlide(titleImages,theme,robotCount,wallSeconds,papers,closingPortraits,people),

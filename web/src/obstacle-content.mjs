@@ -5,8 +5,8 @@ export const cornellObstacleLabels=Object.fromEntries([
   'plotVelocity','plotAcceleration','velocityLower','velocityUpper',
   'accelerationLower','accelerationUpper','timeStart','timeEnd','timeAxis',
 ].map(key=>[key,{...boundsLabels[key],tex:boundsLabels[key].tex.replaceAll('1,1',`${corridor.boundedRobot+1},${corridor.traces[0].axis+1}`)}]));
-export function obstacleSlide({finalSlide=false,denseCover=false}={},theme,math){
-  if(denseCover)return cornellCorridorSlide(theme,math,finalSlide);
+export function obstacleSlide({finalSlide=false,denseCover=false,media}={},theme,math){
+  if(denseCover)return cornellCorridorSlide(theme,math,finalSlide,media);
   return `<section id="building-obstacles" class="slide-template obstacle-slide" aria-label="Obstacle avoidance around a building" data-obstacle-cue="building" data-obstacle-cover="${denseCover?'dense':'original'}">
     <canvas class="sci-canvas" width="3200" height="1800" role="img"></canvas>
     <footer class="slide-footer"><span class="slide-counter"><span class="slide-current">28</span><span class="slide-counter-separator"> / </span><span class="slide-total">29</span></span></footer>
@@ -20,9 +20,10 @@ export function obstacleSlide({finalSlide=false,denseCover=false}={},theme,math)
   </section>`;
 }
 
-function cornellCorridorSlide(theme,math,finalSlide){
+function cornellCorridorSlide(theme,math,finalSlide,media){
   const B=theme.BOX_BOUNDS;
   return `<section id="building-obstacles" class="slide-template obstacle-slide" aria-label="Twenty-two drones flying among seven buildings with obstacle spheres and velocity and acceleration bounds" data-obstacle-cue="building" data-obstacle-cover="dense">
+    ${media?.video?`<template class="campus-media"><video src="${media.video}" muted playsinline preload="auto"></video></template>`:''}
     <canvas class="sci-canvas" width="4000" height="2250" role="img"></canvas>
     <div class="sci-annotations">${Object.entries(cornellObstacleLabels).map(([key,label])=>`<span class="sci-label matching-label${label.heading?' bounds-plot-label':''}" data-cornell-obstacle-label="${key}" style="visibility:hidden;font-size:${B[`${label.size??'math'}_size`]}px;color:${theme.FOREGROUND};gap:${B.plot_heading_gap}px">${label.heading?`<span class="bounds-plot-heading">${label.heading}</span>`:''}${math(label.tex,false)}</span>`).join('')}</div>
     <footer class="slide-footer"><span class="slide-counter"><span class="slide-current">${finalSlide?6:26}</span><span class="slide-counter-separator"> / </span><span class="slide-total">${finalSlide?6:29}</span></span></footer>

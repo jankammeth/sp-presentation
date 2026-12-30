@@ -11,9 +11,18 @@ import {drawCorridorPlots} from './cornell-corridor-renderer';
 export {setObstacleLayerFactory} from './cornell-obstacle-cover';
 const B=theme.BUILDING_OBSTACLES,C=theme.CORNELL_OBSTACLES,zoom=B.scale/36;
 const add=(p:Vec,q:Vec)=>p.map((v,k)=>v+q[k]);
-function circle(p:Vec,r:number,u:Vec,v:Vec,n=48){return Array.from({length:n},(_,i)=>p.map((x,k)=>x+r*(u[k]*Math.cos(i*2*Math.PI/n)+v[k]*Math.sin(i*2*Math.PI/n))));}
+const unitCircle=(n:number)=>Array.from({length:n},(_,i)=>[Math.cos(i*2*Math.PI/n),Math.sin(i*2*Math.PI/n)]);
+const rings={24:unitCircle(24),48:unitCircle(48)};
+function circle(p:Vec,r:number,u:Vec,v:Vec,n:24|48=48){
+  return rings[n].map(([c,s])=>[
+    p[0]+r*(u[0]*c+v[0]*s),p[1]+r*(u[1]*c+v[1]*s),p[2]+r*(u[2]*c+v[2]*s),
+  ]);
+}
 function segments(points:Vec[],attributes:string,part:string,closed=false):Primitive[]{
-  return Array.from({length:points.length-(closed?0:1)},(_,i)=>({points:[points[i],points[(i+1)%points.length]],attributes,part}));
+  const lines:Primitive[]=[];
+  for(let i=1;i<points.length;i++)lines.push({points:[points[i-1],points[i]],attributes,part});
+  if(closed)lines.push({points:[points[points.length-1],points[0]],attributes,part});
+  return lines;
 }
 const stroke=(color:string,width:number,opacity=1)=>`fill="none" stroke="${color}" stroke-width="${width/zoom}" opacity="${opacity}"`;
 /** Same dimensions, body panels, motors and rotating blades as WebsiteDrawing.drone. */
@@ -50,8 +59,8 @@ export function obstacleProjection(progress:number,cornell=false){
     const ca=Math.cos(source.azimuth),sa=Math.sin(source.azimuth);
     const ce=Math.cos(C.camera_elevation),se=Math.sin(C.camera_elevation);
     const direction=[sa*ce,ca*ce,se];
-    return {...source,direction,project:([x,y,z]:Vec)=>[
-      B.origin[0]+B.scale*(ca*x-sa*y),B.origin[1]+B.scale*(se*(sa*x+ca*y)-ce*z),
+    return {...source,direction,project:(p:Vec)=>[
+      B.origin[0]+B.scale*(ca*p[0]-sa*p[1]),B.origin[1]+B.scale*(se*(sa*p[0]+ca*p[1])-ce*p[2]),
     ]};
   }
   return {...source,project:(p:Vec)=>{const q=source.project(p);return [B.origin[0]+(q[0]-160)*zoom,B.origin[1]+(q[1]-255)*zoom];}};
@@ -101,11 +110,20 @@ function material(attributes:string){
   // Fade values vary continuously; avoid retaining an entire presentation's frames.
   if(materialCache.size>512)materialCache.clear();materialCache.set(attributes,result);return result;
 }
+function appendPath(ctx:CanvasRenderingContext2D,p:Primitive,project:(p:Vec)=>number[]){
+  const pts=p.points,a=project(pts[0]);
+  ctx.moveTo(a[0],a[1]);
+  if(p.bezier){
+    const b=project(pts[1]),c=project(pts[2]),d=project(pts[3]);
+    ctx.bezierCurveTo(b[0],b[1],c[0],c[1],d[0],d[1]);
+  }else{
+    for(let k=1;k<pts.length;k++){const b=project(pts[k]);ctx.lineTo(b[0],b[1]);}
+    if(p.normal)ctx.closePath();
+  }
+}
 function paintPrimitive(ctx:CanvasRenderingContext2D,p:Primitive,project:(p:Vec)=>number[]){
   const attr=material(p.attributes);
-  const points=p.points.map(project);ctx.beginPath();ctx.moveTo(points[0][0],points[0][1]);
-  if(p.bezier)ctx.bezierCurveTo(...points.slice(1).flat() as [number,number,number,number,number,number]);
-  else{for(const q of points.slice(1))ctx.lineTo(q[0],q[1]);if(p.normal)ctx.closePath();}
+  ctx.beginPath();appendPath(ctx,p,project);
   ctx.globalAlpha=attr.opacity;
   if(attr.fill){ctx.fillStyle=attr.fill;ctx.fill();}
   if(attr.stroke){ctx.strokeStyle=attr.stroke;ctx.lineWidth=attr.width;ctx.stroke();}
@@ -123,9 +141,7 @@ export function drawObstacles(ctx:CanvasRenderingContext2D,f:ObstacleFrame,dense
       const attr=material(p.attributes);ctx.beginPath();
       let next:Primitive|undefined=p;
       while(next&&!next.normal&&(next.bezier||next.points.length===2)&&next.attributes===p.attributes){
-        const points=next.points.map(layout.project);ctx.moveTo(points[0][0],points[0][1]);
-        if(next.bezier)ctx.bezierCurveTo(...points.slice(1).flat() as [number,number,number,number,number,number]);
-        else ctx.lineTo(points[1][0],points[1][1]);
+        appendPath(ctx,next,layout.project);
         next=primitives[++i];
       }
       i--;ctx.globalAlpha=attr.opacity;if(attr.stroke){ctx.strokeStyle=attr.stroke;ctx.lineWidth=attr.width;ctx.stroke();}ctx.globalAlpha=1;

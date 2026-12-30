@@ -3,6 +3,7 @@
   "assets/barycentric/encounter.json": "8a79977d702a3545c4befb70c21f746f55b713153be98c2b8ca21c1faf72f80a",
   "assets/box-bounds/corridor.json": "86b3aee4a88ba4711a263964963bc93cb050eaec4ece402650d7f42f37fa0d40",
   "assets/building-obstacles/clip.json": "94b62cc7591593fa8e67b6f041416f31870c989d24c5b0b6846b7f8847a73104",
+  "assets/campus-replay/flight.json": "e0ea334475c1fcfe12415c97d40ba56c523d926ce66be8284606673157ff43bd",
   "assets/contact-catalogue/catalogue.json": "e67aad19a658dce90aab5cc8ca0a1384676fb5bc00ce08abfc2cb2a26040a29b",
   "assets/contact-catalogue/transitions.json": "68937c83a04325e5d22b6ddcf2b667f0eb0136591ef9cd3c7d874ee7ab783460",
   "assets/contact-scaling/contact-scaling.json": "158a835e3e7c200fd6cc635025763146d2850b2883d774172cf9f3fb7fe4608d",
@@ -68,12 +69,13 @@
   "assets/artwork/phaseImages/slice-1p15.svg": "183fe9ce49905899cb1cbdcba9c0c44ec8cdc1564679ea7536c47c09a281dc06",
   "assets/artwork/phaseImages/slice-1p343.svg": "52828465aa469c129decf7a862d3173fa2ac6b0789cac098a0d2cdc74587b676",
   "assets/artwork/phaseImages/overview-0.svg": "f7ac20c56a90d7e6ed416b3056abea5ee13155330e3464ea5b80733f8847a5c1",
+  "assets/artwork/campusMedia/video.mp4": "633d4d82c81dcb57a3162c4ddbae4872f6f791234d4a790236884b9b11ec80b0",
   "assets/artwork/largeFleetMedia/video.mp4": "640814e6b8f161650c8f7fd731cebabdea21ecb01b3686132784a98e4950b4ca",
   "assets/artwork/largeFleetMedia/poster.png": "97a0e1bc70e1cf6cc0d1766399e3917f81fc19328bff3e2fd6d43899e77c291e",
   "assets/artwork/closingPortraits/jan-kamm.jpg": "0ebf687829b0a460ff6630e0521c2a5d32c110aa4f522eac69caaeca7162e80a",
   "assets/artwork/closingPortraits/antonio-terpin.jpg": "708be2ea51d8fc648b176c060103e82e844dd17046ba230226e42b538cf8d135",
   "assets/artwork/closingPortraits/raffaello-dandrea.jpg": "6d259d52fc84d7f7373bcb720ebdc3d7fb391bc6dd16f620c09c36ddec4d0611",
   "assets/discretization-scaling/discretization-scaling.json": "28abbfc983fa1ff4986a5e0b683941d68d1dfd3caf2372ee2baafed3917bdf97",
-  "assets/slide-inputs.json": "d98e5894e78c9d9e57715058bf2f4fcca76611add63a3c0ac6c26ff95873794d",
+  "assets/slide-inputs.json": "2a6cfe92f0e2f169c743739c6839fdace2fbc0089824f491e47d029968e6e65f",
   "assets/equations.json": "96a6f430b5cb283a80888f2370164d4318dc53fe40070ba4f72a13c9ead06c25"
 }

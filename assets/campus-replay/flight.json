@@ -1,0 +1,33 @@
+{
+  "fps": 60,
+  "frames": 400,
+  "physicalDuration": 8,
+  "rect": [
+    52,
+    48,
+    960,
+    752
+  ],
+  "pixels": [
+    2400,
+    1880
+  ],
+  "inputs": {
+    "assets/cornell-campus-traffic/routes.json": "b938a6076a81836b442b7cc223f2ea4d04bfa9a433e2d2b10b75fa2eedd1f7e8",
+    "assets/cornell-corridor/clip.json": "340ae2bff474daa4462792ab8becee17b2c0ecd247600fe9c1f7ac6b7cfe9166",
+    "web/vendor/building-depth.ts": "542fc8b4e512ec8bb8d44a1285b677021fea68ce833c523544b658a9cc3c1827",
+    "web/vendor/building-camera.ts": "dce625a1b4d78adaabf05416337d023f895504a39020013f069c95b557343d31",
+    "web/vendor/building-architecture.ts": "1a23749bc78ce13eab48ab444faafc167bbf74b3261da20fe327524b22fcc73a",
+    "assets/cornell-corridor/cover.json": "f3f0aa7299013a0ec2088c1d83b88e04b09f3514ee57d63522756da20289ed6d",
+    "assets/building-obstacles/clip.json": "94b62cc7591593fa8e67b6f041416f31870c989d24c5b0b6846b7f8847a73104",
+    "web/src/obstacle-model.ts": "401238f2cf563d6dadb4ed3aa02e99cc38fda1e0e35806e7e8a6f35facb4dd4a",
+    "web/src/obstacle-depth.ts": "f04547a61ed091d838beb2a68595754c01a148c33a73b81172d0784e70b3716f",
+    "web/src/obstacle-renderer.ts": "c38389aebe3c5b8f40b51b0b62b394858d9f000a0a5d20ee9d00e6c4596ea77b",
+    "web/src/obstacle-playback.ts": "704e69d76777bc4262dd9b99904a9d51e6b672a491c3b038c5b4b90c1c2d353b",
+    "web/src/cornell-campus.ts": "9bead4b0ad4a415d1fa55786ad6bf08c9c1b53509740f9796cc540d2fd9cc4f5",
+    "web/src/cornell-obstacle-cover.ts": "2798141ac74fa979ae9f2064b6e9142197b52e3f0d54f59c3f484777d49409b8",
+    "web/src/cornell-corridor-model.ts": "b798439f42e00a8633a87f638d3072249e3dd22458f04d0803ce85404bd26d98",
+    "theme": "1d3c2a34bc653828822896d16f375149783ecf5acda001cf3b24e089bf40ac34"
+  },
+  "sha256": "633d4d82c81dcb57a3162c4ddbae4872f6f791234d4a790236884b9b11ec80b0"
+}

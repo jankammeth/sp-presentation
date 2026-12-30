@@ -3,7 +3,7 @@ import theme from '../generated/theme.json';
 import {presenterShell,CLICK_CUE} from './presenter-shell';
 import {presenterSettings} from './presenter-settings';
 import {createNoteStore} from './presenter-persistence';
-import {renderSlideGrid} from './presenter-grid';
+import {renderSlideGrid,copySlideCanvas} from './presenter-grid';
 
 type Navigation = {advance:()=>void; previous:()=>void; jump:(number:number)=>void};
 
@@ -228,6 +228,8 @@ export function presenterPlugin(navigation:Navigation) {
     let source:HTMLElement|null=null,nodes=new Map<Node,Node>(),observer:MutationObserver|null=null;
     let animated=new Set<Element>();
     function clone(node:Node):Node{
+      // Sample the audience's video on the preview canvas, without starting a second decoder.
+      if(node instanceof HTMLVideoElement&&node.classList.contains('campus-flight'))return mirrorDoc.createComment('campus');
       const copy=mirrorDoc.importNode(node,false);nodes.set(node,copy);
       node.childNodes.forEach(child=>copy.appendChild(clone(child)));
       return copy;
@@ -275,8 +277,7 @@ export function presenterPlugin(navigation:Navigation) {
       }
       current.querySelectorAll('canvas').forEach(canvas=>{
         const copy=nodes.get(canvas) as HTMLCanvasElement|undefined;
-        const context=copy?.getContext('2d');
-        if(context){context.clearRect(0,0,canvas.width,canvas.height);context.drawImage(canvas,0,0);}
+        if(copy)copySlideCanvas(canvas,copy);
       });
       const surface=doc.querySelector<HTMLElement>('.preview-surface')!;
       const availableWidth=Math.max(0,surface.clientWidth-28),availableHeight=Math.max(0,surface.clientHeight-28);

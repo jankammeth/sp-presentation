@@ -6482,6 +6482,12 @@
         "type": "image/svg+xml"
       }
     },
+    "campusMedia": {
+      "video": {
+        "file": "assets/artwork/campusMedia/video.mp4",
+        "type": "video/mp4"
+      }
+    },
     "largeFleetMedia": {
       "video": {
         "file": "assets/artwork/largeFleetMedia/video.mp4",

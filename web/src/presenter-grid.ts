@@ -1,5 +1,17 @@
 import theme from '../generated/theme.json';
 
+export function copySlideCanvas(canvas:HTMLCanvasElement,target:HTMLCanvasElement){
+  const ctx=target.getContext('2d');
+  if(!ctx||!canvas.width||!canvas.height)return;
+  ctx.clearRect(0,0,target.width,target.height);
+  ctx.drawImage(canvas,0,0,target.width,target.height);
+  const layer=canvas.nextElementSibling;
+  if(layer instanceof HTMLVideoElement&&layer.classList.contains('campus-flight')&&layer.readyState>=2){
+    const scale=target.width/theme.SLIDE.width;
+    ctx.drawImage(layer,layer.offsetLeft*scale,layer.offsetTop*scale,layer.offsetWidth*scale,layer.offsetHeight*scale);
+  }
+}
+
 // Snapshot the existing slide DOM and Canvas pixels. Browsing thumbnails must
 // never navigate the audience deck or start a second animation/trajectory clock.
 export function renderSlideGrid(frame:HTMLIFrameElement,slides:HTMLElement[],current:HTMLElement,
@@ -40,9 +52,9 @@ export function renderSlideGrid(frame:HTMLIFrameElement,slides:HTMLElement[],cur
       target.style.width=style.width;target.style.height=style.height;
       target.width=Math.min(canvas.width,P.grid_canvas_width);
       target.height=Math.max(1,Math.round(canvas.height*target.width/Math.max(1,canvas.width)));
-      if(canvas.width&&canvas.height)target.getContext('2d')?.drawImage(canvas,0,0,target.width,target.height);
+      copySlideCanvas(canvas,target);
     });
-    copy.querySelectorAll('script,aside.notes').forEach(node=>node.remove());
+    copy.querySelectorAll('script,aside.notes,video.campus-flight').forEach(node=>node.remove());
     holder.append(copy);reveal.append(holder);thumb.append(reveal);button.append(thumb);
     const caption=doc.createElement('span');caption.className='caption';
     const number=doc.createElement('span');number.className='number';number.textContent=String(index+1).padStart(2,'0');
